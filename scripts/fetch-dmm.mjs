@@ -55,7 +55,11 @@ async function call(path, params) {
     throw new Error(`HTTP ${res.status}${why ? ` — ${why}` : ''}`);
   }
   const json = await res.json();
-  if (String(json.result?.status) !== '200') throw new Error(`API status ${json.result?.status}: ${json.result?.message || ''}`);
+  // FloorList の応答には status が無い。status がある場合だけ中身を見る
+  if (json.result?.status !== undefined && String(json.result.status) !== '200') {
+    throw new Error(`API status ${json.result.status}: ${json.result.message || ''}`);
+  }
+  if (!json.result) throw new Error('応答に result がありません');
   return json.result;
 }
 
