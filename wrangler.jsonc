@@ -1,0 +1,15 @@
+// Cloudflare Workers で静的サイトとして配信するための設定。
+//
+// ダッシュボードに Pages の入口が無いアカウント向け。Workers の
+// 「Import a repository」からこのリポジトリを取り込むと、この設定が使われる。
+// Pages で作れる場合はこのファイルは無視される（あっても害はない）。
+{
+  "name": "doujinj18",
+  "compatibility_date": "2026-12-10",
+  "assets": {
+    // npm run build の出力先
+    "directory": "./out",
+    // 該当するファイルが無いURLは、404.html を 404 で返す
+    "not_found_handling": "404-page"
+  }
+}
