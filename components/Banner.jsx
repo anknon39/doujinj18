@@ -50,10 +50,10 @@ export default function Banner({ items, interval = 3000 }) {
       <div className="banner-track" ref={track} tabIndex={0}>
         {items.map(({ book, badge, kind }) => (
           <Link key={book.isbn} href={`/works/${book.isbn}/`} className={`slide slide-${kind}`}>
-            {book.image && <img className="slide-bg" src={book.image} alt="" aria-hidden="true" width="300" height="450" />}
+            {book.image && <img className="slide-bg" src={book.image} alt="" aria-hidden="true" />}
             <div className="slide-inner">
               <div className="slide-cover">
-                {book.image ? <img src={book.image} alt={book.title} width="300" height="450" /> : <div className="noimg">NO IMAGE</div>}
+                {book.image ? <img src={book.image} alt={book.title} /> : <div className="noimg">NO IMAGE</div>}
               </div>
               <div className="slide-text">
                 <span className="slide-badge">{badge}</span>

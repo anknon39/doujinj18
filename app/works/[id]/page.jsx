@@ -37,7 +37,7 @@ export default async function BookPage({ params }) {
       <BookJsonLd book={b} url={new URL(`/works/${b.isbn}/`, site.url).toString()} />
     <article className="detail">
       <div className="detail-cover">
-        {b.image ? <img src={b.image} alt={b.title} width="300" height="450" /> : <div className="noimg big">NO IMAGE</div>}
+        {b.image ? <img src={b.image} alt={b.title} /> : <div className="noimg big">NO IMAGE</div>}
       </div>
       <div className="detail-body">
         <p className="tags">

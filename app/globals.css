@@ -48,7 +48,8 @@ h2 { font-size: 20px; border-left: 4px solid var(--accent); padding-left: 10px; 
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; transition: transform .15s; }
 .card:hover { transform: translateY(-2px); }
 .cover { position: relative; aspect-ratio: 3 / 4; background: #2b2231; display: flex; align-items: center; justify-content: center; }
-.cover img { max-height: 100%; object-fit: contain; }
+/* 同人の表紙は縦長・横長・正方形が混在する。比率を変えずに枠内に収める */
+.cover img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
 .rank { position: absolute; top: 6px; left: 6px; background: var(--accent); color: #fff; font-size: 12px; font-weight: 700; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; }
 .noimg { color: var(--muted); font-size: 12px; }
 .noimg.big { aspect-ratio: 3/4; display: grid; place-items: center; background: #2b2231; border-radius: 8px; }
@@ -59,6 +60,7 @@ h2 { font-size: 20px; border-left: 4px solid var(--accent); padding-left: 10px; 
 
 .detail { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 32px; }
 @media (max-width: 700px) { .detail { grid-template-columns: 1fr; } .detail-cover { max-width: 220px; margin: 0 auto; } }
+.detail-cover img { max-width: 100%; width: auto; height: auto; border-radius: 6px; }
 .detail h1 { margin: 4px 0; font-size: 24px; }
 .detail-price { font-size: 22px; font-weight: 700; }
 .tags { display: flex; gap: 8px; margin: 0; }
