@@ -17,7 +17,7 @@ export default function BlogIndex() {
     <section>
       <Breadcrumb items={[{ name: 'ブログ' }]} />
       <h1>ブログ</h1>
-      <EditorLink base={paths.blog} />
+      <EditorLink base={paths.blog} configHref="/works/config/" />
       <p className="muted">読んだ成人コミックの感想や、テーマ別のまとめを書いています。</p>
 
       {posts.length === 0 ? (

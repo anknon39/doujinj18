@@ -221,7 +221,7 @@ body.age-locked { overflow: hidden; }
 .ed-manual summary:hover { color: var(--accent); }
 
 /* 運営者だけに出る「記事を書く」ボタン */
-.editor-link { margin: 0 0 18px; }
+.editor-link { margin: 0 0 18px; display: flex; gap: 8px; flex-wrap: wrap; }
 .editor-link a { display: inline-block; padding: 7px 14px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); font-size: 13px; font-weight: 700; text-decoration: none; }
 .editor-link a:hover { background: var(--accent); color: #fff; }
 

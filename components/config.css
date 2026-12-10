@@ -1,0 +1,30 @@
+/* 設定画面 */
+.cfg { display: flex; flex-direction: column; gap: 16px; max-width: 760px; }
+.cfg-box { padding: 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+.cfg-box h2 { margin: 0 0 6px; font-size: 16px; }
+.cfg-box p { margin: 0 0 10px; }
+.cfg input[type='text'], .cfg input[type='password'], .cfg input:not([type]) {
+  width: 100%; padding: 9px 11px; font-size: 15px; color: var(--fg);
+  background: #15111a; border: 1px solid var(--line); border-radius: 8px;
+}
+.cfg input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.cfg-check { display: flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 13px; color: var(--muted); }
+.cfg-check input { width: auto; }
+.cfg-field { display: block; margin-bottom: 12px; }
+.cfg-field > span, .cfg-row label > span { display: block; margin-bottom: 4px; font-size: 13px; color: var(--muted); }
+.cfg-genre { padding: 12px; margin-bottom: 10px; background: #15111a; border: 1px solid var(--line); border-radius: 8px; }
+.cfg-row { display: flex; gap: 10px; margin-bottom: 8px; }
+.cfg-row label { flex: 1; min-width: 0; }
+.cfg-actions { display: flex; gap: 10px; }
+.cfg button { padding: 9px 16px; font-size: 14px; font-weight: 700; color: var(--fg); background: #2b2231; border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+.cfg button:hover:not(:disabled) { border-color: var(--accent); }
+.cfg button:disabled { opacity: .5; cursor: default; }
+.cfg .cfg-save { background: var(--accent); border-color: var(--accent); color: #fff; }
+.cfg .cfg-del { margin-top: 2px; padding: 5px 10px; font-size: 12px; font-weight: 400; color: var(--muted); }
+.cfg-status { padding: 10px 12px; border-radius: 8px; font-size: 14px; }
+.cfg-ok { background: #16321f; color: #b6e7c3; }
+.cfg-err { background: #3a1820; color: #f3b9c6; }
+.cfg-info { background: #241d29; color: var(--muted); }
+.cfg-warn { border-color: #6b3a2a; }
+.cfg-warn code { padding: 1px 5px; background: #15111a; border-radius: 4px; font-size: 13px; }
+@media (max-width: 560px) { .cfg-row { flex-direction: column; gap: 8px; } }
