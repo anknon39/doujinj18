@@ -11,8 +11,8 @@ export const settings = {
   "googleVerification": "",
   "xHandle": "",
   "genres": [
-    { "id": "doujinshi", "label": "同人誌", "service": "doujin", "floor": "digital_doujin" },
-    { "id": "game", "label": "同人ゲーム", "service": "doujin", "floor": "digital_doujin_game" },
-    { "id": "voice", "label": "音声作品", "service": "doujin", "floor": "digital_doujin_voice" }
+    { "id": "doujin", "label": "同人", "service": "doujin", "floor": "digital_doujin" },
+    { "id": "bl", "label": "らぶカル（BL）", "service": "doujin", "floor": "digital_doujin_bl" },
+    { "id": "tl", "label": "らぶカル（TL）", "service": "doujin", "floor": "digital_doujin_tl" }
   ]
 };
