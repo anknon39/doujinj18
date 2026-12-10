@@ -11,8 +11,6 @@ export const settings = {
   "googleVerification": "",
   "xHandle": "",
   "genres": [
-    { "id": "doujin", "label": "同人", "service": "doujin", "floor": "digital_doujin" },
-    { "id": "bl", "label": "らぶカル（BL）", "service": "doujin", "floor": "digital_doujin_bl" },
-    { "id": "tl", "label": "らぶカル（TL）", "service": "doujin", "floor": "digital_doujin_tl" }
+    { "id": "doujin", "label": "同人", "service": "doujin", "floor": "digital_doujin" }
   ]
 };
