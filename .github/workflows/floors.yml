@@ -1,0 +1,20 @@
+# FANZAで使えるサービス／フロアのコード一覧を出すだけのワークフロー。
+# config/site.mjs の genres を決めるときに、Actionsから手動で実行する。
+name: List floors
+
+on:
+  workflow_dispatch:
+
+jobs:
+  floors:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: List floors
+        env:
+          DMM_API_ID: ${{ secrets.DMM_API_ID }}
+          DMM_AFFILIATE_ID: ${{ secrets.DMM_AFFILIATE_ID }}
+        run: node scripts/fetch-dmm.mjs --floors
