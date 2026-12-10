@@ -41,8 +41,19 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function call(path, params) {
   const qs = new URLSearchParams({ api_id: DMM_API_ID, affiliate_id: DMM_AFFILIATE_ID, output: 'json', ...params });
   const res = await fetch(`${BASE}/${path}?${qs}`);
-  // URL には ID が含まれるので、エラー表示に URL は出さない
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  // URL には ID が含まれるので、エラー表示に URL は出さない。
+  // ただし本文にはAPI側の理由が入っているので、IDを伏せたうえで出す。
+  if (!res.ok) {
+    let why = '';
+    try {
+      const body = await res.text();
+      why = body
+        .replace(new RegExp(DMM_API_ID, 'g'), '***')
+        .replace(new RegExp(DMM_AFFILIATE_ID, 'g'), '***')
+        .slice(0, 400);
+    } catch {}
+    throw new Error(`HTTP ${res.status}${why ? ` — ${why}` : ''}`);
+  }
   const json = await res.json();
   if (String(json.result?.status) !== '200') throw new Error(`API status ${json.result?.status}: ${json.result?.message || ''}`);
   return json.result;
