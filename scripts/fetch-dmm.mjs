@@ -71,8 +71,21 @@ if (args.includes('--floors')) {
     if (want && site.name !== want && site.code !== want) continue;
     console.log(`== ${site.name}`);
     for (const s of site.service || []) {
-      for (const f of s.floor || []) console.log(`service=${s.code}  floor=${f.code}  (${s.name} / ${f.name})`);
+      for (const f of s.floor || [])
+        console.log(`service=${s.code}  floor=${f.code}  floor_id=${f.id}  (${s.name} / ${f.name})`);
     }
+  }
+  process.exit(0);
+}
+
+// --genre-search <floor_id>：そのフロアで使えるジャンル（article_id）の一覧を表示して終了
+if (args.includes('--genre-search')) {
+  const floorId = arg('--genre-search');
+  const r = await call('GenreSearch', { floor_id: floorId, hits: '500' });
+  const want = (arg('--find') || '').toLowerCase();
+  for (const g of r.genre || []) {
+    if (want && !String(g.name).toLowerCase().includes(want)) continue;
+    console.log(`genre_id=${g.genre_id}  ${g.name}`);
   }
   process.exit(0);
 }
@@ -107,6 +120,8 @@ for (const g of dmm.genres) {
       sort: 'rank', // 売れ筋順
       hits: String(hits),
       ...(g.keyword ? { keyword: g.keyword } : {}),
+      // ジャンル(article_id)で絞り込む場合。音声作品だけを集めるときなどに使う
+      ...(g.articleId ? { article: g.article || 'genre', article_id: String(g.articleId) } : {}),
     });
     (r.items || []).forEach((it, i) => {
       const id = it.content_id;

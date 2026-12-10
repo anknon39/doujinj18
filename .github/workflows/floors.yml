@@ -1,9 +1,18 @@
-# FANZAで使えるサービス／フロアのコード一覧を出すだけのワークフロー。
-# config/site.mjs の genres を決めるときに、Actionsから手動で実行する。
+# FANZAで使えるフロア／ジャンルのコードを調べるワークフロー。
+# config の genres を決めるときに Actions から手動で実行する。
 name: List floors
 
 on:
   workflow_dispatch:
+    inputs:
+      floor_id:
+        description: 'ジャンル一覧を出したいフロアのID（空ならフロア一覧のみ）'
+        required: false
+        default: ''
+      find:
+        description: 'ジャンル名の絞り込み（部分一致）'
+        required: false
+        default: ''
 
 jobs:
   floors:
@@ -18,3 +27,9 @@ jobs:
           DMM_API_ID: ${{ secrets.DMM_API_ID }}
           DMM_AFFILIATE_ID: ${{ secrets.DMM_AFFILIATE_ID }}
         run: node scripts/fetch-dmm.mjs --floors
+      - name: List genres
+        if: inputs.floor_id != ''
+        env:
+          DMM_API_ID: ${{ secrets.DMM_API_ID }}
+          DMM_AFFILIATE_ID: ${{ secrets.DMM_AFFILIATE_ID }}
+        run: node scripts/fetch-dmm.mjs --genre-search "${{ inputs.floor_id }}" --find "${{ inputs.find }}"
