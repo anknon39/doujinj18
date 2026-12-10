@@ -1,0 +1,6 @@
+/* ハッシュタグ */
+.tagchips { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 0; padding: 0; list-style: none; }
+.tagchip { display: inline-flex; align-items: center; gap: 4px; padding: 4px 12px; border-radius: 999px; background: #2b2231; color: #f3c3d4; font-size: 13px; line-height: 1.6; }
+.tagchip:hover { background: #e0457b; color: #fff; }
+.tagchip .count { font-size: 11px; opacity: .7; }
+.tagchips.center { justify-content: center; }

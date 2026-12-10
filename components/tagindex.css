@@ -1,0 +1,15 @@
+/* タグ別ランキング一覧 */
+.tagrank { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; margin: 14px 0 0; padding: 0; list-style: none; }
+.tagrank-card { display: flex; flex-direction: column; gap: 8px; padding: 14px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+.tagrank-card .head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.tagrank-card .name { font-size: 15px; font-weight: 700; color: var(--accent); }
+.tagrank-card .name:hover { text-decoration: underline; }
+.tagrank-card .num { font-size: 12px; color: var(--muted); white-space: nowrap; }
+.tagrank-card ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.tagrank-card li { font-size: 13px; line-height: 1.5; }
+.tagrank-card li a { color: var(--fg); }
+.tagrank-card li a:hover { color: var(--accent); text-decoration: underline; }
+.tagrank-card .price { color: var(--muted); font-size: 12px; }
+.tagrank-card .more { font-size: 12px; color: var(--accent); margin-top: 2px; }
+.tagrank-card .more:hover { text-decoration: underline; }
+.tagrank-card .label { margin: 0; font-size: 11px; color: var(--muted); letter-spacing: .04em; }
