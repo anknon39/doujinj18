@@ -11,6 +11,7 @@ export const settings = {
   "googleVerification": "",
   "xHandle": "",
   "genres": [
-    { "id": "doujin", "label": "同人", "service": "doujin", "floor": "digital_doujin" }
+    { "id": "doujin", "label": "同人", "service": "doujin", "floor": "digital_doujin" },
+    { "id": "asmr", "label": "ASMR・音声作品", "service": "doujin", "floor": "digital_doujin", "articleId": "160004" }
   ]
 };

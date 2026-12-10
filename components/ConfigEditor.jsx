@@ -43,7 +43,7 @@ function parseFile(text) {
   return JSON.parse(text.slice(i, j + 1));
 }
 
-const EMPTY_GENRE = { id: '', label: '', service: 'doujin', floor: '' };
+const EMPTY_GENRE = { id: '', label: '', service: 'doujin', floor: '', articleId: '' };
 
 export default function ConfigEditor() {
   const [token, setToken] = useState('');
@@ -103,7 +103,9 @@ export default function ConfigEditor() {
       setLinkAffiliateId(values.linkAffiliateId || '');
       setGoogleVerification(values.googleVerification || '');
       setXHandle(values.xHandle || '');
-      setGenres(Array.isArray(values.genres) ? values.genres : []);
+      setGenres(
+        (Array.isArray(values.genres) ? values.genres : []).map((g) => ({ ...EMPTY_GENRE, ...g }))
+      );
       setLoaded(true);
       setStatus({ type: 'ok', text: '読み込みました。直したら「保存する」を押してください。' });
     } catch (e) {
@@ -125,6 +127,8 @@ export default function ConfigEditor() {
           label: g.label.trim(),
           service: g.service.trim(),
           floor: g.floor.trim(),
+          // 空のときはキーごと省く（指定なし＝フロア全体）
+          ...(String(g.articleId || '').trim() ? { articleId: String(g.articleId).trim() } : {}),
         })),
     };
     if (!values.genres.length) {
@@ -227,6 +231,14 @@ export default function ConfigEditor() {
                     <input value={g.floor} onChange={(e) => setGenre(i, 'floor', e.target.value)} placeholder="digital_doujin" />
                   </label>
                 </div>
+                <label>
+                  <span>ジャンルID（任意。入れるとその種別だけ集める）</span>
+                  <input
+                    value={g.articleId || ''}
+                    onChange={(e) => setGenre(i, 'articleId', e.target.value)}
+                    placeholder="例: 160004（ASMR）"
+                  />
+                </label>
                 <button type="button" className="cfg-del" onClick={() => setGenres((gs) => gs.filter((_, n) => n !== i))}>
                   このジャンルを削除
                 </button>
