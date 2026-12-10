@@ -5,7 +5,8 @@ import FilterableGrid from '../../../../components/FilterableGrid';
 import TagChips from '../../../../components/TagChips';
 import Breadcrumb from '../../../../components/Breadcrumb';
 import { ItemListJsonLd } from '../../../../components/JsonLd';
-import { allTags, getTag, booksByTag, lite } from '../../../../lib/books';
+import { allTags, getTag, booksByTag, lite, getGenre } from '../../../../lib/books';
+import { genres } from '../../../../config/site.mjs';
 
 export function generateStaticParams() {
   const tags = allTags();
@@ -31,6 +32,10 @@ export default async function TagPage({ params }) {
   const tag = getTag(id);
   if (!tag) notFound();
   const list = booksByTag(tag.name);
+  // ジャンルごとに分けて、それぞれの中で順位を付ける
+  const sections = genres
+    .map((g) => ({ genre: g, books: booksByTag(tag.name, g.id) }))
+    .filter((x) => x.books.length);
   const banner = list.slice(0, 5).map((b, i) => ({
     book: { isbn: b.isbn, title: b.title, author: b.author, price: b.price, image: b.image, caption: (b.caption || '').slice(0, 90) },
     badge: `#${tag.name} ${i + 1}位`,
@@ -45,9 +50,24 @@ export default async function TagPage({ params }) {
         <Breadcrumb items={[{ name: 'タグ別ランキング', href: '/works/tag/' }, { name: `#${tag.name}` }]} />
         <ItemListJsonLd name={`#${tag.name} の売れ筋ランキング`} books={list} path="/works/" />
         <h1>#{tag.name} の売れ筋ランキング</h1>
-        <p className="muted">このタグが付いた作品：{list.length}点</p>
-        <FilterableGrid books={lite(list)} ranked placeholder={`#${tag.name} の中から探す`} />
+        <p className="muted">
+          このタグが付いた作品：{list.length}点
+          {sections.length > 1 && `（${sections.map((x) => `${x.genre.label} ${x.books.length}点`).join(' / ')}）`}
+        </p>
       </section>
+      {sections.map((x) => (
+        <section key={x.genre.id} id={x.genre.id}>
+          <h2>
+            {x.genre.label} ・ #{tag.name}
+          </h2>
+          <p className="muted">{x.books.length}点を{x.genre.label}の売れ筋順に並べています。</p>
+          <FilterableGrid
+            books={lite(x.books)}
+            ranked
+            placeholder={`${x.genre.label}の #${tag.name} から探す`}
+          />
+        </section>
+      ))}
       {related.length > 0 && (
         <section>
           <h2>ほかのハッシュタグ</h2>
