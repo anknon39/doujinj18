@@ -8,11 +8,16 @@ export default function Banner({ items, interval = 3000 }) {
   const track = useRef(null);
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
+  // 自動送り用に最新の位置を持っておく。
+  // state を直接タイマーの依存に入れると、スクロールのたびに
+  // タイマーが作り直されて間隔がばらついてしまう。
+  const indexRef = useRef(0);
 
   const go = (i) => {
     const el = track.current;
     if (!el) return;
     const n = (i + items.length) % items.length;
+    indexRef.current = n;
     el.scrollTo({ left: n * el.clientWidth, behavior: 'smooth' });
   };
 
@@ -20,18 +25,23 @@ export default function Banner({ items, interval = 3000 }) {
   useEffect(() => {
     const el = track.current;
     if (!el) return;
-    const onScroll = () => setIndex(Math.round(el.scrollLeft / el.clientWidth));
+    const onScroll = () => {
+      const n = Math.round(el.scrollLeft / el.clientWidth);
+      indexRef.current = n;
+      setIndex(n);
+    };
     el.addEventListener('scroll', onScroll, { passive: true });
     return () => el.removeEventListener('scroll', onScroll);
   }, []);
 
-  // 自動送り（ホバー中・動きを減らす設定の時は止める）
+  // 自動送り（ホバー中・動きを減らす設定の時は止める）。
+  // index を依存に入れないので、きっかり interval ごとに進む。
   useEffect(() => {
     if (paused || items.length < 2) return;
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const t = setInterval(() => go(index + 1), interval);
+    const t = setInterval(() => go(indexRef.current + 1), interval);
     return () => clearInterval(t);
-  }, [index, paused, items.length, interval]);
+  }, [paused, items.length, interval]);
 
   if (!items.length) return null;
 
