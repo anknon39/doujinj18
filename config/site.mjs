@@ -4,11 +4,11 @@ export const site = {
   description:
     '18歳以上の方向け。FANZA同人の売れ筋と新着を、ジャンル・タグ別のランキングでまとめたガイド。同人誌・同人ゲーム・音声作品（ASMR）を扱います。',
   // 公開URL（サイトマップ・検索結果の正規URLに使う）。独自ドメインにしたらここを変える
-  url: 'https://dmm18.pages.dev',
+  url: 'https://doujinj18.pages.dev',
   // Google Search Console の「HTMLタグ」確認コード（content="..." の中身だけ）
   googleVerification: '',
   // 記事を置くGitHubリポジトリ（下書き画面のリンクに使う）
-  repo: 'anknon39/dmm18',
+  repo: 'anknon39/doujinj18',
   // X（旧Twitter）アカウント。作ったらここに入れる
   x: { handle: '', url: '' },
   // 年齢確認で「いいえ」を選んだときの移動先（全年齢のサイトA）
@@ -42,6 +42,6 @@ export const dmm = {
 export const genres = dmm.genres;
 
 // 記事を置くGitHubリポジトリ（下書き画面からの公開に使う）
-export const repo = 'anknon39/dmm18';
+export const repo = 'anknon39/doujinj18';
 
 export const paths = { book: '/works/', tag: '/works/tag/', blog: '/works/blog/' };
