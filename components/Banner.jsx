@@ -4,7 +4,7 @@ import Link from 'next/link';
 import './banner.css';
 
 // トップのスライドバナー。横スクロール（スワイプ対応）＋ 自動送り ＋ 前後ボタン ＋ ドット。
-export default function Banner({ items, interval = 3000 }) {
+export default function Banner({ items, interval = 2200 }) {
   const track = useRef(null);
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
