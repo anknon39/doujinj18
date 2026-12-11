@@ -21,6 +21,8 @@ export const site = {
     : { handle: '', url: '' },
   // 年齢確認で「いいえ」を選んだときの移動先（全年齢のサイトA）
   exitUrl: 'https://book-affiliate.pages.dev/',
+  // Cloudflare Web Analytics の計測トークン（公開されても問題ない値）
+  analyticsToken: '0acce11abbef457bba20e9c071e3b986',
   // 成人向けサイト
   adult: true,
   // 投稿文で使う語（ダウンロード販売なので「配信」）

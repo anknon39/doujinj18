@@ -22,7 +22,17 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="ja">
-      <body>{children}</body>
+      <body>
+        {children}
+        {site.analyticsToken ? (
+          // Cloudflare Web Analytics（Cookieを使わず、個人を追跡しない）
+          <script
+            type="module"
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={JSON.stringify({ token: site.analyticsToken })}
+          />
+        ) : null}
+      </body>
     </html>
   );
 }
