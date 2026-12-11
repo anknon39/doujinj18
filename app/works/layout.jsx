@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { AgeOverlay } from '../../components/AgeGate';
-import { site, genres } from '../../config/site.mjs';
+import { site, genres, sister } from '../../config/site.mjs';
 import { updatedAt, isSample, builtAt } from '../../lib/books';
 
 // /works/ 以下は未確認のうちは年齢確認パネルで覆う（中身はHTMLに残す）
@@ -26,7 +26,10 @@ export default function BooksLayout({ children }) {
           <Link href="/works/about/">広告表記・運営者情報</Link>
           <Link href="/works/privacy/">プライバシーポリシー</Link>
           <a href="https://forms.gle/HK8FjqzrJSn55tkc9" target="_blank" rel="noopener">お問い合わせ</a>
-          <a href={site.x.url} target="_blank" rel="me noopener">X（{site.x.handle}）</a>
+          {site.x.url ? (
+            <a href={site.x.url} target="_blank" rel="me noopener">X（{site.x.handle}）</a>
+          ) : null}
+          <a href={sister.url}>姉妹サイト：{sister.name}（{sister.description}）</a>
         </p>
         <p>価格は取得時点の情報です。最新情報は FANZA でご確認ください。{!isSample && `（データ更新: ${new Date(updatedAt).toLocaleDateString('ja-JP', { timeZone: 'Asia/Tokyo' })}）`}
         </p>

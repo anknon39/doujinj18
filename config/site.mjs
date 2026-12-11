@@ -27,6 +27,9 @@ export const site = {
   releaseWord: '配信',
 };
 
+// 姉妹サイト（相互リンク）
+export const sister = { name: '本棚セレクト R18', description: '成人コミック', url: 'https://book-affiliate-18.pages.dev/books/' };
+
 export const dmm = {
   site: 'FANZA',
   storeName: 'FANZA同人',
