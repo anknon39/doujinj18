@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
-import { allBooks, getBook, getGenre } from '../../../lib/books';
+import { allBooks, getBook, getGenre, relatedBooks, lite } from '../../../lib/books';
+import RelatedWorks from '../../../components/RelatedWorks';
 import TagChips from '../../../components/TagChips';
 import Breadcrumb from '../../../components/Breadcrumb';
 import { BookJsonLd } from '../../../components/JsonLd';
@@ -30,6 +31,7 @@ export default async function BookPage({ params }) {
   const { id } = await params;
   const b = getBook(id);
   if (!b) notFound();
+  const related = lite(relatedBooks(b));
 
   return (
     <>
@@ -59,6 +61,13 @@ export default async function BookPage({ params }) {
         <p className="pr-note">※ 上のボタンはアフィリエイトリンク（広告）です。</p>
       </div>
     </article>
+    {related.length > 0 && (
+      <section>
+        <h2>同じタグが付いた作品</h2>
+        <p className="muted">開くたびに並び順が変わります。画像を押すとその作品のページへ移動します。</p>
+        <RelatedWorks books={related} />
+      </section>
+    )}
     </>
   );
 }
