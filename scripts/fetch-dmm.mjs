@@ -123,6 +123,8 @@ for (const g of dmm.genres) {
       // ジャンル(article_id)で絞り込む場合。音声作品だけを集めるときなどに使う
       ...(g.articleId ? { article: g.article || 'genre', article_id: String(g.articleId) } : {}),
     });
+    // そのジャンルにそもそも何件あるか。取得数が少ないときの切り分けに使う
+    console.log(`[${g.id}] 取得 ${(r.items || []).length}件 / FANZA側の総数 ${r.total_count ?? '不明'}件`);
     (r.items || []).forEach((it, i) => {
       const id = it.content_id;
       if (!id) return;
