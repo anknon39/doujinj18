@@ -3,6 +3,8 @@ import { site } from '../../../config/site.mjs';
 export const metadata = { title: '広告表記・運営者情報' };
 
 export default function About() {
+  // 運営者はXアカウント。未設定のときはサイト名で代替する
+  const owner = site.x.handle || site.name;
   return (
     <section className="prose">
       <h1>広告表記・運営者情報</h1>
@@ -16,8 +18,10 @@ export default function About() {
       <h2>掲載情報について</h2>
       <p>作品の情報・画像は FANZA Webサービスから取得しています。価格などは取得時点の情報で、変わっている場合があります。</p>
       <h2>運営者</h2>
-      <p>運営者名：and<br />
-        X（旧Twitter）：<a href={site.x.url} target="_blank" rel="me noopener">{site.x.handle}</a><br />
+      <p>運営者名：{owner}<br />
+        {site.x.url ? (
+          <>X（旧Twitter）：<a href={site.x.url} target="_blank" rel="me noopener">{site.x.handle}</a><br /></>
+        ) : null}
         お問い合わせ：<a href="https://forms.gle/HK8FjqzrJSn55tkc9" target="_blank" rel="noopener">お問い合わせフォーム</a></p>
     </section>
   );

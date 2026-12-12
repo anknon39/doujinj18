@@ -9,7 +9,7 @@
 export const settings = {
   "linkAffiliateId": "",
   "googleVerification": "",
-  "xHandle": "",
+  "xHandle": "@hondanaselect18",
   "genres": [
     { "id": "doujin", "label": "同人", "service": "doujin", "floor": "digital_doujin" },
     { "id": "ai", "label": "AI生成", "service": "doujin", "floor": "digital_doujin", "articleId": "160132", "hidden": true }
