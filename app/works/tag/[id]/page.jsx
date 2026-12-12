@@ -5,11 +5,11 @@ import FilterableGrid from '../../../../components/FilterableGrid';
 import TagChips from '../../../../components/TagChips';
 import Breadcrumb from '../../../../components/Breadcrumb';
 import { ItemListJsonLd } from '../../../../components/JsonLd';
-import { allTags, allTagsUnion, getTag, booksByTag, lite, getGenre } from '../../../../lib/books';
+import { allTags, getTag, booksByTag, lite, getGenre } from '../../../../lib/books';
 import { visibleGenres } from '../../../../config/site.mjs';
 
 export function generateStaticParams() {
-  const tags = allTagsUnion();
+  const tags = allTags();
   // 静的書き出しでは空だとエラーになるので、タグが無い時はダミーを1つ置く
   return tags.length ? tags.map((t) => ({ id: t.id })) : [{ id: 'none' }];
 }
@@ -36,8 +36,6 @@ export default async function TagPage({ params }) {
   const sections = visibleGenres
     .map((g) => ({ genre: g, books: booksByTag(tag.name, g.id) }))
     .filter((x) => x.books.length);
-  // AI生成は別立て（一覧には混ぜない）
-  const aiList = booksByTag(tag.name, undefined, { ai: true });
   const banner = list.slice(0, 5).map((b, i) => ({
     book: { isbn: b.isbn, title: b.title, author: b.author, price: b.price, image: b.image, caption: (b.caption || '').slice(0, 90) },
     badge: `#${tag.name} ${i + 1}位`,
@@ -70,16 +68,6 @@ export default async function TagPage({ params }) {
           />
         </section>
       ))}
-      {aiList.length > 0 && (
-        <section id="ai">
-          <h2>AI生成 ・ #{tag.name}</h2>
-          <p className="muted">
-            FANZAで「AI生成」ジャンルに入っている作品です。上の一覧には混ぜず、ここにまとめています。{aiList.length}点。
-            <Link href="/works/ai/"> AI生成の売れ筋をすべて見る →</Link>
-          </p>
-          <FilterableGrid books={lite(aiList)} ranked placeholder={`AI生成の #${tag.name} から探す`} />
-        </section>
-      )}
       {related.length > 0 && (
         <section>
           <h2>ほかのハッシュタグ</h2>

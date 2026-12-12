@@ -8,7 +8,7 @@ import { settings } from './settings.mjs';
 export const site = {
   name: '同人ピック',
   description:
-    '18歳以上の方向け。FANZA同人の売れ筋と新着を、タグ別のランキングでまとめたガイド。AI生成の作品は別ページに分けています。',
+    '18歳以上の方向け。FANZA同人の売れ筋と新着を、タグ別のランキングでまとめたガイド。同人誌・同人ゲームを扱います。',
   // 公開URL（サイトマップ・検索結果の正規URLに使う）。独自ドメインにしたらここを変える
   url: 'https://doujinj18.pages.dev',
   // Google Search Console の「HTMLタグ」確認コード（content="..." の中身だけ）
@@ -45,12 +45,8 @@ export const dmm = {
 
 export const genres = dmm.genres;
 
-// トップページやナビに出すジャンル。hidden: true のものはデータ取得専用で、
-// 一覧には出さない（AI生成は専用ページに分けているため）。
+// トップページやナビに出すジャンル。hidden: true のものはデータ取得専用で一覧に出さない。
 export const visibleGenres = genres.filter((g) => !g.hidden);
-
-// AI生成の作品を集めているジャンルのid
-export const AI_GENRE_ID = 'ai';
 
 // 記事を置くGitHubリポジトリ（下書き画面からの公開に使う）
 export const repo = 'anknon39/doujinj18';
