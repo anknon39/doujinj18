@@ -81,12 +81,24 @@ if (args.includes('--floors')) {
 // --genre-search <floor_id>：そのフロアで使えるジャンル（article_id）の一覧を表示して終了
 if (args.includes('--genre-search')) {
   const floorId = arg('--genre-search');
-  const r = await call('GenreSearch', { floor_id: floorId, hits: '500' });
   const want = (arg('--find') || '').toLowerCase();
-  for (const g of r.genre || []) {
-    if (want && !String(g.name).toLowerCase().includes(want)) continue;
-    console.log(`genre_id=${g.genre_id}  ${g.name}`);
+  // 1回500件までしか返らないので、全部出るまでoffsetを進める
+  let offset = 1;
+  let total = null;
+  let shown = 0;
+  while (true) {
+    const r = await call('GenreSearch', { floor_id: floorId, hits: '500', offset: String(offset) });
+    const list = r.genre || [];
+    if (total === null) total = Number(r.total_count ?? list.length);
+    for (const g of list) {
+      if (want && !String(g.name).toLowerCase().includes(want)) continue;
+      console.log(`genre_id=${g.genre_id}  ${g.name}`);
+      shown++;
+    }
+    offset += list.length;
+    if (!list.length || offset > total) break;
   }
+  console.log(`--- ジャンル総数 ${total}件 / 表示 ${shown}件`);
   process.exit(0);
 }
 
