@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { AgeOverlay } from '../../components/AgeGate';
-import { site, genres, sister } from '../../config/site.mjs';
+import { site, visibleGenres, sister } from '../../config/site.mjs';
 import { updatedAt, isSample, builtAt } from '../../lib/books';
 
 // /works/ 以下は未確認のうちは年齢確認パネルで覆う（中身はHTMLに残す）
@@ -13,9 +13,11 @@ export default function BooksLayout({ children }) {
       <header className="header">
         <Link href="/works/" className="logo">{site.name}</Link>
         <nav className="nav">
-          {genres.map((g) => (
+          {visibleGenres.map((g) => (
             <Link key={g.id} href={`/works/#${g.id}`}>{g.label}</Link>
           ))}
+          <Link href="/works/ai/">AI生成</Link>
+          <Link href="/works/non-ai/">AI生成を除く</Link>
           <Link href="/works/tag/">タグ別ランキング</Link>
           <Link href="/works/blog/">ブログ</Link>
         </nav>

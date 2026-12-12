@@ -12,6 +12,6 @@ export const settings = {
   "xHandle": "",
   "genres": [
     { "id": "doujin", "label": "同人", "service": "doujin", "floor": "digital_doujin" },
-    { "id": "asmr", "label": "ASMR・音声作品", "service": "doujin", "floor": "digital_doujin", "articleId": "160004" }
+    { "id": "ai", "label": "AI生成", "service": "doujin", "floor": "digital_doujin", "articleId": "160132", "hidden": true }
   ]
 };

@@ -43,7 +43,7 @@ function parseFile(text) {
   return JSON.parse(text.slice(i, j + 1));
 }
 
-const EMPTY_GENRE = { id: '', label: '', service: 'doujin', floor: '', articleId: '' };
+const EMPTY_GENRE = { id: '', label: '', service: 'doujin', floor: '', articleId: '', hidden: false };
 
 export default function ConfigEditor() {
   const [token, setToken] = useState('');
@@ -129,6 +129,8 @@ export default function ConfigEditor() {
           floor: g.floor.trim(),
           // 空のときはキーごと省く（指定なし＝フロア全体）
           ...(String(g.articleId || '').trim() ? { articleId: String(g.articleId).trim() } : {}),
+          // データは集めるがトップ・ナビには出さない（AI生成など）
+          ...(g.hidden ? { hidden: true } : {}),
         })),
     };
     if (!values.genres.length) {
@@ -238,6 +240,10 @@ export default function ConfigEditor() {
                     onChange={(e) => setGenre(i, 'articleId', e.target.value)}
                     placeholder="例: 160004（ASMR）"
                   />
+                </label>
+                <label className="cfg-check">
+                  <input type="checkbox" checked={!!g.hidden} onChange={(e) => setGenre(i, 'hidden', e.target.checked)} />
+                  <span>データは集めるが、トップページとナビには出さない</span>
                 </label>
                 <button type="button" className="cfg-del" onClick={() => setGenres((gs) => gs.filter((_, n) => n !== i))}>
                   このジャンルを削除
