@@ -3,8 +3,8 @@ import { site } from '../../../config/site.mjs';
 export const metadata = { title: '広告表記・運営者情報' };
 
 export default function About() {
-  // 運営者はXアカウント。未設定のときはサイト名で代替する
-  const owner = site.x.handle || site.name;
+  // 運営者名はサイト名＋管理人
+  const owner = `${site.name}管理人`;
   return (
     <section className="prose">
       <h1>広告表記・運営者情報</h1>
