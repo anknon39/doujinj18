@@ -30,7 +30,11 @@ export const site = {
 };
 
 // 姉妹サイト（相互リンク）
-export const sister = { name: '本棚セレクト R18', description: '成人コミック', url: 'https://book-affiliate-18.pages.dev/books/' };
+// 姉妹サイト（相互リンク）。並び順どおりにフッターへ出る。
+export const sisters = [
+  { name: '本棚セレクト R18', description: '成人コミック', url: 'https://book-affiliate-18.pages.dev/books/' },
+  { name: 'ASMRピック', description: 'FANZA同人の音声作品', url: 'https://asmrpick.pages.dev/asmr/' },
+];
 
 export const dmm = {
   site: 'FANZA',
