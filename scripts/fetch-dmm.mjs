@@ -102,6 +102,26 @@ if (args.includes('--genre-search')) {
   process.exit(0);
 }
 
+// --formats <floor>：そのフロア（＋--article）の作品形式の内訳を出す
+if (args.includes('--formats')) {
+  const floor = arg('--formats');
+  const r = await call('ItemList', {
+    site: 'FANZA', service: 'doujin', floor, sort: 'rank', hits: '100',
+    ...(arg('--article') ? { article: 'genre', article_id: arg('--article') } : {}),
+  });
+  const c = {};
+  for (const it of r.items || []) {
+    const m = /\/digital\/([^/]+)\//.exec(it.imageURL?.large || it.imageURL?.list || '');
+    const k = m ? m[1] : '(不明)';
+    (c[k] = c[k] || []).push(it.title);
+  }
+  console.log(`総数 ${r.total_count} / 取得 ${(r.items || []).length}`);
+  for (const [k, v] of Object.entries(c).sort((a, b) => b[1].length - a[1].length)) {
+    console.log(`  ${k.padEnd(14)}${String(v.length).padStart(4)}件  例: ${v[0].slice(0, 40)}`);
+  }
+  process.exit(0);
+}
+
 // --dump-item <floor>：APIが返す生データを1件そのまま出す（使えるフィールドの確認用）
 if (args.includes('--dump-item')) {
   const floor = arg('--dump-item');
@@ -171,6 +191,9 @@ for (const g of dmm.genres) {
         salesDate: (it.date || '').slice(0, 10).replace(/^(\d{4})-(\d{2})-(\d{2})$/, (_, y, m, d) => `${y}年${+m}月${+d}日`),
         caption: '',
         image: it.imageURL?.large || it.imageURL?.list || '',
+        // 作品形式。画像の置き場所がそのまま形式になっている
+        // （voice=音声 / comic=同人誌 / cg=CG集 / game=ゲーム）
+        format: (/\/digital\/([^/]+)\//.exec(it.imageURL?.large || it.imageURL?.list || '') || [])[1] || '',
         storeUrl: toLinkUrl(it.affiliateURL || it.URL),
         store: dmm.storeName,
         reviewAverage: Number(it.review?.average) || 0,

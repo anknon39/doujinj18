@@ -43,3 +43,13 @@ jobs:
           DMM_API_ID: ${{ secrets.DMM_API_ID }}
           DMM_AFFILIATE_ID: ${{ secrets.DMM_AFFILIATE_ID }}
         run: node scripts/fetch-dmm.mjs --dump-item "${{ inputs.dump_floor }}" --article "${{ inputs.find }}"
+      - name: Formats
+        if: inputs.dump_floor != ''
+        env:
+          DMM_API_ID: ${{ secrets.DMM_API_ID }}
+          DMM_AFFILIATE_ID: ${{ secrets.DMM_AFFILIATE_ID }}
+        run: |
+          for g in "" 15 160004 160056 160001; do
+            echo "### article_id=$g"
+            node scripts/fetch-dmm.mjs --formats "${{ inputs.dump_floor }}" --article "$g"
+          done
