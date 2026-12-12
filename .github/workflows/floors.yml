@@ -13,6 +13,10 @@ on:
         description: 'ジャンル名の絞り込み（部分一致）'
         required: false
         default: ''
+      dump_floor:
+        description: '生データを1件出すフロア（例 digital_doujin）'
+        required: false
+        default: ''
 
 jobs:
   floors:
@@ -33,3 +37,9 @@ jobs:
           DMM_API_ID: ${{ secrets.DMM_API_ID }}
           DMM_AFFILIATE_ID: ${{ secrets.DMM_AFFILIATE_ID }}
         run: node scripts/fetch-dmm.mjs --genre-search "${{ inputs.floor_id }}" --find "${{ inputs.find }}"
+      - name: Dump raw item
+        if: inputs.dump_floor != ''
+        env:
+          DMM_API_ID: ${{ secrets.DMM_API_ID }}
+          DMM_AFFILIATE_ID: ${{ secrets.DMM_AFFILIATE_ID }}
+        run: node scripts/fetch-dmm.mjs --dump-item "${{ inputs.dump_floor }}" --article "${{ inputs.find }}"

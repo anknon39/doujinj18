@@ -102,6 +102,20 @@ if (args.includes('--genre-search')) {
   process.exit(0);
 }
 
+// --dump-item <floor>：APIが返す生データを1件そのまま出す（使えるフィールドの確認用）
+if (args.includes('--dump-item')) {
+  const floor = arg('--dump-item');
+  const r = await call('ItemList', {
+    site: 'FANZA', service: 'doujin', floor, sort: 'rank', hits: '3',
+    ...(arg('--article') ? { article: 'genre', article_id: arg('--article') } : {}),
+  });
+  for (const it of (r.items || []).slice(0, 2)) {
+    console.log(JSON.stringify(it, null, 1));
+    console.log('-----');
+  }
+  process.exit(0);
+}
+
 const configPath = resolve(arg('--config') || 'config/site.mjs');
 const outPath = resolve(arg('--out') || 'data/books.json');
 const { dmm } = await import(pathToFileURL(configPath).href);
