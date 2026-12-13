@@ -104,7 +104,8 @@ function svg({ title, footer }) {
 
 function build(slug, data) {
   const title = data.title || slug;
-  const footer = data.ogFooter || 'FANZAブックス 売れ筋100作品のデータから';
+  // 既定の文言。記事ごとに変えたいときは front matter に ogFooter を書く。
+  const footer = data.ogFooter || 'FANZA同人の売れ筋データから';
   const svgPath = path.join(OUT, `${slug}.svg`);
   const pngPath = path.join(OUT, `${slug}.png`);
   fs.writeFileSync(svgPath, svg({ title, footer }));
@@ -130,5 +131,5 @@ if (fs.existsSync(POSTS)) {
 }
 
 // 記事以外のページ用の既定画像
-build('default', { title: site.name, ogFooter: '成人コミックの売れ筋をタグ別ランキングでまとめたガイド' });
+build('default', { title: site.name, ogFooter: 'FANZA同人の売れ筋をタグ別ランキングでまとめたガイド' });
 console.log(`default.png も作成。記事ぶん ${n}件。`);
