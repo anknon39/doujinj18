@@ -1,6 +1,6 @@
 // X（旧Twitter）用の投稿文を自動生成する。
-// data/books.json から、売れ筋とハッシュタグまとめの下書きを作って data/posts.md に書き出す。
-// 評価が高く配信から半年以上たった作品だけを対象にする（条件は下の MIN_* を参照）。
+// data/books.json から、新作・売れ筋・ハッシュタグまとめの下書きを作って data/posts.md に書き出す。
+// 新作枠以外は、評価が高く配信から半年以上たった作品だけを対象にする（条件は下の MIN_* を参照）。
 //
 //   node scripts/make-posts.mjs                      … 既定の設定で生成
 //   node scripts/make-posts.mjs --count 20           … 本数を変える
@@ -29,14 +29,21 @@ const count = Number(arg('--count', '12'));
 
 const { site, genres, paths } = await import(pathToFileURL(configPath).href);
 const data = JSON.parse(await readFile(dataPath, 'utf8'));
-const books = data.books || [];
+const POST_DROP_TAGS = new Set(['デモ・体験版あり', '専売', '独占配信', '注目サークル', '新規サークル', '男性向け', '成人向け', '独占販売', '先行販売']);
+const EVENT_TAG = /^(コミケ|コミティア|例大祭|サンクリ|エアコミケ)/;
+const books = (data.books || []).map((b) => ({
+  ...b,
+  // サイト側で落としているタグは投稿にも出さない（lib/books.js と同じ内容にすること）
+  tags: (b.tags || []).filter((t) => !POST_DROP_TAGS.has(t) && !EVENT_TAG.test(t)),
+}));
+
 
 // ---- X に出す作品の条件 ----
 // 評価が高く、配信から半年以上たっているものだけを投稿する。
 // 出たばかりの作品や、評価が定まっていない作品は出さない。
 const MIN_DAYS = 180;          // 配信から半年
 const MIN_REVIEWS = 5;         // これ未満はレビューが少なすぎて評価を信用しない
-const MIN_RATING = 4.2;        // 補正後の評価の下限
+const MIN_RATING = 4.0;        // 補正後の評価の下限
 const MIN_RAW_RATING = 4.0;    // 素の評価の下限。補正だけだと低評価の作品が平均に引き上げられて通ってしまう
 
 const parseDate = (s) => {
@@ -118,7 +125,45 @@ function fit(lines, url) {
 
 const posts = [];
 
-// ---- 1. ジャンル別の売れ筋 ----
+// ---- 1. æ°ä½ï¼å£²ä¸ä¸ä½10ä½ããã©ã³ãã ï¼ ----
+// ãã®æ ã ãã¯è©ä¾¡ã¨æ¥æ°ã®æ¡ä»¶ãéããªããå£²ãã¦ããä»ã®ä½åãåºãããã®æ ã
+const NEW_PICKS = 2;
+const topSellers = [...books]
+  .filter((b) => !b.archived)
+  .sort((a, b) => bestRank(a) - bestRank(b))
+  .slice(0, 10);
+const shuffled = topSellers
+  .map((b) => ({ b, k: Math.random() }))
+  .sort((x, y) => x.k - y.k)
+  .map((x) => x.b);
+// 順位はジャンルごとに付いているので、どのジャンルの順位かを添える。
+// 添えないと、ジャンルが複数あるサイトで「1位」ばかり並んで意味が通らない。
+const rankLabel = (b) => {
+  const entries = Object.entries(b.rank || {});
+  if (!entries.length) return '';
+  const [id, n] = entries.sort((x, y) => x[1] - y[1])[0];
+  const label = genres.length > 1 ? (genres.find((g) => g.id === id)?.label ?? '') : '';
+  return `${label ? `${label} ` : ''}${n}位`;
+};
+
+for (const b of shuffled.slice(0, NEW_PICKS)) {
+  const fresh = daysSinceRelease(b) >= 0 && daysSinceRelease(b) <= 90;
+  const review = b.reviewCount ? `★${b.reviewAverage}（${b.reviewCount}件）` : '';
+  const body = fit(
+    [
+      `【${fresh ? '新作' : '売れ筋'} ${rankLabel(b)}】${b.title}`,
+      b.author ? `${b.author}` : '',
+      [b.salesDate && `${b.salesDate} ${site.releaseWord || '発売'}`, yen(b.price), review]
+        .filter(Boolean)
+        .join('　'),
+      hashtags(b.tags),
+    ],
+    true
+  );
+  posts.push({ kind: '新作', body, url: bookUrl(b), image: b.image, store: b.storeUrl });
+}
+
+// ---- 2. ã¸ã£ã³ã«å¥ã®å£²ãç­ ----
 for (const g of genres) {
   const list = pool
     .filter((b) => (b.genres || []).includes(g.id))
@@ -139,7 +184,7 @@ for (const g of genres) {
   }
 }
 
-// ---- 2. ハッシュタグまとめ ----
+// ---- 3. ハッシュタグまとめ ----
 const tagCounts = new Map();
 for (const b of pool) for (const t of b.tags || []) tagCounts.set(t, (tagCounts.get(t) || 0) + 1);
 const topTags = [...tagCounts.entries()].filter(([, n]) => n >= 3).sort((a, b) => b[1] - a[1]).slice(0, 4);
@@ -165,8 +210,8 @@ const picked = posts.slice(0, count);
 const head = [
   `# 投稿ドラフト（${today} 時点 / ${picked.length}本）`,
   '',
-  `対象: レビュー${MIN_REVIEWS}件以上・評価${MIN_RAW_RATING}以上（補正後${MIN_RATING}以上）・配信から${MIN_DAYS}日以上たった作品のみ`,
-  `（条件を満たす作品 ${pool.length}件 / 全${books.length}件）`,
+  `対象: レビュー${MIN_REVIEWS}件以上・評価${MIN_RAW_RATING}以上（補正後${MIN_RATING}以上）・配信から${MIN_DAYS}日以上（${pool.length}件 / 全${books.length}件）`,
+  `新作枠は上の条件を通さず、売上上位10位からランダムに${NEW_PICKS}本`,
   '',
   '`scripts/make-posts.mjs` が自動生成しています。手を入れてから投稿してください。',
   'そのまま投稿すると自動生成の文章が並ぶだけになるので、一言でも自分の感想を足すと伸びます。',
