@@ -17,6 +17,7 @@ export default function BooksLayout({ children }) {
             <Link key={g.id} href={`/works/#${g.id}`}>{g.label}</Link>
           ))}
           <Link href="/works/circle/">サークル別</Link>
+          <Link href="/works/new/">新着</Link>
           <Link href="/works/tag/">タグ別ランキング</Link>
           <Link href="/works/blog/">ブログ</Link>
         </nav>

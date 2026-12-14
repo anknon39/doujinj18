@@ -14,6 +14,7 @@ export default function sitemap() {
 
     { url: u('/works/circle/'), lastModified, changeFrequency: 'daily', priority: 0.8 },
     ...pagedCircles().map((c) => ({ url: u(`/works/circle/${c.id}/`), lastModified, changeFrequency: 'weekly', priority: 0.6 })),
+    { url: u('/works/new/'), lastModified, changeFrequency: 'daily', priority: 0.8 },
     { url: u('/works/tag/'), lastModified, changeFrequency: 'daily', priority: 0.8 },
     ...allTags().map((t) => ({ url: u(`/works/tag/${t.id}/`), lastModified, changeFrequency: 'daily', priority: 0.6 })),
     ...allBooks.map((b) => ({ url: u(`/works/${b.isbn}/`), lastModified, changeFrequency: 'weekly', priority: 0.5 })),
