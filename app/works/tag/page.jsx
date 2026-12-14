@@ -65,15 +65,19 @@ export default function TagIndexPage() {
                     <span className="num">{t.count}点</span>
                   </div>
                   <p className="label">このタグの注目作</p>
-                  <ul>
-                    {t.top.map((b) => (
-                      <li key={b.isbn}>
-                        <Link href={`/works/${b.isbn}/`}>{b.title}</Link>
-                        <br />
+                  <ul className="tagrank-top">
+                  {t.top.map((b) => (
+                    <li key={b.isbn}>
+                      <Link href={`/works/${b.isbn}/`}>
+                        <span className="cover">
+                          {b.image ? <img src={b.image} alt="" loading="lazy" /> : <span className="noimg">NO IMAGE</span>}
+                        </span>
+                        <span className="t">{b.title}</span>
                         <span className="price">{b.price.toLocaleString('ja-JP')}円</span>
-                      </li>
-                    ))}
-                  </ul>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
                   <Link href={`/works/tag/${t.id}/#${genre.id}`} className="more">
                     #{t.name} の{t.count}点をすべて見る →
                   </Link>
