@@ -20,7 +20,7 @@ export const site = {
     ? { handle: settings.xHandle, url: `https://x.com/${settings.xHandle.replace(/^@/, '')}` }
     : { handle: '', url: '' },
   // 年齢確認で「いいえ」を選んだときの移動先（全年齢のサイトA）
-  exitUrl: 'https://www.yahoo.co.jp/',
+  exitUrl: 'https://www.dmm.com/',
   // Cloudflare Web Analytics の計測トークン（公開されても問題ない値）
   analyticsToken: '0acce11abbef457bba20e9c071e3b986',
   // 成人向けサイト
