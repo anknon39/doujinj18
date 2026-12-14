@@ -8,7 +8,7 @@
 //    キーは GitHub の Secrets に入れてください。
 export const settings = {
   "linkAffiliateId": "",
-  "googleVerification": "",
+  "googleVerification": "5ncOoMcmi68ouDYgZSvUKoCdE23Bl0R23NENQqSCABQ",
   "xHandle": "@hondanaselect18",
   "genres": [
     { "id": "doujin", "label": "同人", "service": "doujin", "floor": "digital_doujin" }

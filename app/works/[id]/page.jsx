@@ -8,7 +8,7 @@ import { site } from '../../../config/site.mjs';
 
 export function generateStaticParams() {
   // 静的書き出しでは空だとエラーになるので、データが無い時はダミーを1つ置く
-  return allBooks.length ? allBooks.map((b) => ({ id: b.isbn })) : [{ id: 'none' }];
+  return pageBooks.length ? pageBooks.map((b) => ({ id: b.isbn })) : [{ id: 'none' }];
 }
 
 export async function generateMetadata({ params }) {
