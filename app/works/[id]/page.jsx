@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { allBooks, getBook, getGenre, relatedBooks, lite } from '../../../lib/books';
+import { pageBooks, getBook, getGenre, relatedBooks, lite } from '../../../lib/books';
 import RelatedWorks from '../../../components/RelatedWorks';
 import TagChips from '../../../components/TagChips';
 import Breadcrumb from '../../../components/Breadcrumb';

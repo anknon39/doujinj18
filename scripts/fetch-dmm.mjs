@@ -211,11 +211,65 @@ for (const g of dmm.genres) {
   await sleep(1000);
 }
 
+// 一度載せた作品は、ランキングから外れても消さずに残す。
+// 消すとページが404になり、検索から流入していた実績ごと失う。
+// 残したものは archived を立て、一覧やランキングには出さない。
+let previous = [];
+try {
+  previous = JSON.parse(await readFile(outPath, 'utf8')).books || [];
+} catch {
+  previous = [];
+}
+
+// data/revive.txt に content_id を並べると、その作品を取り直して復活させる
+try {
+  const ids = (await readFile(new URL('../data/revive.txt', import.meta.url), 'utf8'))
+    .split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#'));
+  const have = new Set([...books.keys(), ...previous.map((b) => b.isbn)]);
+  for (const cid of ids.filter((id) => !have.has(id))) {
+    try {
+      const r = await call('ItemList', { site: dmm.site, service: dmm.genres[0].service, floor: dmm.genres[0].floor, cid, hits: '1' });
+      const it = (r.items || [])[0];
+      if (!it) { console.log(`復活できず（FANZAに無い）: ${cid}`); continue; }
+      previous.push({
+        isbn: it.content_id,
+        title: it.title,
+        author: pick(it.iteminfo?.author),
+        publisher: pick(it.iteminfo?.manufacture) || pick(it.iteminfo?.label) || '',
+        price: Number(String(it.prices?.price ?? '').replace(/[^\d]/g, '')) || null,
+        salesDate: (it.date || '').slice(0, 10).replace(/^(\d{4})-(\d{2})-(\d{2})$/, (_, y, m, d) => `${y}年${+m}月${+d}日`),
+        caption: '',
+        image: it.imageURL?.large || it.imageURL?.list || '',
+        storeUrl: toLinkUrl(it.affiliateURL || it.URL),
+        store: dmm.storeName,
+        reviewAverage: Number(it.review?.average) || 0,
+        reviewCount: Number(it.review?.count) || 0,
+        tags: Array.isArray(it.iteminfo?.genre) ? it.iteminfo.genre.map((x) => x.name).filter(Boolean) : [],
+        genres: [],
+        rank: {},
+      });
+      console.log(`復活: ${cid} ${it.title}`);
+    } catch (e) {
+      console.error(`復活に失敗 ${cid}: ${e.message}`);
+    }
+    await sleep(1000);
+  }
+} catch {}
+
 if (books.size === 0) {
   console.error('1件も取得できなかったので保存しません');
   process.exit(1);
 }
 
-const out = { updatedAt: new Date().toISOString(), sample: false, source: 'dmm', books: [...books.values()] };
+const carried = previous
+  .filter((b) => !books.has(b.isbn))
+  .map((b) => ({ ...b, archived: true, rank: {} }));
+
+const out = {
+  updatedAt: new Date().toISOString(),
+  sample: false,
+  source: 'dmm',
+  books: [...books.values(), ...carried],
+};
 await writeFile(outPath, JSON.stringify(out, null, 1));
 console.log(`保存: ${books.size}点 → ${outPath}`);
