@@ -16,6 +16,7 @@ export default function BooksLayout({ children }) {
           {visibleGenres.map((g) => (
             <Link key={g.id} href={`/works/#${g.id}`}>{g.label}</Link>
           ))}
+          <Link href="/works/circle/">サークル別</Link>
           <Link href="/works/tag/">タグ別ランキング</Link>
           <Link href="/works/blog/">ブログ</Link>
         </nav>
