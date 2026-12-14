@@ -21,7 +21,7 @@ export const site = {
     : { handle: '', url: '' },
   // 年齢確認で「いいえ」を選んだときの移動先。自社の全年齢サイト「ブックピック」。
   // ここへは一方向のみ。向こうからこちらへ戻る導線は作らない。
-  exitUrl: 'https://mangadmm.pages.dev/books/',
+  exitUrl: 'https://mangadmmselect.pages.dev/books/',
   // Cloudflare Web Analytics の計測トークン（公開されても問題ない値）
   analyticsToken: '0acce11abbef457bba20e9c071e3b986',
   // 成人向けサイト
