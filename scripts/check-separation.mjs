@@ -5,6 +5,10 @@ import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
 const ADULT = ['book-affiliate-18.pages.dev', 'doujinj18.pages.dev', 'asmrpick.pages.dev'];
+// 絶対に成人向けと結び付けない全年齢サイト。
+// ブックピック（dmmbooks-pick）はここに入れない。年齢確認で「18歳未満」を
+// 選んだ人の行き先として、成人向けサイトから一方向にリンクする決まりのため。
+// ブックピック側は allages で検査し、成人向けへ戻る導線が無いことを保証する。
 const ALLAGES = ['book-affiliate.pages.dev'];
 
 const side = process.argv[2]; // 'adult' または 'allages'
