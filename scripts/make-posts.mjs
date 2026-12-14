@@ -1,5 +1,6 @@
 // X（旧Twitter）用の投稿文を自動生成する。
-// data/books.json から、売れ筋・新着・ハッシュタグまとめの3種類の下書きを作って data/posts.md に書き出す。
+// data/books.json から、売れ筋とハッシュタグまとめの下書きを作って data/posts.md に書き出す。
+// 評価が高く配信から半年以上たった作品だけを対象にする（条件は下の MIN_* を参照）。
 //
 //   node scripts/make-posts.mjs                      … 既定の設定で生成
 //   node scripts/make-posts.mjs --count 20           … 本数を変える
@@ -29,6 +30,41 @@ const count = Number(arg('--count', '12'));
 const { site, genres, paths } = await import(pathToFileURL(configPath).href);
 const data = JSON.parse(await readFile(dataPath, 'utf8'));
 const books = data.books || [];
+
+// ---- X に出す作品の条件 ----
+// 評価が高く、配信から半年以上たっているものだけを投稿する。
+// 出たばかりの作品や、評価が定まっていない作品は出さない。
+const MIN_DAYS = 180;          // 配信から半年
+const MIN_REVIEWS = 5;         // これ未満はレビューが少なすぎて評価を信用しない
+const MIN_RATING = 4.2;        // 補正後の評価の下限
+const MIN_RAW_RATING = 4.0;    // 素の評価の下限。補正だけだと低評価の作品が平均に引き上げられて通ってしまう
+
+const parseDate = (s) => {
+  const m = /(\d{4})年(\d{1,2})月(\d{1,2})日/.exec(s || '');
+  return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null;
+};
+const daysSinceRelease = (b) => {
+  const d = parseDate(b.salesDate);
+  return d ? (Date.now() - d.getTime()) / 86400000 : -1;
+};
+
+// レビュー数が少ない作品が★5で上位に来ないよう、全体平均に寄せて補正する。
+const C = 10;
+const totalReviews = books.reduce((s, b) => s + (b.reviewCount || 0), 0);
+const siteMean = totalReviews
+  ? books.reduce((s, b) => s + (b.reviewAverage || 0) * (b.reviewCount || 0), 0) / totalReviews
+  : 0;
+const rating = (b) =>
+  (C * siteMean + (b.reviewAverage || 0) * (b.reviewCount || 0)) / (C + (b.reviewCount || 0));
+
+const postable = (b) =>
+  !b.archived &&
+  (b.reviewCount || 0) >= MIN_REVIEWS &&
+  (b.reviewAverage || 0) >= MIN_RAW_RATING &&
+  rating(b) >= MIN_RATING &&
+  daysSinceRelease(b) >= MIN_DAYS;
+
+const pool = books.filter(postable);
 
 // ---- X の文字数（全角は2文字、URLは一律23文字として数える。上限280） ----
 const LIMIT = 280;
@@ -84,7 +120,7 @@ const posts = [];
 
 // ---- 1. ジャンル別の売れ筋 ----
 for (const g of genres) {
-  const list = books
+  const list = pool
     .filter((b) => (b.genres || []).includes(g.id))
     .sort((a, b) => (a.rank?.[g.id] ?? 999) - (b.rank?.[g.id] ?? 999))
     .slice(0, 3);
@@ -103,26 +139,12 @@ for (const g of genres) {
   }
 }
 
-// ---- 2. 新着 ----
-for (const b of [...books].sort((a, b) => String(b.salesDate).localeCompare(String(a.salesDate))).slice(0, 4)) {
-  const body = fit(
-    [
-      `【新着】${b.title}`,
-      b.author ? `${b.author}` : '',
-      [b.salesDate && `${b.salesDate} ${site.releaseWord || '発売'}`, yen(b.price)].filter(Boolean).join('　'),
-      hashtags(b.tags),
-    ],
-    true
-  );
-  posts.push({ kind: '新着', body, url: bookUrl(b), image: b.image, store: b.storeUrl });
-}
-
-// ---- 3. ハッシュタグまとめ ----
+// ---- 2. ハッシュタグまとめ ----
 const tagCounts = new Map();
-for (const b of books) for (const t of b.tags || []) tagCounts.set(t, (tagCounts.get(t) || 0) + 1);
+for (const b of pool) for (const t of b.tags || []) tagCounts.set(t, (tagCounts.get(t) || 0) + 1);
 const topTags = [...tagCounts.entries()].filter(([, n]) => n >= 3).sort((a, b) => b[1] - a[1]).slice(0, 4);
 for (const [name, n] of topTags) {
-  const top3 = books
+  const top3 = pool
     .filter((b) => (b.tags || []).includes(name))
     .sort((a, b) => bestRank(a) - bestRank(b))
     .slice(0, 3);
@@ -142,6 +164,9 @@ const picked = posts.slice(0, count);
 
 const head = [
   `# 投稿ドラフト（${today} 時点 / ${picked.length}本）`,
+  '',
+  `対象: レビュー${MIN_REVIEWS}件以上・評価${MIN_RAW_RATING}以上（補正後${MIN_RATING}以上）・配信から${MIN_DAYS}日以上たった作品のみ`,
+  `（条件を満たす作品 ${pool.length}件 / 全${books.length}件）`,
   '',
   '`scripts/make-posts.mjs` が自動生成しています。手を入れてから投稿してください。',
   'そのまま投稿すると自動生成の文章が並ぶだけになるので、一言でも自分の感想を足すと伸びます。',

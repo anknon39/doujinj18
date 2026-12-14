@@ -1,4 +1,7 @@
-# 投稿ドラフト（2026/12/14 時点 / 11本）
+# 投稿ドラフト（2026/12/15 時点 / 4本）
+
+対象: レビュー5件以上・評価4以上（補正後4.2以上）・配信から180日以上たった作品のみ
+（条件を満たす作品 12件 / 全101件）
 
 `scripts/make-posts.mjs` が自動生成しています。手を入れてから投稿してください。
 そのまま投稿すると自動生成の文章が並ぶだけになるので、一言でも自分の感想を足すと伸びます。
@@ -10,120 +13,46 @@
 センシティブに設定しておいてください。未設定のまま投稿すると凍結の対象になります。
 
 ---
-## 1. 同人 ランキング　（212 / 280 文字）
+## 1. 同人 ランキング　（176 / 280 文字）
 ```
-【同人 売れ筋1位】
-バ先の弱気な売れ残り熟女（35）は押しに弱くて…〜褒めまくったら即陥落。気付けばイチャラブ生セックスするまで沼った話〜 ／ ひげふらい
-990円　★4.91（220件）
-#制服 #熟女 #巨乳
-https://doujinj18.pages.dev/works/d_783660/
+【同人 売れ筋29位】
+本校の全女子生徒の上の口と下の口は仲良し放題だって知ってるのは俺だけ？！その2 ／ 翁計画
+484円　★4.92（66件）
+#制服 #学園もの #ギャル
+https://doujinj18.pages.dev/works/d_753975/
 ```
-- 公式の表紙画像：https://doujin-assets.dmm.co.jp/digital/comic/d_783660/d_783660pl.jpg
-- ストアへの直リンク（サイトを経由させない場合）：https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_783660%2F&af_id=bookafi-990&ch=api
+- 公式の表紙画像：https://doujin-assets.dmm.co.jp/digital/comic/d_753975/d_753975pl.jpg
+- ストアへの直リンク（サイトを経由させない場合）：https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_753975%2F&af_id=bookafi-990&ch=api
 
-## 2. 同人 ランキング　（161 / 280 文字）
+## 2. 同人 ランキング　（182 / 280 文字）
 ```
-【同人 売れ筋2位】
-催●学園風俗ひゅぷらば総集編1＋学園祭アイドルコンサート編 ／ スタジオ☆ひまわり
-3,740円　★5（4件）
-#処女 #学園もの #熟女
-https://doujinj18.pages.dev/works/d_846575/
+【同人 売れ筋43位】
+地味でブスだと思ってた新人清掃員の裏垢特定 粘着SEXで彼氏と別れさせた物語 VIP 総集編 ／ 69ちゃんねる
+1,980円　★4.2（5件）
+#辱め #制服 #巨乳
+https://doujinj18.pages.dev/works/d_747101/
 ```
-- 公式の表紙画像：https://doujin-assets.dmm.co.jp/digital/comic/d_846575/d_846575pl.jpg
-- ストアへの直リンク（サイトを経由させない場合）：https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_846575%2F&af_id=bookafi-990&ch=api
+- 公式の表紙画像：https://doujin-assets.dmm.co.jp/digital/comic/d_747101/d_747101pl.jpg
+- ストアへの直リンク（サイトを経由させない場合）：https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_747101%2F&af_id=bookafi-990&ch=api
 
-## 3. 同人 ランキング　（209 / 280 文字）
+## 3. 同人 ランキング　（133 / 280 文字）
 ```
-【同人 売れ筋3位】
-俺だけが常識改変できるテレビ番組 〜生放送のまま、女子アナもお天気お姉さんも脱がせてハメて生放送〜 ／ もしもえっち
-2,145円　★4.61（2340件）
-#音声付き #裸エプロン #巨乳
-https://doujinj18.pages.dev/works/d_850971/
+【同人 売れ筋54位】
+ガチ恋フーゾク総集編 ／ 童夢（さくらんぼ農園）
+1,430円　★4.84（37件）
+#巨乳 #童貞 #中出し
+https://doujinj18.pages.dev/works/d_609061/
 ```
-- 公式の表紙画像：https://doujin-assets.dmm.co.jp/digital/game/d_850971/d_850971pl.jpg
-- ストアへの直リンク（サイトを経由させない場合）：https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_850971%2F&af_id=bookafi-990&ch=api
+- 公式の表紙画像：https://doujin-assets.dmm.co.jp/digital/comic/d_609061/d_609061pl.jpg
+- ストアへの直リンク（サイトを経由させない場合）：https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_609061%2F&af_id=bookafi-990&ch=api
 
-## 4. 新着　（113 / 280 文字）
+## 4. タグまとめ　（250 / 280 文字）
 ```
-【新着】エロ物件 逃げ場のない部屋
-ももまろ
-2026年9月2日 配信　990円
-#巨乳 #中出し #フェラ
-https://doujinj18.pages.dev/works/d_809121/
-```
-- 公式の表紙画像：https://doujin-assets.dmm.co.jp/digital/comic/d_809121/d_809121pl.jpg
-- ストアへの直リンク（サイトを経由させない場合）：https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_809121%2F&af_id=bookafi-990&ch=api
-
-## 5. 新着　（147 / 280 文字）
-```
-【新着】憧れの爆乳奥さんに生でびゅるびゅるする中出し不倫生活
-純正九蓮宝燈
-2026年9月27日 配信　385円
-#クンニ #人妻主婦 #巨乳
-https://doujinj18.pages.dev/works/d_828017/
-```
-- 公式の表紙画像：https://doujin-assets.dmm.co.jp/digital/comic/d_828017/d_828017pl.jpg
-- ストアへの直リンク（サイトを経由させない場合）：https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_828017%2F&af_id=bookafi-990&ch=api
-
-## 6. 新着　（193 / 280 文字）
-```
-【新着】元カノと同窓会で再会、終電逃して相部屋に。〜お互い結婚間近で浮気セックスしてしまいました〜
-バケツプリン
-2026年8月8日 配信　550円
-#巨乳 #寝取り寝取られNTR #中出し
-https://doujinj18.pages.dev/works/d_761554/
-```
-- 公式の表紙画像：https://doujin-assets.dmm.co.jp/digital/comic/d_761554/d_761554pl.jpg
-- ストアへの直リンク（サイトを経由させない場合）：https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_761554%2F&af_id=bookafi-990&ch=api
-
-## 7. 新着　（171 / 280 文字）
-```
-【新着】ダウナー巨乳の先輩が発明した性欲測定器でむっつりバレしてマゾチンポ開発された件
-性的初期衝動
-2026年8月28日 配信　660円
-#巨乳 #中出し #フェラ
-https://doujinj18.pages.dev/works/d_769959/
-```
-- 公式の表紙画像：https://doujin-assets.dmm.co.jp/digital/comic/d_769959/d_769959pl.jpg
-- ストアへの直リンク（サイトを経由させない場合）：https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_769959%2F&af_id=bookafi-990&ch=api
-
-## 8. タグまとめ　（323 / 280 文字）
-```
-#男性向け の人気作…
-1. バ先の弱気な売れ残り熟女（35）は押しに弱くて…〜褒めまくったら即陥落。気付けばイチャラブ生セックスするまで沼った話〜
-2. 催●学園風俗ひゅぷらば総集編1＋学園祭アイドルコンサート編
-3. 俺だけが常識改変できるテレビ番組 〜生放送のまま、女子アナもお天気お姉さんも脱がせてハメて生放送〜
+#男性向け の人気作まとめ（12作品）
+1. 本校の全女子生徒の上の口と下の口は仲良し放題だって知ってるのは俺だけ？！その2
+2. 地味でブスだと思ってた新人清掃員の裏垢特定 粘着SEXで彼氏と別れさせた物語 VIP 総集編
+3. ガチ恋フーゾク総集編
 https://doujinj18.pages.dev/works/tag/t1heqdc5/
 ```
-- 公式の表紙画像：https://doujin-assets.dmm.co.jp/digital/comic/d_783660/d_783660pl.jpg
-
-## 9. タグまとめ　（323 / 280 文字）
-```
-#成人向け の人気作…
-1. バ先の弱気な売れ残り熟女（35）は押しに弱くて…〜褒めまくったら即陥落。気付けばイチャラブ生セックスするまで沼った話〜
-2. 催●学園風俗ひゅぷらば総集編1＋学園祭アイドルコンサート編
-3. 俺だけが常識改変できるテレビ番組 〜生放送のまま、女子アナもお天気お姉さんも脱がせてハメて生放送〜
-https://doujinj18.pages.dev/works/tag/tleyuq9/
-```
-- 公式の表紙画像：https://doujin-assets.dmm.co.jp/digital/comic/d_783660/d_783660pl.jpg
-
-## 10. タグまとめ　（323 / 280 文字）
-```
-#中出し の人気作ま…
-1. バ先の弱気な売れ残り熟女（35）は押しに弱くて…〜褒めまくったら即陥落。気付けばイチャラブ生セックスするまで沼った話〜
-2. 催●学園風俗ひゅぷらば総集編1＋学園祭アイドルコンサート編
-3. 俺だけが常識改変できるテレビ番組 〜生放送のまま、女子アナもお天気お姉さんも脱がせてハメて生放送〜
-https://doujinj18.pages.dev/works/tag/tm2bfvn/
-```
-- 公式の表紙画像：https://doujin-assets.dmm.co.jp/digital/comic/d_783660/d_783660pl.jpg
-
-## 11. タグまとめ　（323 / 280 文字）
-```
-#巨乳 の人気作まと…
-1. バ先の弱気な売れ残り熟女（35）は押しに弱くて…〜褒めまくったら即陥落。気付けばイチャラブ生セックスするまで沼った話〜
-2. 催●学園風俗ひゅぷらば総集編1＋学園祭アイドルコンサート編
-3. 俺だけが常識改変できるテレビ番組 〜生放送のまま、女子アナもお天気お姉さんも脱がせてハメて生放送〜
-https://doujinj18.pages.dev/works/tag/t19jgylo/
-```
-- 公式の表紙画像：https://doujin-assets.dmm.co.jp/digital/comic/d_783660/d_783660pl.jpg
+- 公式の表紙画像：https://doujin-assets.dmm.co.jp/digital/comic/d_753975/d_753975pl.jpg
 
