@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T11:54:45.965Z",
+ "updatedAt": "2026-12-15T04:56:26.826Z",
  "sample": false,
  "source": "dmm",
  "books": [
@@ -15,8 +15,8 @@
    "format": "comic",
    "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_783660%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 4.91,
-   "reviewCount": 220,
+   "reviewAverage": 4.92,
+   "reviewCount": 255,
    "tags": [
     "制服",
     "熟女",
@@ -33,6 +33,10 @@
     "独占",
     "ご奉仕"
    ],
+   "series": {
+    "id": "3027926",
+    "name": "バ先の先輩"
+   },
    "genres": [
     "doujin"
    ],
@@ -70,6 +74,10 @@
     "成人向け",
     "コミケ109（2026冬）"
    ],
+   "series": {
+    "id": "3016547",
+    "name": "催●学園風俗ひゅぷらば"
+   },
    "genres": [
     "doujin"
    ],
@@ -90,7 +98,7 @@
    "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_850971%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
    "reviewAverage": 4.61,
-   "reviewCount": 2340,
+   "reviewCount": 2394,
    "tags": [
     "音声付き",
     "裸エプロン",
@@ -107,46 +115,12 @@
     "淫語",
     "常識改変"
    ],
+   "series": null,
    "genres": [
     "doujin"
    ],
    "rank": {
     "doujin": 3
-   }
-  },
-  {
-   "isbn": "d_824853",
-   "title": "バレンタインにダウナー系銀髪ギャルから魔法のオナホをもらったから使い倒してイチャラブセックスしまくる。",
-   "author": "異世界チート工房×コミックアニマ",
-   "publisher": "",
-   "price": 924,
-   "salesDate": "2026年10月2日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_824853/d_824853pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_824853%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.69,
-   "reviewCount": 13,
-   "tags": [
-    "制服",
-    "処女",
-    "ラブコメ",
-    "ギャル",
-    "巨乳",
-    "パイパン",
-    "中出し",
-    "純愛",
-    "和姦",
-    "男性向け",
-    "成人向け",
-    "ダウナー"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 4
    }
   },
   {
@@ -178,11 +152,95 @@
     "ママ",
     "獣人"
    ],
+   "series": {
+    "id": "3020340",
+    "name": "異世界で最弱スキルしかもらえなかった俺、SSSレアカードを手に入れたのでセックス王を目指すことにする。"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 4
+   }
+  },
+  {
+   "isbn": "d_824853",
+   "title": "バレンタインにダウナー系銀髪ギャルから魔法のオナホをもらったから使い倒してイチャラブセックスしまくる。",
+   "author": "異世界チート工房×コミックアニマ",
+   "publisher": "",
+   "price": 924,
+   "salesDate": "2026年10月2日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_824853/d_824853pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_824853%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.69,
+   "reviewCount": 13,
+   "tags": [
+    "制服",
+    "処女",
+    "ラブコメ",
+    "ギャル",
+    "巨乳",
+    "パイパン",
+    "中出し",
+    "純愛",
+    "和姦",
+    "男性向け",
+    "成人向け",
+    "ダウナー"
+   ],
+   "series": {
+    "id": "3028231",
+    "name": "コミックアニマ"
+   },
    "genres": [
     "doujin"
    ],
    "rank": {
     "doujin": 5
+   }
+  },
+  {
+   "isbn": "d_831258",
+   "title": "【フルアニメ×フルボイス】剣道部主将、堕ちる 〜幼馴染が寝取られメス堕ちしていく、15日間の完堕ち性活〜",
+   "author": "あまくち工房",
+   "publisher": "",
+   "price": 1980,
+   "salesDate": "2026年12月1日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_831258/d_831258pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_831258%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.69,
+   "reviewCount": 996,
+   "tags": [
+    "動画・アニメーション",
+    "音声付き",
+    "学園もの",
+    "幼なじみ",
+    "巨乳",
+    "寝取り・寝取られ・NTR",
+    "中出し",
+    "アナル",
+    "シミュレーション",
+    "おっぱい",
+    "男性向け",
+    "成人向け",
+    "快楽堕ち",
+    "専売"
+   ],
+   "series": {
+    "id": "3029962",
+    "name": "完堕ち性活"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 6
    }
   },
   {
@@ -210,43 +268,7 @@
     "男性向け",
     "成人向け"
    ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 6
-   }
-  },
-  {
-   "isbn": "d_831258",
-   "title": "【フルアニメ×フルボイス】剣道部主将、堕ちる 〜幼馴染が寝取られメス堕ちしていく、15日間の完堕ち性活〜",
-   "author": "あまくち工房",
-   "publisher": "",
-   "price": 1980,
-   "salesDate": "2026年12月1日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_831258/d_831258pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_831258%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.69,
-   "reviewCount": 924,
-   "tags": [
-    "動画・アニメーション",
-    "音声付き",
-    "学園もの",
-    "幼なじみ",
-    "巨乳",
-    "寝取り・寝取られ・NTR",
-    "中出し",
-    "アナル",
-    "シミュレーション",
-    "おっぱい",
-    "男性向け",
-    "成人向け",
-    "快楽堕ち",
-    "専売"
-   ],
+   "series": null,
    "genres": [
     "doujin"
    ],
@@ -255,35 +277,38 @@
    }
   },
   {
-   "isbn": "d_848845",
-   "title": "孕ませ？アイドル育成シミュレーター  〜悪魔と契約して、濃厚精子を子宮に注いで1億人のファンを作れ！〜",
-   "author": "ひえ子",
+   "isbn": "d_829951",
+   "title": "クラスの清楚な委員長とヤリ友になった話3",
+   "author": "おりょう",
    "publisher": "",
-   "price": 4950,
-   "salesDate": "2026年11月13日",
+   "price": 990,
+   "salesDate": "2026年12月14日",
    "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_848845/d_848845pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_848845%2F&af_id=bookafi-990&ch=api",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_829951/d_829951pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_829951%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 4.68,
-   "reviewCount": 7411,
+   "reviewAverage": 5,
+   "reviewCount": 15,
    "tags": [
-    "制服",
     "巨乳",
-    "コスプレ",
-    "アイドル・芸能人",
+    "水着",
+    "野外・露出",
     "中出し",
     "フェラ",
     "パイズリ",
-    "シミュレーション",
-    "ラブラブ・あまあま",
+    "3P・4P",
     "おっぱい",
-    "芸能",
+    "陰毛・腋毛",
     "専売",
     "男性向け",
-    "成人向け"
+    "成人向け",
+    "Ｗフェラ"
    ],
+   "series": {
+    "id": "3018434",
+    "name": "クラスの清楚な委員長とヤリ友になった話"
+   },
    "genres": [
     "doujin"
    ],
@@ -304,7 +329,7 @@
    "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_866975%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
    "reviewAverage": 5,
-   "reviewCount": 13,
+   "reviewCount": 15,
    "tags": [
     "拘束",
     "アクション・格闘",
@@ -320,6 +345,7 @@
     "生徒会",
     "戦闘エロ"
    ],
+   "series": null,
    "genres": [
     "doujin"
    ],
@@ -328,35 +354,38 @@
    }
   },
   {
-   "isbn": "d_847072",
-   "title": "ヒプノワーカー〜催◯アプリでやりたい放題〜",
-   "author": "へこバース",
+   "isbn": "d_864201",
+   "title": "退魔士カグヤ辱if ファイナル",
+   "author": "クリムゾン",
    "publisher": "",
-   "price": 3300,
-   "salesDate": "2026年11月15日",
+   "price": 880,
+   "salesDate": "2026年12月14日",
    "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_847072/d_847072pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_847072%2F&af_id=bookafi-990&ch=api",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_864201/d_864201pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_864201%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 4.82,
-   "reviewCount": 56,
+   "reviewAverage": 4.41,
+   "reviewCount": 17,
    "tags": [
-    "フェラ",
-    "パイズリ",
-    "時間停止",
-    "シミュレーション",
-    "退廃・背徳・インモラル",
-    "電車",
-    "おっぱい",
+    "動画・アニメーション",
+    "音声付き",
+    "デモ・体験版あり",
+    "野外・露出",
+    "中出し",
+    "3P・4P",
+    "女性視点",
+    "金髪",
+    "シリーズもの",
+    "専売",
     "男性向け",
     "成人向け",
-    "洗脳",
-    "常識改変",
-    "壁尻",
-    "マッサージ",
-    "新規サークル"
+    "乳首責め"
    ],
+   "series": {
+    "id": "45034",
+    "name": "退魔士シリーズ"
+   },
    "genres": [
     "doujin"
    ],
@@ -394,11 +423,174 @@
     "ハーレム",
     "コミケ109（2026冬）"
    ],
+   "series": {
+    "id": "3015212",
+    "name": "ぼくの下宿性活について"
+   },
    "genres": [
     "doujin"
    ],
    "rank": {
     "doujin": 11
+   }
+  },
+  {
+   "isbn": "d_674874",
+   "title": "街ヤリ〜異世界編〜",
+   "author": "SecondSight",
+   "publisher": "",
+   "price": 2695,
+   "salesDate": "2026年12月11日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_674874/d_674874pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_674874%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 5,
+   "reviewCount": 18,
+   "tags": [
+    "動画・アニメーション",
+    "音声付き",
+    "ファンタジー",
+    "辱め",
+    "デモ・体験版あり",
+    "寝取り・寝取られ・NTR",
+    "中出し",
+    "男性向け",
+    "成人向け",
+    "異世界転生",
+    "処女",
+    "おっぱい",
+    "その他ゲーム"
+   ],
+   "series": {
+    "id": "3019803",
+    "name": "街ヤリ"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 12
+   }
+  },
+  {
+   "isbn": "d_848845",
+   "title": "孕ませ？アイドル育成シミュレーター  〜悪魔と契約して、濃厚精子を子宮に注いで1億人のファンを作れ！〜",
+   "author": "ひえ子",
+   "publisher": "",
+   "price": 4950,
+   "salesDate": "2026年11月13日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_848845/d_848845pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_848845%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.68,
+   "reviewCount": 7447,
+   "tags": [
+    "制服",
+    "巨乳",
+    "コスプレ",
+    "アイドル・芸能人",
+    "中出し",
+    "フェラ",
+    "パイズリ",
+    "シミュレーション",
+    "ラブラブ・あまあま",
+    "おっぱい",
+    "芸能",
+    "専売",
+    "男性向け",
+    "成人向け"
+   ],
+   "series": {
+    "id": "3028296",
+    "name": "孕ませシリーズ"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 13
+   }
+  },
+  {
+   "isbn": "d_847072",
+   "title": "ヒプノワーカー〜催◯アプリでやりたい放題〜",
+   "author": "へこバース",
+   "publisher": "",
+   "price": 3300,
+   "salesDate": "2026年11月15日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_847072/d_847072pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_847072%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.82,
+   "reviewCount": 56,
+   "tags": [
+    "フェラ",
+    "パイズリ",
+    "時間停止",
+    "シミュレーション",
+    "退廃・背徳・インモラル",
+    "電車",
+    "おっぱい",
+    "男性向け",
+    "成人向け",
+    "洗脳",
+    "常識改変",
+    "壁尻",
+    "マッサージ",
+    "新規サークル"
+   ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 14
+   }
+  },
+  {
+   "isbn": "d_809448",
+   "title": "ブラック企業の仮眠室がヤリ部屋になってた話2",
+   "author": "大島あき",
+   "publisher": "",
+   "price": 1100,
+   "salesDate": "2026年12月13日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_809448/d_809448pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_809448%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.86,
+   "reviewCount": 14,
+   "tags": [
+    "クンニ",
+    "コスプレ",
+    "寝取り・寝取られ・NTR",
+    "中出し",
+    "イラマチオ",
+    "オフィス・職場",
+    "褐色・日焼け",
+    "乳首・乳輪",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "睡眠姦",
+    "巨根"
+   ],
+   "series": {
+    "id": "3029914",
+    "name": "ブラック企業の仮眠室がヤリ部屋になってた話"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 15
    }
   },
   {
@@ -431,11 +623,15 @@
     "芸能",
     "コミケ109（2026冬）"
    ],
+   "series": {
+    "id": "3019403",
+    "name": "「お前がフった陰キャ女、今じゃフォロワー100万人超えの爆乳グラビアアイドルだぞ？w」"
+   },
    "genres": [
     "doujin"
    ],
    "rank": {
-    "doujin": 12
+    "doujin": 16
    }
   },
   {
@@ -450,8 +646,8 @@
    "format": "game",
    "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_834498%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 4.52,
-   "reviewCount": 48,
+   "reviewAverage": 4.53,
+   "reviewCount": 49,
    "tags": [
     "動画・アニメーション",
     "辱め",
@@ -468,190 +664,12 @@
     "成人向け",
     "専売"
    ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 13
-   }
-  },
-  {
-   "isbn": "d_845770",
-   "title": "戦乙女といくさごと！〜女聖騎士編Vol.2〜",
-   "author": "ねこのおやしろ",
-   "publisher": "",
-   "price": 990,
-   "salesDate": "2026年12月4日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_845770/d_845770pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_845770%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.64,
-   "reviewCount": 50,
-   "tags": [
-    "ファンタジー",
-    "アクション・格闘",
-    "巨乳",
-    "中出し",
-    "燃え",
-    "シリーズもの",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "恋愛",
-    "ラブラブ・あまあま",
-    "純愛",
-    "ポニーテール"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 14
-   }
-  },
-  {
-   "isbn": "d_674874",
-   "title": "街ヤリ〜異世界編〜",
-   "author": "SecondSight",
-   "publisher": "",
-   "price": 2695,
-   "salesDate": "2026年12月11日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_674874/d_674874pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_674874%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 5,
-   "reviewCount": 17,
-   "tags": [
-    "動画・アニメーション",
-    "音声付き",
-    "ファンタジー",
-    "辱め",
-    "デモ・体験版あり",
-    "寝取り・寝取られ・NTR",
-    "中出し",
-    "男性向け",
-    "成人向け",
-    "異世界転生",
-    "処女",
-    "おっぱい",
-    "その他ゲーム"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 15
-   }
-  },
-  {
-   "isbn": "d_809448",
-   "title": "ブラック企業の仮眠室がヤリ部屋になってた話2",
-   "author": "大島あき",
-   "publisher": "",
-   "price": 1100,
-   "salesDate": "2026年12月13日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_809448/d_809448pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_809448%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.92,
-   "reviewCount": 13,
-   "tags": [
-    "クンニ",
-    "コスプレ",
-    "寝取り・寝取られ・NTR",
-    "中出し",
-    "イラマチオ",
-    "オフィス・職場",
-    "褐色・日焼け",
-    "乳首・乳輪",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "睡眠姦",
-    "巨根"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 16
-   }
-  },
-  {
-   "isbn": "d_809121",
-   "title": "エロ物件 逃げ場のない部屋",
-   "author": "ももまろ",
-   "publisher": "",
-   "price": 990,
-   "salesDate": "2026年9月2日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_809121/d_809121pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_809121%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.91,
-   "reviewCount": 11,
-   "tags": [
-    "巨乳",
-    "中出し",
-    "フェラ",
-    "ぶっかけ",
-    "パイズリ",
-    "3P・4P",
-    "おっぱい",
-    "男性向け",
-    "成人向け",
-    "黒髪",
-    "年上",
-    "白ギャル"
-   ],
+   "series": null,
    "genres": [
     "doujin"
    ],
    "rank": {
     "doujin": 17
-   }
-  },
-  {
-   "isbn": "d_829951",
-   "title": "クラスの清楚な委員長とヤリ友になった話3",
-   "author": "おりょう",
-   "publisher": "",
-   "price": 990,
-   "salesDate": "2026年12月14日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_829951/d_829951pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_829951%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 5,
-   "reviewCount": 9,
-   "tags": [
-    "巨乳",
-    "水着",
-    "野外・露出",
-    "中出し",
-    "フェラ",
-    "パイズリ",
-    "3P・4P",
-    "おっぱい",
-    "陰毛・腋毛",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "Ｗフェラ"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 18
    }
   },
   {
@@ -683,11 +701,131 @@
     "エステ",
     "マッサージ"
    ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 18
+   }
+  },
+  {
+   "isbn": "d_809121",
+   "title": "エロ物件 逃げ場のない部屋",
+   "author": "ももまろ",
+   "publisher": "",
+   "price": 990,
+   "salesDate": "2026年9月2日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_809121/d_809121pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_809121%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.91,
+   "reviewCount": 11,
+   "tags": [
+    "巨乳",
+    "中出し",
+    "フェラ",
+    "ぶっかけ",
+    "パイズリ",
+    "3P・4P",
+    "おっぱい",
+    "男性向け",
+    "成人向け",
+    "黒髪",
+    "年上",
+    "白ギャル"
+   ],
+   "series": {
+    "id": "3027588",
+    "name": "エロ物件"
+   },
    "genres": [
     "doujin"
    ],
    "rank": {
     "doujin": 19
+   }
+  },
+  {
+   "isbn": "d_850787",
+   "title": "爆乳双子ギャルJKチノリノの不可避なラブあま長チンオタク弄り",
+   "author": "親子丼",
+   "publisher": "",
+   "price": 858,
+   "salesDate": "2026年12月10日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_850787/d_850787pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_850787%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 5,
+   "reviewCount": 23,
+   "tags": [
+    "ラブコメ",
+    "ギャル",
+    "巨乳",
+    "中出し",
+    "フェラ",
+    "パイズリ",
+    "ハーレム",
+    "オールハッピー",
+    "おっぱい",
+    "巨根",
+    "男性向け",
+    "成人向け",
+    "イチオシ"
+   ],
+   "series": {
+    "id": "3030180",
+    "name": "爆乳双子ギャルJKチノリノの不可避なラブあま長チンオタク弄り"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 20
+   }
+  },
+  {
+   "isbn": "d_845770",
+   "title": "戦乙女といくさごと！〜女聖騎士編Vol.2〜",
+   "author": "ねこのおやしろ",
+   "publisher": "",
+   "price": 990,
+   "salesDate": "2026年12月4日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_845770/d_845770pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_845770%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.57,
+   "reviewCount": 51,
+   "tags": [
+    "ファンタジー",
+    "アクション・格闘",
+    "巨乳",
+    "中出し",
+    "燃え",
+    "シリーズもの",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "恋愛",
+    "ラブラブ・あまあま",
+    "純愛",
+    "ポニーテール"
+   ],
+   "series": {
+    "id": "3008839",
+    "name": "戦乙女といくさごと！"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 21
    }
   },
   {
@@ -719,115 +857,15 @@
     "快楽堕ち",
     "肉便器"
    ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 20
-   }
-  },
-  {
-   "isbn": "d_850787",
-   "title": "爆乳双子ギャルJKチノリノの不可避なラブあま長チンオタク弄り",
-   "author": "親子丼",
-   "publisher": "",
-   "price": 858,
-   "salesDate": "2026年12月10日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_850787/d_850787pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_850787%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 5,
-   "reviewCount": 22,
-   "tags": [
-    "ラブコメ",
-    "ギャル",
-    "巨乳",
-    "中出し",
-    "フェラ",
-    "パイズリ",
-    "ハーレム",
-    "オールハッピー",
-    "おっぱい",
-    "巨根",
-    "男性向け",
-    "成人向け",
-    "イチオシ"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 21
-   }
-  },
-  {
-   "isbn": "d_864201",
-   "title": "退魔士カグヤ辱if ファイナル",
-   "author": "クリムゾン",
-   "publisher": "",
-   "price": 880,
-   "salesDate": "2026年12月14日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_864201/d_864201pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_864201%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.33,
-   "reviewCount": 12,
-   "tags": [
-    "動画・アニメーション",
-    "音声付き",
-    "デモ・体験版あり",
-    "野外・露出",
-    "中出し",
-    "3P・4P",
-    "女性視点",
-    "金髪",
-    "シリーズもの",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "乳首責め"
-   ],
+   "series": {
+    "id": "3011668",
+    "name": "懺悔穴"
+   },
    "genres": [
     "doujin"
    ],
    "rank": {
     "doujin": 22
-   }
-  },
-  {
-   "isbn": "d_855119",
-   "title": "私立パコハメ学園  〜学園でエッチしまくるハナシ〜",
-   "author": "坂本商店（西沢みずき）",
-   "publisher": "",
-   "price": 841,
-   "salesDate": "2026年12月6日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_855119/d_855119pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_855119%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 5,
-   "reviewCount": 7,
-   "tags": [
-    "制服",
-    "学園もの",
-    "巨乳",
-    "中出し",
-    "フェラ",
-    "おっぱい",
-    "専売",
-    "男性向け",
-    "成人向け"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 23
    }
   },
   {
@@ -860,11 +898,15 @@
     "独占",
     "ご奉仕"
    ],
+   "series": {
+    "id": "3027926",
+    "name": "バ先の先輩"
+   },
    "genres": [
     "doujin"
    ],
    "rank": {
-    "doujin": 24
+    "doujin": 23
    }
   },
   {
@@ -879,8 +921,8 @@
    "format": "game",
    "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_852379%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 4.39,
-   "reviewCount": 269,
+   "reviewAverage": 4.42,
+   "reviewCount": 286,
    "tags": [
     "処女",
     "人妻・主婦",
@@ -898,11 +940,12 @@
     "温泉・銭湯・お風呂",
     "新規サークル"
    ],
+   "series": null,
    "genres": [
     "doujin"
    ],
    "rank": {
-    "doujin": 25
+    "doujin": 24
    }
   },
   {
@@ -934,84 +977,48 @@
     "ぶっかけ",
     "コミケ108（2026夏）"
    ],
+   "series": {
+    "id": "3015568",
+    "name": "オタク友達とのセックスは最高に気持ちいい"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 25
+   }
+  },
+  {
+   "isbn": "d_855119",
+   "title": "私立パコハメ学園  〜学園でエッチしまくるハナシ〜",
+   "author": "坂本商店（西沢みずき）",
+   "publisher": "",
+   "price": 841,
+   "salesDate": "2026年12月6日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_855119/d_855119pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_855119%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 5,
+   "reviewCount": 7,
+   "tags": [
+    "制服",
+    "学園もの",
+    "巨乳",
+    "中出し",
+    "フェラ",
+    "おっぱい",
+    "専売",
+    "男性向け",
+    "成人向け"
+   ],
+   "series": null,
    "genres": [
     "doujin"
    ],
    "rank": {
     "doujin": 26
-   }
-  },
-  {
-   "isbn": "d_703543",
-   "title": "だっさwお前まだ誰ともえっち実習ヤレてねぇのかよwしょーがねぇなァ",
-   "author": "ちゃえ",
-   "publisher": "",
-   "price": 6380,
-   "salesDate": "2026年11月26日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_703543/d_703543pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_703543%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 5,
-   "reviewCount": 9,
-   "tags": [
-    "制服",
-    "学園もの",
-    "ギャル",
-    "巨乳",
-    "中出し",
-    "フェラ",
-    "ぶっかけ",
-    "パイズリ",
-    "ハーレム",
-    "褐色・日焼け",
-    "専売",
-    "男性向け",
-    "成人向け"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 27
-   }
-  },
-  {
-   "isbn": "d_844926",
-   "title": "最強女刑事が敵に捕まり堕ちる話  新作＋総集編",
-   "author": "キュアマイマイ",
-   "publisher": "",
-   "price": 935,
-   "salesDate": "2026年12月4日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_844926/d_844926pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_844926%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 5,
-   "reviewCount": 10,
-   "tags": [
-    "拘束",
-    "アクション・格闘",
-    "巨乳",
-    "ベスト・総集編",
-    "スーツ",
-    "逆転無し",
-    "ポニーテール",
-    "言葉責め",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "警察/刑事",
-    "敗北",
-    "独占"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 28
    }
   },
   {
@@ -1043,6 +1050,88 @@
     "成人向け",
     "常識改変"
    ],
+   "series": {
+    "id": "3023357",
+    "name": "仲良し放題"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 27
+   }
+  },
+  {
+   "isbn": "d_703543",
+   "title": "だっさwお前まだ誰ともえっち実習ヤレてねぇのかよwしょーがねぇなァ",
+   "author": "ちゃえ",
+   "publisher": "",
+   "price": 6380,
+   "salesDate": "2026年11月26日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_703543/d_703543pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_703543%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 5,
+   "reviewCount": 9,
+   "tags": [
+    "制服",
+    "学園もの",
+    "ギャル",
+    "巨乳",
+    "中出し",
+    "フェラ",
+    "ぶっかけ",
+    "パイズリ",
+    "ハーレム",
+    "褐色・日焼け",
+    "専売",
+    "男性向け",
+    "成人向け"
+   ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 28
+   }
+  },
+  {
+   "isbn": "d_817984",
+   "title": "「アラサー独身女性教師は思春期男子なんかより溜まってんだよ！3」",
+   "author": "しっとりボウズ",
+   "publisher": "",
+   "price": 891,
+   "salesDate": "2026年12月13日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_817984/d_817984pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_817984%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 5,
+   "reviewCount": 5,
+   "tags": [
+    "女教師",
+    "痴女",
+    "めがね",
+    "乱交",
+    "中出し",
+    "フェラ",
+    "ぶっかけ",
+    "おっぱい",
+    "お尻・ヒップ",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "陰キャ・地味",
+    "コミケ109（2026冬）"
+   ],
+   "series": {
+    "id": "3019399",
+    "name": "アラサー独身女性教師は思春期男子なんかより溜まってんだよ！"
+   },
    "genres": [
     "doujin"
    ],
@@ -1051,148 +1140,44 @@
    }
   },
   {
-   "isbn": "d_837399",
-   "title": "【スマホ対応】時間停止催●でJKにいたずらし放題な件について2【早期購入＆レビュー特典あり】",
-   "author": "セフィロンソフト",
+   "isbn": "d_844926",
+   "title": "最強女刑事が敵に捕まり堕ちる話  新作＋総集編",
+   "author": "キュアマイマイ",
    "publisher": "",
-   "price": 2750,
-   "salesDate": "2026年10月26日",
+   "price": 935,
+   "salesDate": "2026年12月4日",
    "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_837399/d_837399pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_837399%2F&af_id=bookafi-990&ch=api",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_844926/d_844926pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_844926%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 4.73,
-   "reviewCount": 2302,
+   "reviewAverage": 4.91,
+   "reviewCount": 11,
    "tags": [
-    "動画・アニメーション",
-    "音声付き",
-    "制服",
-    "学園もの",
+    "拘束",
+    "アクション・格闘",
     "巨乳",
-    "中出し",
-    "フェラ",
-    "ぶっかけ",
-    "パイズリ",
-    "シミュレーション",
-    "おっぱい",
+    "ベスト・総集編",
+    "スーツ",
+    "逆転無し",
+    "ポニーテール",
+    "言葉責め",
     "専売",
     "男性向け",
-    "成人向け"
+    "成人向け",
+    "警察/刑事",
+    "敗北",
+    "独占"
    ],
+   "series": {
+    "id": "3016326",
+    "name": "鬼強女刑事が絶対負けたく無い父の仇の犯罪者に敗北し堕ちて調教される話"
+   },
    "genres": [
     "doujin"
    ],
    "rank": {
     "doujin": 30
-   }
-  },
-  {
-   "isbn": "d_861807",
-   "title": "避妊禁止法 〜本日より、コンドームは違法です〜",
-   "author": "よふかし堂",
-   "publisher": "",
-   "price": 1980,
-   "salesDate": "2026年12月7日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_861807/d_861807pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_861807%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.41,
-   "reviewCount": 208,
-   "tags": [
-    "動画・アニメーション",
-    "音声付き",
-    "野外・露出",
-    "パイズリ",
-    "ハーレム",
-    "シミュレーション",
-    "屋外",
-    "日常・生活",
-    "おっぱい",
-    "褐色・日焼け",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "ご奉仕"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 31
-   }
-  },
-  {
-   "isbn": "d_864908",
-   "title": "【スマホ対応】終電までに口説き落とす",
-   "author": "おりひめ",
-   "publisher": "",
-   "price": 1650,
-   "salesDate": "2026年12月7日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_864908/d_864908pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_864908%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 3.5,
-   "reviewCount": 2,
-   "tags": [
-    "辱め",
-    "巨乳",
-    "野外・露出",
-    "フェラ",
-    "ぶっかけ",
-    "パイズリ",
-    "シミュレーション",
-    "おっぱい",
-    "専売",
-    "男性向け",
-    "成人向け"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 32
-   }
-  },
-  {
-   "isbn": "d_833982",
-   "title": "俺だけが動ける街",
-   "author": "もしもえっち",
-   "publisher": "",
-   "price": 1650,
-   "salesDate": "2026年10月14日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_833982/d_833982pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_833982%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.49,
-   "reviewCount": 753,
-   "tags": [
-    "巨乳",
-    "アドベンチャー",
-    "中出し",
-    "フェラ",
-    "ぶっかけ",
-    "時間停止",
-    "オフィス・職場",
-    "電車",
-    "お尻・ヒップ",
-    "乳首・乳輪",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "温泉・銭湯・お風呂"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 33
    }
   },
   {
@@ -1224,6 +1209,127 @@
     "駅弁",
     "イチオシ"
    ],
+   "series": {
+    "id": "3016718",
+    "name": "完全敗北。"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 31
+   }
+  },
+  {
+   "isbn": "d_860628",
+   "title": "息子の彼女をお父さんが孕ませてやった話",
+   "author": "アイチルワークス",
+   "publisher": "",
+   "price": 990,
+   "salesDate": "2026年12月11日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/cg/d_860628/d_860628pl.jpg",
+   "format": "cg",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_860628%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.43,
+   "reviewCount": 7,
+   "tags": [
+    "ギャル",
+    "巨乳",
+    "中出し",
+    "フェラ",
+    "ぶっかけ",
+    "おっぱい",
+    "男性向け",
+    "成人向け",
+    "手コキ",
+    "妊娠・孕ませ",
+    "潮吹き",
+    "騎乗位",
+    "イチオシ"
+   ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 32
+   }
+  },
+  {
+   "isbn": "d_837399",
+   "title": "【スマホ対応】時間停止催●でJKにいたずらし放題な件について2【早期購入＆レビュー特典あり】",
+   "author": "セフィロンソフト",
+   "publisher": "",
+   "price": 2750,
+   "salesDate": "2026年10月26日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_837399/d_837399pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_837399%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.73,
+   "reviewCount": 2313,
+   "tags": [
+    "動画・アニメーション",
+    "音声付き",
+    "制服",
+    "学園もの",
+    "巨乳",
+    "中出し",
+    "フェラ",
+    "ぶっかけ",
+    "パイズリ",
+    "シミュレーション",
+    "おっぱい",
+    "専売",
+    "男性向け",
+    "成人向け"
+   ],
+   "series": {
+    "id": "3027207",
+    "name": "時間停止催●"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 33
+   }
+  },
+  {
+   "isbn": "d_747101",
+   "title": "地味でブスだと思ってた新人清掃員の裏垢特定 粘着SEXで彼氏と別れさせた物語 VIP 総集編",
+   "author": "69ちゃんねる",
+   "publisher": "",
+   "price": 1980,
+   "salesDate": "2026年4月28日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_747101/d_747101pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_747101%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.2,
+   "reviewCount": 5,
+   "tags": [
+    "辱め",
+    "制服",
+    "巨乳",
+    "寝取り・寝取られ・NTR",
+    "中出し",
+    "フェラ",
+    "ぶっかけ",
+    "おっぱい",
+    "男性向け",
+    "成人向け",
+    "娘",
+    "生意気"
+   ],
+   "series": {
+    "id": "3019782",
+    "name": "裏垢シリーズ"
+   },
    "genres": [
     "doujin"
    ],
@@ -1259,6 +1365,7 @@
     "男性受け",
     "ムチムチ"
    ],
+   "series": null,
    "genres": [
     "doujin"
    ],
@@ -1267,34 +1374,35 @@
    }
   },
   {
-   "isbn": "d_860628",
-   "title": "息子の彼女をお父さんが孕ませてやった話",
-   "author": "アイチルワークス",
+   "isbn": "d_795644",
+   "title": "ダウナーギャルは男子奉仕委員なんかに興味ない",
+   "author": "全角14字",
    "publisher": "",
-   "price": 990,
-   "salesDate": "2026年12月11日",
+   "price": 495,
+   "salesDate": "2026年12月12日",
    "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/cg/d_860628/d_860628pl.jpg",
-   "format": "cg",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_860628%2F&af_id=bookafi-990&ch=api",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_795644/d_795644pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_795644%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 4.5,
-   "reviewCount": 6,
+   "reviewAverage": 5,
+   "reviewCount": 25,
    "tags": [
+    "制服",
+    "学園もの",
     "ギャル",
     "巨乳",
-    "中出し",
     "フェラ",
-    "ぶっかけ",
     "おっぱい",
+    "陰毛・腋毛",
+    "褐色・日焼け",
+    "専売",
     "男性向け",
     "成人向け",
-    "手コキ",
-    "妊娠・孕ませ",
     "潮吹き",
-    "騎乗位",
-    "イチオシ"
+    "快楽堕ち"
    ],
+   "series": null,
    "genres": [
     "doujin"
    ],
@@ -1303,34 +1411,36 @@
    }
   },
   {
-   "isbn": "d_712459",
-   "title": "托卵の娘4",
-   "author": "太郎プロジェクト",
+   "isbn": "d_861807",
+   "title": "避妊禁止法 〜本日より、コンドームは違法です〜",
+   "author": "よふかし堂",
    "publisher": "",
-   "price": 1463,
-   "salesDate": "2026年11月28日",
+   "price": 1980,
+   "salesDate": "2026年12月7日",
    "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_712459/d_712459pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_712459%2F&af_id=bookafi-990&ch=api",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_861807/d_861807pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_861807%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 4.78,
-   "reviewCount": 40,
+   "reviewAverage": 4.43,
+   "reviewCount": 226,
    "tags": [
-    "寝取り・寝取られ・NTR",
-    "感動",
-    "鬱",
-    "叔父・義父",
-    "シリーズもの",
+    "動画・アニメーション",
+    "音声付き",
+    "野外・露出",
+    "パイズリ",
+    "ハーレム",
+    "シミュレーション",
+    "屋外",
+    "日常・生活",
+    "おっぱい",
+    "褐色・日焼け",
     "専売",
     "男性向け",
     "成人向け",
-    "黒髪",
-    "娘",
-    "巨乳",
-    "パイズリ",
-    "退廃・背徳・インモラル"
+    "ご奉仕"
    ],
+   "series": null,
    "genres": [
     "doujin"
    ],
@@ -1367,6 +1477,10 @@
     "フェラ",
     "純愛"
    ],
+   "series": {
+    "id": "3018043",
+    "name": "配達員の俺、配達先の美人JDと縁あってエッチできた件"
+   },
    "genres": [
     "doujin"
    ],
@@ -1375,35 +1489,36 @@
    }
   },
   {
-   "isbn": "d_817984",
-   "title": "「アラサー独身女性教師は思春期男子なんかより溜まってんだよ！3」",
-   "author": "しっとりボウズ",
+   "isbn": "d_833982",
+   "title": "俺だけが動ける街",
+   "author": "もしもえっち",
    "publisher": "",
-   "price": 891,
-   "salesDate": "2026年12月13日",
+   "price": 1650,
+   "salesDate": "2026年10月14日",
    "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_817984/d_817984pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_817984%2F&af_id=bookafi-990&ch=api",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_833982/d_833982pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_833982%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 5,
-   "reviewCount": 4,
+   "reviewAverage": 4.49,
+   "reviewCount": 760,
    "tags": [
-    "女教師",
-    "痴女",
-    "めがね",
-    "乱交",
+    "巨乳",
+    "アドベンチャー",
     "中出し",
     "フェラ",
     "ぶっかけ",
-    "おっぱい",
+    "時間停止",
+    "オフィス・職場",
+    "電車",
     "お尻・ヒップ",
+    "乳首・乳輪",
     "専売",
     "男性向け",
     "成人向け",
-    "陰キャ・地味",
-    "コミケ109（2026冬）"
+    "温泉・銭湯・お風呂"
    ],
+   "series": null,
    "genres": [
     "doujin"
    ],
@@ -1412,401 +1527,38 @@
    }
   },
   {
-   "isbn": "d_859655",
-   "title": "憧れの爆乳奥さんに生でびゅるびゅるする中出し不倫生活2 コスプレH編",
-   "author": "純正九蓮宝燈",
+   "isbn": "d_864908",
+   "title": "【スマホ対応】終電までに口説き落とす",
+   "author": "おりひめ",
    "publisher": "",
-   "price": 770,
-   "salesDate": "2026年11月27日",
+   "price": 1650,
+   "salesDate": "2026年12月7日",
    "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_859655/d_859655pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_859655%2F&af_id=bookafi-990&ch=api",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_864908/d_864908pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_864908%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 5,
-   "reviewCount": 15,
+   "reviewAverage": 3.5,
+   "reviewCount": 2,
    "tags": [
-    "制服",
-    "看護婦・ナース",
-    "人妻・主婦",
+    "辱め",
     "巨乳",
-    "バニーガール",
-    "寝取り・寝取られ・NTR",
-    "中出し",
+    "野外・露出",
     "フェラ",
-    "ラブラブ・あまあま",
+    "ぶっかけ",
+    "パイズリ",
+    "シミュレーション",
     "おっぱい",
     "専売",
     "男性向け",
     "成人向け"
    ],
+   "series": null,
    "genres": [
     "doujin"
    ],
    "rank": {
     "doujin": 40
-   }
-  },
-  {
-   "isbn": "d_795644",
-   "title": "ダウナーギャルは男子奉仕委員なんかに興味ない",
-   "author": "全角14字",
-   "publisher": "",
-   "price": 495,
-   "salesDate": "2026年12月12日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_795644/d_795644pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_795644%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 5,
-   "reviewCount": 24,
-   "tags": [
-    "制服",
-    "学園もの",
-    "ギャル",
-    "巨乳",
-    "フェラ",
-    "おっぱい",
-    "陰毛・腋毛",
-    "褐色・日焼け",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "潮吹き",
-    "快楽堕ち"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 41
-   }
-  },
-  {
-   "isbn": "d_788967",
-   "title": "ぼくのみだらななつやすみ",
-   "author": "いぬ",
-   "publisher": "",
-   "price": 1320,
-   "salesDate": "2026年11月28日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_788967/d_788967pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_788967%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.17,
-   "reviewCount": 23,
-   "tags": [
-    "処女",
-    "熟女",
-    "人妻・主婦",
-    "巨乳",
-    "寝取り・寝取られ・NTR",
-    "中出し",
-    "フェラ",
-    "パイズリ",
-    "シミュレーション",
-    "おっぱい",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "制服"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 42
-   }
-  },
-  {
-   "isbn": "d_747101",
-   "title": "地味でブスだと思ってた新人清掃員の裏垢特定 粘着SEXで彼氏と別れさせた物語 VIP 総集編",
-   "author": "69ちゃんねる",
-   "publisher": "",
-   "price": 1980,
-   "salesDate": "2026年4月28日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_747101/d_747101pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_747101%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.2,
-   "reviewCount": 5,
-   "tags": [
-    "辱め",
-    "制服",
-    "巨乳",
-    "寝取り・寝取られ・NTR",
-    "中出し",
-    "フェラ",
-    "ぶっかけ",
-    "おっぱい",
-    "男性向け",
-    "成人向け",
-    "娘",
-    "生意気"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 43
-   }
-  },
-  {
-   "isbn": "d_849870",
-   "title": "孕ませセクキャバ生活シミュレーター 〜借金まみれの推し嬢を、90日で身請けする〜",
-   "author": "黒海ジュリア",
-   "publisher": "",
-   "price": 2475,
-   "salesDate": "2026年11月24日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_849870/d_849870pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_849870%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 3.78,
-   "reviewCount": 51,
-   "tags": [
-    "デモ・体験版あり",
-    "人妻・主婦",
-    "巨乳",
-    "寝取り・寝取られ・NTR",
-    "中出し",
-    "フェラ",
-    "パイズリ",
-    "ビッチ",
-    "シミュレーション",
-    "おっぱい",
-    "天然",
-    "専売",
-    "男性向け",
-    "成人向け"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 44
-   }
-  },
-  {
-   "isbn": "d_846981",
-   "title": "帆久稜大学女子水泳部ー脱衣野球拳のOB接待ー",
-   "author": "あまやどり",
-   "publisher": "",
-   "price": 2420,
-   "salesDate": "2026年11月13日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_846981/d_846981pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_846981%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.07,
-   "reviewCount": 41,
-   "tags": [
-    "動画・アニメーション",
-    "音声付き",
-    "デモ・体験版あり",
-    "ぶっかけ",
-    "お尻・ヒップ",
-    "ロールプレイング",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "黒髪",
-    "学生",
-    "正常位",
-    "騎乗位",
-    "後背位／バック"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 45
-   }
-  },
-  {
-   "isbn": "d_828939",
-   "title": "人妻管理人響子  完全版",
-   "author": "昇竜安井会",
-   "publisher": "",
-   "price": 1210,
-   "salesDate": "2026年11月27日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_828939/d_828939pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_828939%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.67,
-   "reviewCount": 24,
-   "tags": [
-    "辱め",
-    "人妻・主婦",
-    "乱交",
-    "野外・露出",
-    "寝取り・寝取られ・NTR",
-    "中出し",
-    "アナル",
-    "パイズリ",
-    "縛り・緊縛",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "快楽堕ち"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 46
-   }
-  },
-  {
-   "isbn": "d_828017",
-   "title": "憧れの爆乳奥さんに生でびゅるびゅるする中出し不倫生活",
-   "author": "純正九蓮宝燈",
-   "publisher": "",
-   "price": 385,
-   "salesDate": "2026年9月27日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_828017/d_828017pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_828017%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.62,
-   "reviewCount": 26,
-   "tags": [
-    "クンニ",
-    "人妻・主婦",
-    "巨乳",
-    "寝取り・寝取られ・NTR",
-    "中出し",
-    "フェラ",
-    "ごっくん",
-    "ビッチ",
-    "ラブラブ・あまあま",
-    "おっぱい",
-    "男性向け",
-    "成人向け"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 47
-   }
-  },
-  {
-   "isbn": "d_833309",
-   "title": "孕ませコンカフェ生活シミュレーター 〜悪魔と賭けて、推しを嫁にする100日間〜",
-   "author": "ひえ子",
-   "publisher": "",
-   "price": 3960,
-   "salesDate": "2026年10月16日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_833309/d_833309pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_833309%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.59,
-   "reviewCount": 286,
-   "tags": [
-    "制服",
-    "メイド",
-    "巨乳",
-    "水着",
-    "コスプレ",
-    "中出し",
-    "パイズリ",
-    "シミュレーション",
-    "おっぱい",
-    "乳首・乳輪",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "妊娠・孕ませ"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 48
-   }
-  },
-  {
-   "isbn": "d_841001",
-   "title": "きみの膜を破るのはボクだと思ってた・・総集編＋α",
-   "author": "カルムアトモスフィア",
-   "publisher": "",
-   "price": 1375,
-   "salesDate": "2026年12月8日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_841001/d_841001pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_841001%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 5,
-   "reviewCount": 2,
-   "tags": [
-    "処女",
-    "妊婦",
-    "人妻・主婦",
-    "幼なじみ",
-    "巨乳",
-    "寝取り・寝取られ・NTR",
-    "中出し",
-    "母乳",
-    "おっぱい",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "妊娠・孕ませ"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 49
-   }
-  },
-  {
-   "isbn": "d_844182",
-   "title": "めんどくさい巨乳姉妹をセフレにした件  総集編",
-   "author": "鳳まひろ",
-   "publisher": "",
-   "price": 1375,
-   "salesDate": "2026年12月5日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_844182/d_844182pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_844182%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 5,
-   "reviewCount": 2,
-   "tags": [
-    "辱め",
-    "処女",
-    "人妻・主婦",
-    "巨乳",
-    "中出し",
-    "フェラ",
-    "アナル",
-    "パイズリ",
-    "ハーレム",
-    "おっぱい",
-    "専売",
-    "男性向け",
-    "成人向け"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 50
    }
   },
   {
@@ -1839,11 +1591,369 @@
     "コミケ109（2026冬）",
     "イチオシ"
    ],
+   "series": {
+    "id": "3012063",
+    "name": "思い出は汚される"
+   },
    "genres": [
     "doujin"
    ],
    "rank": {
-    "doujin": 51
+    "doujin": 41
+   }
+  },
+  {
+   "isbn": "d_712459",
+   "title": "托卵の娘4",
+   "author": "太郎プロジェクト",
+   "publisher": "",
+   "price": 1463,
+   "salesDate": "2026年11月28日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_712459/d_712459pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_712459%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.78,
+   "reviewCount": 40,
+   "tags": [
+    "寝取り・寝取られ・NTR",
+    "感動",
+    "鬱",
+    "叔父・義父",
+    "シリーズもの",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "黒髪",
+    "娘",
+    "巨乳",
+    "パイズリ",
+    "退廃・背徳・インモラル"
+   ],
+   "series": {
+    "id": "3017924",
+    "name": "托卵の娘"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 42
+   }
+  },
+  {
+   "isbn": "d_859655",
+   "title": "憧れの爆乳奥さんに生でびゅるびゅるする中出し不倫生活2 コスプレH編",
+   "author": "純正九蓮宝燈",
+   "publisher": "",
+   "price": 770,
+   "salesDate": "2026年11月27日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_859655/d_859655pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_859655%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 5,
+   "reviewCount": 15,
+   "tags": [
+    "制服",
+    "看護婦・ナース",
+    "人妻・主婦",
+    "巨乳",
+    "バニーガール",
+    "寝取り・寝取られ・NTR",
+    "中出し",
+    "フェラ",
+    "ラブラブ・あまあま",
+    "おっぱい",
+    "専売",
+    "男性向け",
+    "成人向け"
+   ],
+   "series": {
+    "id": "3029836",
+    "name": "憧れの爆乳奥さんに生でびゅるびゅるする中出し不倫生活"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 43
+   }
+  },
+  {
+   "isbn": "d_788967",
+   "title": "ぼくのみだらななつやすみ",
+   "author": "いぬ",
+   "publisher": "",
+   "price": 1320,
+   "salesDate": "2026年11月28日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_788967/d_788967pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_788967%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.08,
+   "reviewCount": 25,
+   "tags": [
+    "処女",
+    "熟女",
+    "人妻・主婦",
+    "巨乳",
+    "寝取り・寝取られ・NTR",
+    "中出し",
+    "フェラ",
+    "パイズリ",
+    "シミュレーション",
+    "おっぱい",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "制服"
+   ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 44
+   }
+  },
+  {
+   "isbn": "d_828017",
+   "title": "憧れの爆乳奥さんに生でびゅるびゅるする中出し不倫生活",
+   "author": "純正九蓮宝燈",
+   "publisher": "",
+   "price": 385,
+   "salesDate": "2026年9月27日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_828017/d_828017pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_828017%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.62,
+   "reviewCount": 26,
+   "tags": [
+    "クンニ",
+    "人妻・主婦",
+    "巨乳",
+    "寝取り・寝取られ・NTR",
+    "中出し",
+    "フェラ",
+    "ごっくん",
+    "ビッチ",
+    "ラブラブ・あまあま",
+    "おっぱい",
+    "男性向け",
+    "成人向け"
+   ],
+   "series": {
+    "id": "3029836",
+    "name": "憧れの爆乳奥さんに生でびゅるびゅるする中出し不倫生活"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 45
+   }
+  },
+  {
+   "isbn": "d_849870",
+   "title": "孕ませセクキャバ生活シミュレーター 〜借金まみれの推し嬢を、90日で身請けする〜",
+   "author": "黒海ジュリア",
+   "publisher": "",
+   "price": 2475,
+   "salesDate": "2026年11月24日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_849870/d_849870pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_849870%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 3.78,
+   "reviewCount": 51,
+   "tags": [
+    "デモ・体験版あり",
+    "人妻・主婦",
+    "巨乳",
+    "寝取り・寝取られ・NTR",
+    "中出し",
+    "フェラ",
+    "パイズリ",
+    "ビッチ",
+    "シミュレーション",
+    "おっぱい",
+    "天然",
+    "専売",
+    "男性向け",
+    "成人向け"
+   ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 46
+   }
+  },
+  {
+   "isbn": "d_833309",
+   "title": "孕ませコンカフェ生活シミュレーター 〜悪魔と賭けて、推しを嫁にする100日間〜",
+   "author": "ひえ子",
+   "publisher": "",
+   "price": 3960,
+   "salesDate": "2026年10月16日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_833309/d_833309pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_833309%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.6,
+   "reviewCount": 288,
+   "tags": [
+    "制服",
+    "メイド",
+    "巨乳",
+    "水着",
+    "コスプレ",
+    "中出し",
+    "パイズリ",
+    "シミュレーション",
+    "おっぱい",
+    "乳首・乳輪",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "妊娠・孕ませ"
+   ],
+   "series": {
+    "id": "3028296",
+    "name": "孕ませシリーズ"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 47
+   }
+  },
+  {
+   "isbn": "d_828939",
+   "title": "人妻管理人響子  完全版",
+   "author": "昇竜安井会",
+   "publisher": "",
+   "price": 1210,
+   "salesDate": "2026年11月27日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_828939/d_828939pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_828939%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.67,
+   "reviewCount": 24,
+   "tags": [
+    "辱め",
+    "人妻・主婦",
+    "乱交",
+    "野外・露出",
+    "寝取り・寝取られ・NTR",
+    "中出し",
+    "アナル",
+    "パイズリ",
+    "縛り・緊縛",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "快楽堕ち"
+   ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 48
+   }
+  },
+  {
+   "isbn": "d_844182",
+   "title": "めんどくさい巨乳姉妹をセフレにした件  総集編",
+   "author": "鳳まひろ",
+   "publisher": "",
+   "price": 1375,
+   "salesDate": "2026年12月5日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_844182/d_844182pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_844182%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 5,
+   "reviewCount": 2,
+   "tags": [
+    "辱め",
+    "処女",
+    "人妻・主婦",
+    "巨乳",
+    "中出し",
+    "フェラ",
+    "アナル",
+    "パイズリ",
+    "ハーレム",
+    "おっぱい",
+    "専売",
+    "男性向け",
+    "成人向け"
+   ],
+   "series": {
+    "id": "3018402",
+    "name": "めんどくさい巨乳姉妹をセフレにした件"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 49
+   }
+  },
+  {
+   "isbn": "d_846981",
+   "title": "帆久稜大学女子水泳部ー脱衣野球拳のOB接待ー",
+   "author": "あまやどり",
+   "publisher": "",
+   "price": 2420,
+   "salesDate": "2026年11月13日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_846981/d_846981pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_846981%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.07,
+   "reviewCount": 41,
+   "tags": [
+    "動画・アニメーション",
+    "音声付き",
+    "デモ・体験版あり",
+    "ぶっかけ",
+    "お尻・ヒップ",
+    "ロールプレイング",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "黒髪",
+    "学生",
+    "正常位",
+    "騎乗位",
+    "後背位／バック"
+   ],
+   "series": {
+    "id": "3028000",
+    "name": "倉橋ななえ出演作"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 50
    }
   },
   {
@@ -1876,6 +1986,47 @@
     "ガチムチ",
     "温泉・銭湯・お風呂"
    ],
+   "series": {
+    "id": "3029795",
+    "name": "101人ヒロイン"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 51
+   }
+  },
+  {
+   "isbn": "d_724291",
+   "title": "長乳Kカップの人気グラドルと生ハメ浮気交尾にハマる話。【ぬるぬるエロアニメ2本同梱】",
+   "author": "かそーけん",
+   "publisher": "",
+   "price": 1430,
+   "salesDate": "2026年8月22日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_724291/d_724291pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_724291%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.97,
+   "reviewCount": 153,
+   "tags": [
+    "動画・アニメーション",
+    "巨乳",
+    "寝取り・寝取られ・NTR",
+    "中出し",
+    "パイズリ",
+    "浮気",
+    "おっぱい",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "逆NTR",
+    "監禁",
+    "潮吹き"
+   ],
+   "series": null,
    "genres": [
     "doujin"
    ],
@@ -1911,6 +2062,7 @@
     "乳首責め",
     "寸止め"
    ],
+   "series": null,
    "genres": [
     "doujin"
    ],
@@ -1919,34 +2071,38 @@
    }
   },
   {
-   "isbn": "d_609061",
-   "title": "ガチ恋フーゾク総集編",
-   "author": "童夢（さくらんぼ農園）",
+   "isbn": "d_841001",
+   "title": "きみの膜を破るのはボクだと思ってた・・総集編＋α",
+   "author": "カルムアトモスフィア",
    "publisher": "",
-   "price": 1430,
-   "salesDate": "2025年7月15日",
+   "price": 1375,
+   "salesDate": "2026年12月8日",
    "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_609061/d_609061pl.jpg",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_841001/d_841001pl.jpg",
    "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_609061%2F&af_id=bookafi-990&ch=api",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_841001%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 4.84,
-   "reviewCount": 37,
+   "reviewAverage": 5,
+   "reviewCount": 2,
    "tags": [
+    "処女",
+    "妊婦",
+    "人妻・主婦",
+    "幼なじみ",
     "巨乳",
-    "童貞",
+    "寝取り・寝取られ・NTR",
     "中出し",
-    "ローション・オイル",
-    "風俗・ソープ",
-    "女性視点",
-    "断面図あり",
+    "母乳",
+    "おっぱい",
     "専売",
     "男性向け",
     "成人向け",
-    "男性受け",
-    "淫語",
-    "女性優位"
+    "妊娠・孕ませ"
    ],
+   "series": {
+    "id": "3014291",
+    "name": "きみの膜を破るのはボクだと思ってた・・"
+   },
    "genres": [
     "doujin"
    ],
@@ -1955,33 +2111,38 @@
    }
   },
   {
-   "isbn": "d_805468",
-   "title": "配信で稼ぎたい塩ギャルと陰キャの俺3",
-   "author": "モキュメンタル",
+   "isbn": "d_803252",
+   "title": "完熟ベリー101％ Vol.5 〜未来の私へ〜",
+   "author": "ちっぱいですがなにか",
    "publisher": "",
-   "price": 792,
-   "salesDate": "2026年12月5日",
+   "price": 1232,
+   "salesDate": "2026年12月9日",
    "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_805468/d_805468pl.jpg",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_803252/d_803252pl.jpg",
    "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_805468%2F&af_id=bookafi-990&ch=api",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_803252%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
    "reviewAverage": 5,
-   "reviewCount": 10,
+   "reviewCount": 1,
    "tags": [
-    "ギャル",
-    "巨乳",
-    "寝取り・寝取られ・NTR",
+    "学園もの",
     "中出し",
-    "フェラ",
-    "ぶっかけ",
     "おっぱい",
+    "純愛",
     "専売",
     "男性向け",
     "成人向け",
-    "陰キャ・地味",
-    "独占"
+    "学生",
+    "同級生/同僚",
+    "正常位",
+    "制服",
+    "処女",
+    "ストッキング"
    ],
+   "series": {
+    "id": "3025284",
+    "name": "完熟ベリー101％"
+   },
    "genres": [
     "doujin"
    ],
@@ -1990,35 +2151,35 @@
    }
   },
   {
-   "isbn": "d_854788",
-   "title": "【スマホ対応】人妻NTR帝国〜成り上がれ、欲望の不動産王へ〜",
-   "author": "ωGames",
+   "isbn": "d_849699",
+   "title": "GUNZ PROPHET",
+   "author": "明日は我が身",
    "publisher": "",
-   "price": 2475,
-   "salesDate": "2026年11月28日",
+   "price": 1683,
+   "salesDate": "2026年12月11日",
    "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_854788/d_854788pl.jpg",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_849699/d_849699pl.jpg",
    "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_854788%2F&af_id=bookafi-990&ch=api",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_849699%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 4.51,
-   "reviewCount": 694,
+   "reviewAverage": 4.67,
+   "reviewCount": 3,
    "tags": [
-    "デモ・体験版あり",
-    "熟女",
-    "人妻・主婦",
-    "巨乳",
-    "寝取り・寝取られ・NTR",
-    "フェラ",
-    "ぶっかけ",
-    "オナニー",
-    "パイズリ",
-    "シミュレーション",
-    "おっぱい",
-    "専売",
+    "拘束",
+    "アクション・格闘",
+    "アクション",
+    "売春・援交",
+    "異種姦",
     "男性向け",
-    "成人向け"
+    "成人向け",
+    "連続絶頂",
+    "出産",
+    "肉便器",
+    "人格排泄",
+    "敗北",
+    "戦闘エロ"
    ],
+   "series": null,
    "genres": [
     "doujin"
    ],
@@ -2055,6 +2216,7 @@
     "男性向け",
     "成人向け"
    ],
+   "series": null,
    "genres": [
     "doujin"
    ],
@@ -2063,32 +2225,37 @@
    }
   },
   {
-   "isbn": "d_858858",
-   "title": "EroTok〜フォローしたら全部見せてくれた〜",
-   "author": "しゅんぽ出版",
+   "isbn": "d_805468",
+   "title": "配信で稼ぎたい塩ギャルと陰キャの俺3",
+   "author": "モキュメンタル",
    "publisher": "",
-   "price": 1540,
-   "salesDate": "2026年12月1日",
+   "price": 792,
+   "salesDate": "2026年12月5日",
    "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_858858/d_858858pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_858858%2F&af_id=bookafi-990&ch=api",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_805468/d_805468pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_805468%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 3.71,
-   "reviewCount": 7,
+   "reviewAverage": 5,
+   "reviewCount": 10,
    "tags": [
     "ギャル",
-    "人妻・主婦",
     "巨乳",
+    "寝取り・寝取られ・NTR",
     "中出し",
     "フェラ",
-    "パイズリ",
-    "シミュレーション",
+    "ぶっかけ",
     "おっぱい",
     "専売",
     "男性向け",
-    "成人向け"
+    "成人向け",
+    "陰キャ・地味",
+    "独占"
    ],
+   "series": {
+    "id": "3024935",
+    "name": "配信で稼ぎたい塩ギャルと陰キャの俺"
+   },
    "genres": [
     "doujin"
    ],
@@ -2097,34 +2264,38 @@
    }
   },
   {
-   "isbn": "d_803252",
-   "title": "完熟ベリー101％ Vol.5 〜未来の私へ〜",
-   "author": "ちっぱいですがなにか",
+   "isbn": "d_609061",
+   "title": "ガチ恋フーゾク総集編",
+   "author": "童夢（さくらんぼ農園）",
    "publisher": "",
-   "price": 1232,
-   "salesDate": "2026年12月9日",
+   "price": 1430,
+   "salesDate": "2025年7月15日",
    "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_803252/d_803252pl.jpg",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_609061/d_609061pl.jpg",
    "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_803252%2F&af_id=bookafi-990&ch=api",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_609061%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 5,
-   "reviewCount": 1,
+   "reviewAverage": 4.84,
+   "reviewCount": 37,
    "tags": [
-    "学園もの",
+    "巨乳",
+    "童貞",
     "中出し",
-    "おっぱい",
-    "純愛",
+    "ローション・オイル",
+    "風俗・ソープ",
+    "女性視点",
+    "断面図あり",
     "専売",
     "男性向け",
     "成人向け",
-    "学生",
-    "同級生/同僚",
-    "正常位",
-    "制服",
-    "処女",
-    "ストッキング"
+    "男性受け",
+    "淫語",
+    "女性優位"
    ],
+   "series": {
+    "id": "3014658",
+    "name": "ガチ恋フーゾク"
+   },
    "genres": [
     "doujin"
    ],
@@ -2133,34 +2304,36 @@
    }
   },
   {
-   "isbn": "d_724291",
-   "title": "長乳Kカップの人気グラドルと生ハメ浮気交尾にハマる話。【ぬるぬるエロアニメ2本同梱】",
-   "author": "かそーけん",
+   "isbn": "d_854788",
+   "title": "【スマホ対応】人妻NTR帝国〜成り上がれ、欲望の不動産王へ〜",
+   "author": "ωGames",
    "publisher": "",
-   "price": 1430,
-   "salesDate": "2026年8月22日",
+   "price": 2475,
+   "salesDate": "2026年11月28日",
    "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_724291/d_724291pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_724291%2F&af_id=bookafi-990&ch=api",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_854788/d_854788pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_854788%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 4.97,
-   "reviewCount": 153,
+   "reviewAverage": 4.51,
+   "reviewCount": 701,
    "tags": [
-    "動画・アニメーション",
+    "デモ・体験版あり",
+    "熟女",
+    "人妻・主婦",
     "巨乳",
     "寝取り・寝取られ・NTR",
-    "中出し",
+    "フェラ",
+    "ぶっかけ",
+    "オナニー",
     "パイズリ",
-    "浮気",
+    "シミュレーション",
     "おっぱい",
     "専売",
     "男性向け",
-    "成人向け",
-    "逆NTR",
-    "監禁",
-    "潮吹き"
+    "成人向け"
    ],
+   "series": null,
    "genres": [
     "doujin"
    ],
@@ -2197,6 +2370,10 @@
     "ムチムチ",
     "騎乗位"
    ],
+   "series": {
+    "id": "3014658",
+    "name": "ガチ恋フーゾク"
+   },
    "genres": [
     "doujin"
    ],
@@ -2205,607 +2382,43 @@
    }
   },
   {
-   "isbn": "d_849630",
-   "title": "異世界エルフ発情の魔眼11〜完結編〜",
-   "author": "あいがも堂",
+   "isbn": "d_762008",
+   "title": "ももかちゃんは僕の妹に勝ちたいっ！",
+   "author": "ももまろ",
    "publisher": "",
-   "price": 660,
-   "salesDate": "2026年12月1日",
+   "price": 990,
+   "salesDate": "2026年12月12日",
    "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_849630/d_849630pl.jpg",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_762008/d_762008pl.jpg",
    "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_849630%2F&af_id=bookafi-990&ch=api",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_762008%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 4.6,
-   "reviewCount": 20,
+   "reviewAverage": 5,
+   "reviewCount": 1,
    "tags": [
-    "ファンタジー",
-    "巨乳",
     "寝取り・寝取られ・NTR",
-    "中出し",
-    "フェラ",
-    "3P・4P",
     "おっぱい",
-    "エルフ・妖精",
     "専売",
     "男性向け",
     "成人向け",
-    "異世界転生"
+    "処女",
+    "人妻・主婦",
+    "巨乳",
+    "中出し",
+    "パイズリ",
+    "ラブラブ・あまあま",
+    "実妹",
+    "温泉・銭湯・お風呂"
    ],
+   "series": {
+    "id": "3022078",
+    "name": "ももかちゃんは僕に○○たいっ！"
+   },
    "genres": [
     "doujin"
    ],
    "rank": {
     "doujin": 62
-   }
-  },
-  {
-   "isbn": "d_849699",
-   "title": "GUNZ PROPHET",
-   "author": "明日は我が身",
-   "publisher": "",
-   "price": 1683,
-   "salesDate": "2026年12月11日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_849699/d_849699pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_849699%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.67,
-   "reviewCount": 3,
-   "tags": [
-    "拘束",
-    "アクション・格闘",
-    "アクション",
-    "売春・援交",
-    "異種姦",
-    "男性向け",
-    "成人向け",
-    "連続絶頂",
-    "出産",
-    "肉便器",
-    "人格排泄",
-    "敗北",
-    "戦闘エロ"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 63
-   }
-  },
-  {
-   "isbn": "d_762894",
-   "title": "その制服をめちゃくちゃにしたい2〜教え子たちと禁断の3Pセックス編",
-   "author": "ことらっく",
-   "publisher": "",
-   "price": 495,
-   "salesDate": "2026年8月23日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_762894/d_762894pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_762894%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.9,
-   "reviewCount": 10,
-   "tags": [
-    "制服",
-    "処女",
-    "学園もの",
-    "巨乳",
-    "中出し",
-    "フェラ",
-    "3P・4P",
-    "おっぱい",
-    "純愛",
-    "男性向け",
-    "成人向け",
-    "ハーレム"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 64
-   }
-  },
-  {
-   "isbn": "d_821842",
-   "title": "クール系男装女に彼女取られたから、わからせてやった4",
-   "author": "くるくる",
-   "publisher": "",
-   "price": 935,
-   "salesDate": "2026年11月25日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_821842/d_821842pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_821842%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.75,
-   "reviewCount": 12,
-   "tags": [
-    "巨乳",
-    "寝取り・寝取られ・NTR",
-    "中出し",
-    "フェラ",
-    "おっぱい",
-    "専売",
-    "男性向け",
-    "成人向け"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 65
-   }
-  },
-  {
-   "isbn": "d_831099",
-   "title": "ウチのヤンデレな飼い猫ちゃん×2にメチャクチャに絞られちゃう話",
-   "author": "KOYUKI屋",
-   "publisher": "",
-   "price": 1980,
-   "salesDate": "2026年11月16日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_831099/d_831099pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_831099%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.92,
-   "reviewCount": 12,
-   "tags": [
-    "ファンタジー",
-    "ネコミミ・獣系",
-    "巨乳",
-    "中出し",
-    "フェラ",
-    "ぶっかけ",
-    "パイズリ",
-    "3P・4P",
-    "しっぽ",
-    "おっぱい",
-    "専売",
-    "男性向け",
-    "成人向け"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 66
-   }
-  },
-  {
-   "isbn": "d_524736",
-   "title": "戦乙女といくさごと！〜戦乙女編〜",
-   "author": "ねこのおやしろ",
-   "publisher": "",
-   "price": 495,
-   "salesDate": "2025年2月15日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_524736/d_524736pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_524736%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.87,
-   "reviewCount": 89,
-   "tags": [
-    "ファンタジー",
-    "クンニ",
-    "アクション・格闘",
-    "巨乳",
-    "中出し",
-    "フェラ",
-    "アナル",
-    "オナニー",
-    "燃え",
-    "シリーズもの",
-    "男性向け",
-    "成人向け"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 67
-   }
-  },
-  {
-   "isbn": "d_667531",
-   "title": "【NTR×純愛×RPG】NighTmare Re:curse  〜ドン底からが冒険の始まり〜",
-   "author": "こんなに大きくなりました",
-   "publisher": "",
-   "price": 2640,
-   "salesDate": "2026年11月7日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_667531/d_667531pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_667531%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.67,
-   "reviewCount": 45,
-   "tags": [
-    "ファンタジー",
-    "デモ・体験版あり",
-    "巨乳",
-    "寝取り・寝取られ・NTR",
-    "ハーレム",
-    "ビッチ",
-    "おっぱい",
-    "ロールプレイング",
-    "男性向け",
-    "成人向け",
-    "逆NTR",
-    "純愛",
-    "3P・4P"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 68
-   }
-  },
-  {
-   "isbn": "d_569058",
-   "title": "本校の全女子生徒の上の口と下の口は仲良し放題だって知ってるのは俺だけ？！",
-   "author": "翁計画",
-   "publisher": "",
-   "price": 330,
-   "salesDate": "2025年5月31日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_569058/d_569058pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_569058%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.85,
-   "reviewCount": 82,
-   "tags": [
-    "制服",
-    "学園もの",
-    "巨乳",
-    "中出し",
-    "フェラ",
-    "おっぱい",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "黒髪",
-    "ロングヘア",
-    "ごっくん",
-    "学生"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 69
-   }
-  },
-  {
-   "isbn": "d_854814",
-   "title": "表情豊かな無口聖女とエロトラップダンジョン攻略〜ドスケベボディの銀髪聖女が歩くたびにエロトラップに引っかかるので我慢できずにハメたおします〜",
-   "author": "異世界チート工房×コミックアニマ",
-   "publisher": "",
-   "price": 924,
-   "salesDate": "2026年11月22日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_854814/d_854814pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_854814%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 3.5,
-   "reviewCount": 2,
-   "tags": [
-    "辱め",
-    "処女",
-    "シスター",
-    "巨乳",
-    "フェラ",
-    "アナル",
-    "ラブラブ・あまあま",
-    "天然",
-    "誘い受け",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "潮吹き"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 70
-   }
-  },
-  {
-   "isbn": "d_833775",
-   "title": "性少女学園2",
-   "author": "モルんち",
-   "publisher": "",
-   "price": 1089,
-   "salesDate": "2026年11月27日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_833775/d_833775pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_833775%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.56,
-   "reviewCount": 9,
-   "tags": [
-    "学園もの",
-    "ギャル",
-    "体操着・ブルマ",
-    "水着",
-    "3P・4P",
-    "ハーレム",
-    "下着",
-    "オールハッピー",
-    "おっぱい",
-    "陰毛・腋毛",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "コミケ108（2026夏）"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 71
-   }
-  },
-  {
-   "isbn": "d_844519",
-   "title": "【フルアニメ×フルボイス】ギャル上等〜「セックスOK」の恋愛リアリティーショーで童貞が巨根無双する話〜",
-   "author": "okita",
-   "publisher": "",
-   "price": 1980,
-   "salesDate": "2026年11月13日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_844519/d_844519pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_844519%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.76,
-   "reviewCount": 1433,
-   "tags": [
-    "制服",
-    "ギャル",
-    "巨乳",
-    "水着",
-    "野外・露出",
-    "アドベンチャー",
-    "中出し",
-    "フェラ",
-    "パイズリ",
-    "3P・4P",
-    "ハーレム",
-    "専売",
-    "男性向け",
-    "成人向け"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 72
-   }
-  },
-  {
-   "isbn": "d_797041",
-   "title": "完全痴●2 清楚なJKを汚し尽くす",
-   "author": "兎もに角",
-   "publisher": "",
-   "price": 3300,
-   "salesDate": "2026年11月13日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_797041/d_797041pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_797041%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.59,
-   "reviewCount": 34,
-   "tags": [
-    "音声付き",
-    "辱め",
-    "制服",
-    "処女",
-    "野外・露出",
-    "中出し",
-    "フェラ",
-    "シミュレーション",
-    "電車",
-    "おさわり",
-    "男性向け",
-    "成人向け",
-    "快楽堕ち"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 73
-   }
-  },
-  {
-   "isbn": "d_608280",
-   "title": "【素人ハメ撮りファイル3巻】親父と援交する平成コギャル娘、なつみ（82/57/84）",
-   "author": "竿役が種付けおじさんじゃないとヌケないんだが・・・",
-   "publisher": "",
-   "price": 550,
-   "salesDate": "2026年12月10日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_608280/d_608280pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_608280%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 5,
-   "reviewCount": 1,
-   "tags": [
-    "制服",
-    "ギャル",
-    "フェラ",
-    "靴下",
-    "退廃・背徳・インモラル",
-    "売春・援交",
-    "陰毛・腋毛",
-    "褐色・日焼け",
-    "男性向け",
-    "成人向け",
-    "歳の差",
-    "専売",
-    "デモ・体験版あり"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 74
-   }
-  },
-  {
-   "isbn": "d_791913",
-   "title": "妹に100回中出ししないと出られない部屋",
-   "author": "あいらんどう",
-   "publisher": "",
-   "price": 935,
-   "salesDate": "2026年11月22日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_791913/d_791913pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_791913%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.81,
-   "reviewCount": 16,
-   "tags": [
-    "専売",
-    "男性向け",
-    "成人向け",
-    "巨乳",
-    "近親相姦",
-    "中出し",
-    "おっぱい",
-    "実妹",
-    "潮吹き",
-    "オホ声",
-    "種付けプレス"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 75
-   }
-  },
-  {
-   "isbn": "d_315048",
-   "title": "無口な黒髪ロングの巨乳風紀委員長をブチ犯したい",
-   "author": "悠木ヒロ",
-   "publisher": "",
-   "price": 10,
-   "salesDate": "2024年2月25日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_315048/d_315048pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_315048%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.04,
-   "reviewCount": 27,
-   "tags": [
-    "制服",
-    "処女",
-    "巨乳",
-    "中出し",
-    "フェラ",
-    "パイズリ",
-    "ブレザー",
-    "おっぱい",
-    "男性向け",
-    "成人向け",
-    "寝取られない",
-    "学園もの"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 76
-   }
-  },
-  {
-   "isbn": "d_842029",
-   "title": "夏のたまり場 - ギャルたちと過ごす秘密の放課後 -",
-   "author": "シン・ギュラリティー",
-   "publisher": "",
-   "price": 2376,
-   "salesDate": "2026年11月17日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_842029/d_842029pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_842029%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.54,
-   "reviewCount": 13,
-   "tags": [
-    "3DCG",
-    "ギャル",
-    "パンチラ",
-    "おもちゃ",
-    "3P・4P",
-    "ハーレム",
-    "シミュレーション",
-    "同棲",
-    "おさわり",
-    "男性向け",
-    "成人向け",
-    "学生",
-    "同級生/同僚"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 77
-   }
-  },
-  {
-   "isbn": "d_821574",
-   "title": "【大型アプデ実施！アニメ・フルボイス対応！】無防備すぎるボクっ娘のHな受難 Ver2.3.0",
-   "author": "スタジオVR",
-   "publisher": "",
-   "price": 1870,
-   "salesDate": "2026年10月8日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_821574/d_821574pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_821574%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.96,
-   "reviewCount": 68,
-   "tags": [
-    "動画・アニメーション",
-    "音声付き",
-    "巨乳",
-    "アクション",
-    "パイズリ",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "中出し",
-    "褐色・日焼け",
-    "フェラ",
-    "ファンタジー",
-    "処女",
-    "魔法使い/魔女"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 78
    }
   },
   {
@@ -2837,11 +2450,431 @@
     "成人向け",
     "産卵"
    ],
+   "series": null,
    "genres": [
     "doujin"
    ],
    "rank": {
-    "doujin": 79
+    "doujin": 63
+   }
+  },
+  {
+   "isbn": "d_858858",
+   "title": "EroTok〜フォローしたら全部見せてくれた〜",
+   "author": "しゅんぽ出版",
+   "publisher": "",
+   "price": 1540,
+   "salesDate": "2026年12月1日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_858858/d_858858pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_858858%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 3.71,
+   "reviewCount": 7,
+   "tags": [
+    "ギャル",
+    "人妻・主婦",
+    "巨乳",
+    "中出し",
+    "フェラ",
+    "パイズリ",
+    "シミュレーション",
+    "おっぱい",
+    "専売",
+    "男性向け",
+    "成人向け"
+   ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 64
+   }
+  },
+  {
+   "isbn": "d_762894",
+   "title": "その制服をめちゃくちゃにしたい2〜教え子たちと禁断の3Pセックス編",
+   "author": "ことらっく",
+   "publisher": "",
+   "price": 495,
+   "salesDate": "2026年8月23日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_762894/d_762894pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_762894%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.9,
+   "reviewCount": 10,
+   "tags": [
+    "制服",
+    "処女",
+    "学園もの",
+    "巨乳",
+    "中出し",
+    "フェラ",
+    "3P・4P",
+    "おっぱい",
+    "純愛",
+    "男性向け",
+    "成人向け",
+    "ハーレム"
+   ],
+   "series": {
+    "id": "3026954",
+    "name": "その制服をめちゃくちゃにしたい"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 65
+   }
+  },
+  {
+   "isbn": "d_821842",
+   "title": "クール系男装女に彼女取られたから、わからせてやった4",
+   "author": "くるくる",
+   "publisher": "",
+   "price": 935,
+   "salesDate": "2026年11月25日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_821842/d_821842pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_821842%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.75,
+   "reviewCount": 12,
+   "tags": [
+    "巨乳",
+    "寝取り・寝取られ・NTR",
+    "中出し",
+    "フェラ",
+    "おっぱい",
+    "専売",
+    "男性向け",
+    "成人向け"
+   ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 66
+   }
+  },
+  {
+   "isbn": "d_849630",
+   "title": "異世界エルフ発情の魔眼11〜完結編〜",
+   "author": "あいがも堂",
+   "publisher": "",
+   "price": 660,
+   "salesDate": "2026年12月1日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_849630/d_849630pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_849630%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.6,
+   "reviewCount": 20,
+   "tags": [
+    "ファンタジー",
+    "巨乳",
+    "寝取り・寝取られ・NTR",
+    "中出し",
+    "フェラ",
+    "3P・4P",
+    "おっぱい",
+    "エルフ・妖精",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "異世界転生"
+   ],
+   "series": {
+    "id": "3006984",
+    "name": "異世界エルフ発情の魔眼"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 67
+   }
+  },
+  {
+   "isbn": "d_315048",
+   "title": "無口な黒髪ロングの巨乳風紀委員長をブチ犯したい",
+   "author": "悠木ヒロ",
+   "publisher": "",
+   "price": 10,
+   "salesDate": "2024年2月25日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_315048/d_315048pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_315048%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.07,
+   "reviewCount": 30,
+   "tags": [
+    "制服",
+    "処女",
+    "巨乳",
+    "中出し",
+    "フェラ",
+    "パイズリ",
+    "ブレザー",
+    "おっぱい",
+    "男性向け",
+    "成人向け",
+    "寝取られない",
+    "学園もの"
+   ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 68
+   }
+  },
+  {
+   "isbn": "d_831099",
+   "title": "ウチのヤンデレな飼い猫ちゃん×2にメチャクチャに絞られちゃう話",
+   "author": "KOYUKI屋",
+   "publisher": "",
+   "price": 1980,
+   "salesDate": "2026年11月16日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_831099/d_831099pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_831099%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.92,
+   "reviewCount": 12,
+   "tags": [
+    "ファンタジー",
+    "ネコミミ・獣系",
+    "巨乳",
+    "中出し",
+    "フェラ",
+    "ぶっかけ",
+    "パイズリ",
+    "3P・4P",
+    "しっぽ",
+    "おっぱい",
+    "専売",
+    "男性向け",
+    "成人向け"
+   ],
+   "series": {
+    "id": "3029403",
+    "name": "ヤンデレ飼い猫"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 69
+   }
+  },
+  {
+   "isbn": "d_667531",
+   "title": "【NTR×純愛×RPG】NighTmare Re:curse  〜ドン底からが冒険の始まり〜",
+   "author": "こんなに大きくなりました",
+   "publisher": "",
+   "price": 2640,
+   "salesDate": "2026年11月7日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_667531/d_667531pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_667531%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.67,
+   "reviewCount": 45,
+   "tags": [
+    "ファンタジー",
+    "デモ・体験版あり",
+    "巨乳",
+    "寝取り・寝取られ・NTR",
+    "ハーレム",
+    "ビッチ",
+    "おっぱい",
+    "ロールプレイング",
+    "男性向け",
+    "成人向け",
+    "逆NTR",
+    "純愛",
+    "3P・4P"
+   ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 70
+   }
+  },
+  {
+   "isbn": "d_671034",
+   "title": "ブラック企業の仮眠室がヤリ部屋になってた話",
+   "author": "大島あき",
+   "publisher": "",
+   "price": 495,
+   "salesDate": "2026年1月10日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_671034/d_671034pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_671034%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.61,
+   "reviewCount": 28,
+   "tags": [
+    "中出し",
+    "パイズリ",
+    "オフィス・職場",
+    "おっぱい",
+    "褐色・日焼け",
+    "乳首・乳輪",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "睡眠姦",
+    "寝取り・NTR",
+    "巨乳",
+    "巨根"
+   ],
+   "series": {
+    "id": "3029914",
+    "name": "ブラック企業の仮眠室がヤリ部屋になってた話"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 71
+   }
+  },
+  {
+   "isbn": "d_608280",
+   "title": "【素人ハメ撮りファイル3巻】親父と援交する平成コギャル娘、なつみ（82/57/84）",
+   "author": "竿役が種付けおじさんじゃないとヌケないんだが・・・",
+   "publisher": "",
+   "price": 550,
+   "salesDate": "2026年12月10日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_608280/d_608280pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_608280%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 5,
+   "reviewCount": 1,
+   "tags": [
+    "制服",
+    "ギャル",
+    "フェラ",
+    "靴下",
+    "退廃・背徳・インモラル",
+    "売春・援交",
+    "陰毛・腋毛",
+    "褐色・日焼け",
+    "男性向け",
+    "成人向け",
+    "歳の差",
+    "専売",
+    "デモ・体験版あり"
+   ],
+   "series": {
+    "id": "3027849",
+    "name": "素人ハメ撮りファイル"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 72
+   }
+  },
+  {
+   "isbn": "d_569058",
+   "title": "本校の全女子生徒の上の口と下の口は仲良し放題だって知ってるのは俺だけ？！",
+   "author": "翁計画",
+   "publisher": "",
+   "price": 330,
+   "salesDate": "2025年5月31日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_569058/d_569058pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_569058%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.85,
+   "reviewCount": 82,
+   "tags": [
+    "制服",
+    "学園もの",
+    "巨乳",
+    "中出し",
+    "フェラ",
+    "おっぱい",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "黒髪",
+    "ロングヘア",
+    "ごっくん",
+    "学生"
+   ],
+   "series": {
+    "id": "3023357",
+    "name": "仲良し放題"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 73
+   }
+  },
+  {
+   "isbn": "d_844519",
+   "title": "【フルアニメ×フルボイス】ギャル上等〜「セックスOK」の恋愛リアリティーショーで童貞が巨根無双する話〜",
+   "author": "okita",
+   "publisher": "",
+   "price": 1980,
+   "salesDate": "2026年11月13日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_844519/d_844519pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_844519%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.77,
+   "reviewCount": 1450,
+   "tags": [
+    "制服",
+    "ギャル",
+    "巨乳",
+    "水着",
+    "野外・露出",
+    "アドベンチャー",
+    "中出し",
+    "フェラ",
+    "パイズリ",
+    "3P・4P",
+    "ハーレム",
+    "専売",
+    "男性向け",
+    "成人向け"
+   ],
+   "series": {
+    "id": "3027169",
+    "name": "ギャル上等"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 74
    }
   },
   {
@@ -2874,6 +2907,198 @@
     "裏垢女子",
     "年上"
    ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 75
+   }
+  },
+  {
+   "isbn": "d_524736",
+   "title": "戦乙女といくさごと！〜戦乙女編〜",
+   "author": "ねこのおやしろ",
+   "publisher": "",
+   "price": 495,
+   "salesDate": "2025年2月15日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_524736/d_524736pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_524736%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.87,
+   "reviewCount": 89,
+   "tags": [
+    "ファンタジー",
+    "クンニ",
+    "アクション・格闘",
+    "巨乳",
+    "中出し",
+    "フェラ",
+    "アナル",
+    "オナニー",
+    "燃え",
+    "シリーズもの",
+    "男性向け",
+    "成人向け"
+   ],
+   "series": {
+    "id": "3008839",
+    "name": "戦乙女といくさごと！"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 76
+   }
+  },
+  {
+   "isbn": "d_830658",
+   "title": "デスクトップハート 〜PCに住んでる、お着替えっちな彼女〜",
+   "author": "ぴんくペンギン",
+   "publisher": "",
+   "price": 2673,
+   "salesDate": "2026年12月12日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_830658/d_830658pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_830658%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.6,
+   "reviewCount": 5,
+   "tags": [
+    "3DCG",
+    "音声付き",
+    "デモ・体験版あり",
+    "メイド",
+    "巨乳",
+    "コスプレ",
+    "おもちゃ",
+    "超乳",
+    "シミュレーション",
+    "おっぱい",
+    "萌え",
+    "男性向け",
+    "成人向け"
+   ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 77
+   }
+  },
+  {
+   "isbn": "d_833775",
+   "title": "性少女学園2",
+   "author": "モルんち",
+   "publisher": "",
+   "price": 1089,
+   "salesDate": "2026年11月27日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_833775/d_833775pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_833775%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.56,
+   "reviewCount": 9,
+   "tags": [
+    "学園もの",
+    "ギャル",
+    "体操着・ブルマ",
+    "水着",
+    "3P・4P",
+    "ハーレム",
+    "下着",
+    "オールハッピー",
+    "おっぱい",
+    "陰毛・腋毛",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "コミケ108（2026夏）"
+   ],
+   "series": {
+    "id": "3029856",
+    "name": "性少女学園"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 78
+   }
+  },
+  {
+   "isbn": "d_854814",
+   "title": "表情豊かな無口聖女とエロトラップダンジョン攻略〜ドスケベボディの銀髪聖女が歩くたびにエロトラップに引っかかるので我慢できずにハメたおします〜",
+   "author": "異世界チート工房×コミックアニマ",
+   "publisher": "",
+   "price": 924,
+   "salesDate": "2026年11月22日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_854814/d_854814pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_854814%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 3.5,
+   "reviewCount": 2,
+   "tags": [
+    "辱め",
+    "処女",
+    "シスター",
+    "巨乳",
+    "フェラ",
+    "アナル",
+    "ラブラブ・あまあま",
+    "天然",
+    "誘い受け",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "潮吹き"
+   ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 79
+   }
+  },
+  {
+   "isbn": "d_842029",
+   "title": "夏のたまり場 - ギャルたちと過ごす秘密の放課後 -",
+   "author": "シン・ギュラリティー",
+   "publisher": "",
+   "price": 2970,
+   "salesDate": "2026年11月17日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_842029/d_842029pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_842029%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.54,
+   "reviewCount": 13,
+   "tags": [
+    "3DCG",
+    "ギャル",
+    "パンチラ",
+    "おもちゃ",
+    "3P・4P",
+    "ハーレム",
+    "シミュレーション",
+    "同棲",
+    "おさわり",
+    "男性向け",
+    "成人向け",
+    "学生",
+    "同級生/同僚"
+   ],
+   "series": null,
    "genres": [
     "doujin"
    ],
@@ -2882,34 +3107,36 @@
    }
   },
   {
-   "isbn": "d_705888",
-   "title": "「お前がフった陰キャ女、今じゃフォロワー100万人超えの爆乳グラビアアイドルだぞ？w」3 ―彼女のいる俺をむちむち爆乳ボディで誘惑してきて逆NTR―",
-   "author": "バケツプリン",
+   "isbn": "d_791913",
+   "title": "妹に100回中出ししないと出られない部屋",
+   "author": "あいらんどう",
    "publisher": "",
-   "price": 550,
-   "salesDate": "2026年4月18日",
+   "price": 935,
+   "salesDate": "2026年11月22日",
    "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_705888/d_705888pl.jpg",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_791913/d_791913pl.jpg",
    "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_705888%2F&af_id=bookafi-990&ch=api",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_791913%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 4.97,
-   "reviewCount": 156,
+   "reviewAverage": 4.81,
+   "reviewCount": 16,
    "tags": [
-    "巨乳",
-    "寝取り・寝取られ・NTR",
-    "アイドル・芸能人",
-    "中出し",
-    "パイズリ",
-    "浮気",
-    "おっぱい",
-    "シリーズもの",
     "専売",
     "男性向け",
     "成人向け",
-    "逆NTR",
-    "寝取られ・NTR"
+    "巨乳",
+    "近親相姦",
+    "中出し",
+    "おっぱい",
+    "実妹",
+    "潮吹き",
+    "オホ声",
+    "種付けプレス"
    ],
+   "series": {
+    "id": "3015996",
+    "name": "妹孕ませないと出られない"
+   },
    "genres": [
     "doujin"
    ],
@@ -2918,34 +3145,36 @@
    }
   },
   {
-   "isbn": "d_806024",
-   "title": "彼女の姉（巨乳）、欲求不満で発情する2",
-   "author": "いづれ",
+   "isbn": "d_854030",
+   "title": "【フルモーション×フルボイス】合宿の夜はナイショで 〜 4日間で、オトせ 〜",
+   "author": "全裸犬督",
    "publisher": "",
-   "price": 1215,
-   "salesDate": "2026年12月3日",
+   "price": 1980,
+   "salesDate": "2026年11月28日",
    "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_806024/d_806024pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_806024%2F&af_id=bookafi-990&ch=api",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_854030/d_854030pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_854030%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 5,
-   "reviewCount": 3,
+   "reviewAverage": 4.58,
+   "reviewCount": 220,
    "tags": [
-    "羞恥",
-    "クンニ",
-    "野外・露出",
-    "寝取り・寝取られ・NTR",
-    "3P・4P",
-    "ハーレム",
-    "首輪・鎖・拘束具",
-    "ラブラブ・あまあま",
+    "動画・アニメーション",
+    "デモ・体験版あり",
+    "学園もの",
+    "中出し",
+    "フェラ",
+    "シミュレーション",
     "おっぱい",
-    "専売",
+    "脚",
+    "体育会系",
     "男性向け",
     "成人向け",
-    "姉妹"
+    "ぶっかけ",
+    "パイズリ",
+    "専売"
    ],
+   "series": null,
    "genres": [
     "doujin"
    ],
@@ -2965,8 +3194,8 @@
    "format": "game",
    "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_829251%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 4.79,
-   "reviewCount": 77,
+   "reviewAverage": 4.8,
+   "reviewCount": 79,
    "tags": [
     "巨乳",
     "パイパン",
@@ -2983,6 +3212,10 @@
     "おっぱい",
     "小悪魔"
    ],
+   "series": {
+    "id": "3022572",
+    "name": "小悪魔義妹"
+   },
    "genres": [
     "doujin"
    ],
@@ -2991,39 +3224,122 @@
    }
   },
   {
-   "isbn": "d_762008",
-   "title": "ももかちゃんは僕の妹に勝ちたいっ！",
-   "author": "ももまろ",
+   "isbn": "d_797041",
+   "title": "完全痴●2 清楚なJKを汚し尽くす",
+   "author": "兎もに角",
    "publisher": "",
-   "price": 990,
-   "salesDate": "2026年12月12日",
+   "price": 3300,
+   "salesDate": "2026年11月13日",
    "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_762008/d_762008pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_762008%2F&af_id=bookafi-990&ch=api",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_797041/d_797041pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_797041%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 5,
-   "reviewCount": 1,
+   "reviewAverage": 4.6,
+   "reviewCount": 35,
    "tags": [
-    "寝取り・寝取られ・NTR",
-    "おっぱい",
-    "専売",
+    "音声付き",
+    "辱め",
+    "制服",
+    "処女",
+    "野外・露出",
+    "中出し",
+    "フェラ",
+    "シミュレーション",
+    "電車",
+    "おさわり",
     "男性向け",
     "成人向け",
-    "処女",
-    "人妻・主婦",
-    "巨乳",
-    "中出し",
-    "パイズリ",
-    "ラブラブ・あまあま",
-    "実妹",
-    "温泉・銭湯・お風呂"
+    "快楽堕ち"
    ],
+   "series": {
+    "id": "3029077",
+    "name": "完全痴●"
+   },
    "genres": [
     "doujin"
    ],
    "rank": {
     "doujin": 84
+   }
+  },
+  {
+   "isbn": "d_821574",
+   "title": "【大型アプデ実施！アニメ・フルボイス対応！】無防備すぎるボクっ娘のHな受難 Ver2.3.0",
+   "author": "スタジオVR",
+   "publisher": "",
+   "price": 1870,
+   "salesDate": "2026年10月8日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_821574/d_821574pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_821574%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.96,
+   "reviewCount": 68,
+   "tags": [
+    "動画・アニメーション",
+    "音声付き",
+    "巨乳",
+    "アクション",
+    "パイズリ",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "中出し",
+    "褐色・日焼け",
+    "フェラ",
+    "ファンタジー",
+    "処女",
+    "魔法使い/魔女"
+   ],
+   "series": {
+    "id": "3024887",
+    "name": "ぬるぬるアニメーション（動画）ファンタジーゲーム"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 85
+   }
+  },
+  {
+   "isbn": "d_386947",
+   "title": "ギャルたちみ〜んなザコま〇こ",
+   "author": "KANIKORO",
+   "publisher": "",
+   "price": 10,
+   "salesDate": "2024年12月24日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_386947/d_386947pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_386947%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.82,
+   "reviewCount": 11,
+   "tags": [
+    "制服",
+    "学園もの",
+    "ギャル",
+    "巨乳",
+    "中出し",
+    "フェラ",
+    "3P・4P",
+    "ハーレム",
+    "おっぱい",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "わからせ",
+    "独占"
+   ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 86
    }
   },
   {
@@ -3055,83 +3371,169 @@
     "ギャル",
     "野外・露出"
    ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 85
-   }
-  },
-  {
-   "isbn": "d_671034",
-   "title": "ブラック企業の仮眠室がヤリ部屋になってた話",
-   "author": "大島あき",
-   "publisher": "",
-   "price": 495,
-   "salesDate": "2026年1月10日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_671034/d_671034pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_671034%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.61,
-   "reviewCount": 28,
-   "tags": [
-    "中出し",
-    "パイズリ",
-    "オフィス・職場",
-    "おっぱい",
-    "褐色・日焼け",
-    "乳首・乳輪",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "睡眠姦",
-    "寝取り・NTR",
-    "巨乳",
-    "巨根"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 86
-   }
-  },
-  {
-   "isbn": "d_834558",
-   "title": "人格排泄シミュレーター 〜高飛車科学者の、敗北絶頂地獄ショー〜",
-   "author": "ブララック",
-   "publisher": "",
-   "price": 1320,
-   "salesDate": "2026年12月6日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_834558/d_834558pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_834558%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 3,
-   "reviewCount": 1,
-   "tags": [
-    "3DCG",
-    "拘束",
-    "辱め",
-    "異物挿入",
-    "シミュレーション",
-    "機械姦",
-    "男性向け",
-    "成人向け",
-    "アヘ顔",
-    "連続絶頂",
-    "オホ声",
-    "快楽堕ち",
-    "人格排泄"
-   ],
+   "series": {
+    "id": "3029944",
+    "name": "生意気なムチムチ爆乳パパ活ギャルをわからせる"
+   },
    "genres": [
     "doujin"
    ],
    "rank": {
     "doujin": 87
+   }
+  },
+  {
+   "isbn": "d_705888",
+   "title": "「お前がフった陰キャ女、今じゃフォロワー100万人超えの爆乳グラビアアイドルだぞ？w」3 ―彼女のいる俺をむちむち爆乳ボディで誘惑してきて逆NTR―",
+   "author": "バケツプリン",
+   "publisher": "",
+   "price": 550,
+   "salesDate": "2026年4月18日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_705888/d_705888pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_705888%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.97,
+   "reviewCount": 156,
+   "tags": [
+    "巨乳",
+    "寝取り・寝取られ・NTR",
+    "アイドル・芸能人",
+    "中出し",
+    "パイズリ",
+    "浮気",
+    "おっぱい",
+    "シリーズもの",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "逆NTR",
+    "寝取られ・NTR"
+   ],
+   "series": {
+    "id": "3019403",
+    "name": "「お前がフった陰キャ女、今じゃフォロワー100万人超えの爆乳グラビアアイドルだぞ？w」"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 88
+   }
+  },
+  {
+   "isbn": "d_865521",
+   "title": "【漫画】リトはみんなの恋人 〜イブくらい、ハレンチでもいいでしょ〜",
+   "author": "Xion",
+   "publisher": "",
+   "price": 990,
+   "salesDate": "2026年12月12日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_865521/d_865521pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_865521%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 0,
+   "reviewCount": 0,
+   "tags": [
+    "辱め",
+    "デモ・体験版あり",
+    "巨乳",
+    "野外・露出",
+    "コスプレ",
+    "中出し",
+    "フェラ",
+    "放尿・お漏らし",
+    "3P・4P",
+    "おっぱい",
+    "男性向け",
+    "成人向け"
+   ],
+   "series": {
+    "id": "3028522",
+    "name": "【漫画】リトはみんなの恋人"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 89
+   }
+  },
+  {
+   "isbn": "d_806024",
+   "title": "彼女の姉（巨乳）、欲求不満で発情する2",
+   "author": "いづれ",
+   "publisher": "",
+   "price": 1215,
+   "salesDate": "2026年12月3日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_806024/d_806024pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_806024%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 5,
+   "reviewCount": 3,
+   "tags": [
+    "羞恥",
+    "クンニ",
+    "野外・露出",
+    "寝取り・寝取られ・NTR",
+    "3P・4P",
+    "ハーレム",
+    "首輪・鎖・拘束具",
+    "ラブラブ・あまあま",
+    "おっぱい",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "姉妹"
+   ],
+   "series": {
+    "id": "3026877",
+    "name": "彼女の姉（巨乳）、欲求不満で発情する"
+   },
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 90
+   }
+  },
+  {
+   "isbn": "d_871305",
+   "title": "夢繋がり機で夢に侵入されてイかされまくる女の子EX",
+   "author": "にゅう工房",
+   "publisher": "",
+   "price": 440,
+   "salesDate": "2026年12月14日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_871305/d_871305pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_871305%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 5,
+   "reviewCount": 2,
+   "tags": [
+    "辱め",
+    "制服",
+    "処女",
+    "中出し",
+    "フェラ",
+    "男性向け",
+    "成人向け",
+    "ハード系",
+    "アヘ顔",
+    "学生",
+    "イチオシ"
+   ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 91
    }
   },
   {
@@ -3162,11 +3564,15 @@
     "男性向け",
     "成人向け"
    ],
+   "series": {
+    "id": "3023746",
+    "name": "チート人事任命権！！"
+   },
    "genres": [
     "doujin"
    ],
    "rank": {
-    "doujin": 88
+    "doujin": 92
    }
   },
   {
@@ -3199,155 +3605,10 @@
     "騎乗位",
     "コミケ109（2026冬）"
    ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 89
-   }
-  },
-  {
-   "isbn": "d_854035",
-   "title": "THE・歌舞伎町",
-   "author": "X-CORE",
-   "publisher": "",
-   "price": 1650,
-   "salesDate": "2026年11月20日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_854035/d_854035pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_854035%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.55,
-   "reviewCount": 390,
-   "tags": [
-    "音声付き",
-    "デモ・体験版あり",
-    "巨乳",
-    "野外・露出",
-    "中出し",
-    "フェラ",
-    "ぶっかけ",
-    "オナニー",
-    "パイズリ",
-    "シミュレーション",
-    "おっぱい",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "新規サークル"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 90
-   }
-  },
-  {
-   "isbn": "d_854030",
-   "title": "【フルモーション×フルボイス】合宿の夜はナイショで 〜 4日間で、オトせ 〜",
-   "author": "全裸犬督",
-   "publisher": "",
-   "price": 1980,
-   "salesDate": "2026年11月28日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_854030/d_854030pl.jpg",
-   "format": "game",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_854030%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.6,
-   "reviewCount": 196,
-   "tags": [
-    "動画・アニメーション",
-    "デモ・体験版あり",
-    "学園もの",
-    "中出し",
-    "フェラ",
-    "シミュレーション",
-    "おっぱい",
-    "脚",
-    "体育会系",
-    "男性向け",
-    "成人向け",
-    "ぶっかけ",
-    "パイズリ",
-    "専売"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 91
-   }
-  },
-  {
-   "isbn": "d_386947",
-   "title": "ギャルたちみ〜んなザコま〇こ",
-   "author": "KANIKORO",
-   "publisher": "",
-   "price": 10,
-   "salesDate": "2024年12月24日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_386947/d_386947pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_386947%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.8,
-   "reviewCount": 10,
-   "tags": [
-    "制服",
-    "学園もの",
-    "ギャル",
-    "巨乳",
-    "中出し",
-    "フェラ",
-    "3P・4P",
-    "ハーレム",
-    "おっぱい",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "わからせ",
-    "独占"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 92
-   }
-  },
-  {
-   "isbn": "d_761554",
-   "title": "元カノと同窓会で再会、終電逃して相部屋に。〜お互い結婚間近で浮気セックスしてしまいました〜",
-   "author": "バケツプリン",
-   "publisher": "",
-   "price": 550,
-   "salesDate": "2026年8月8日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_761554/d_761554pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_761554%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 4.98,
-   "reviewCount": 64,
-   "tags": [
-    "巨乳",
-    "寝取り・寝取られ・NTR",
-    "中出し",
-    "フェラ",
-    "浮気",
-    "おっぱい",
-    "乳首・乳輪",
-    "専売",
-    "男性向け",
-    "成人向け",
-    "キス",
-    "ぶっかけ",
-    "パイズリ",
-    "コミケ108（2026夏）"
-   ],
+   "series": {
+    "id": "3028593",
+    "name": "ミツバコレクション"
+   },
    "genres": [
     "doujin"
    ],
@@ -3356,33 +3617,38 @@
    }
   },
   {
-   "isbn": "d_732501",
-   "title": "隣の部屋の退廃◯リBBA2 〜loli BBA next door2〜",
-   "author": "きょこーの王国",
+   "isbn": "d_705785",
+   "title": "セックス依存症の人妻ナースは今日も性欲を我慢できない 総集編",
+   "author": "ねとれや",
    "publisher": "",
-   "price": 440,
-   "salesDate": "2026年3月13日",
+   "price": 1650,
+   "salesDate": "2025年11月28日",
    "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_732501/d_732501pl.jpg",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_705785/d_705785pl.jpg",
    "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_732501%2F&af_id=bookafi-990&ch=api",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_705785%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 4.57,
-   "reviewCount": 23,
+   "reviewAverage": 5,
+   "reviewCount": 1,
    "tags": [
-    "男性向け",
-    "成人向け",
-    "制服",
-    "パイパン",
-    "ラブラブ・あまあま",
-    "ほのぼの",
-    "ポニーテール",
-    "妊娠・孕ませ",
-    "授乳手コキ",
+    "看護婦・ナース",
+    "人妻・主婦",
+    "巨乳",
+    "野外・露出",
+    "寝取り・寝取られ・NTR",
     "中出し",
     "フェラ",
-    "純愛"
+    "ベスト・総集編",
+    "おっぱい",
+    "褐色・日焼け",
+    "専売",
+    "男性向け",
+    "成人向け"
    ],
+   "series": {
+    "id": "3021615",
+    "name": "セックス依存症の人妻ナースは今日も性欲を我慢できない"
+   },
    "genres": [
     "doujin"
    ],
@@ -3418,6 +3684,7 @@
     "快楽堕ち",
     "イラマチオ"
    ],
+   "series": null,
    "genres": [
     "doujin"
    ],
@@ -3426,39 +3693,225 @@
    }
   },
   {
-   "isbn": "d_865521",
-   "title": "【漫画】リトはみんなの恋人 〜イブくらい、ハレンチでもいいでしょ〜",
-   "author": "Xion",
+   "isbn": "d_597596",
+   "title": "元・非モテ童貞は見返したい！〜ビッチ五姉妹攻略ゲーム〜合本版1",
+   "author": "Ziggurat",
    "publisher": "",
-   "price": 990,
-   "salesDate": "2026年12月12日",
+   "price": 10,
+   "salesDate": "2025年6月21日",
    "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_865521/d_865521pl.jpg",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_597596/d_597596pl.jpg",
    "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_865521%2F&af_id=bookafi-990&ch=api",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_597596%2F&af_id=bookafi-990&ch=api",
    "store": "FANZA同人",
-   "reviewAverage": 0,
-   "reviewCount": 0,
+   "reviewAverage": 3.88,
+   "reviewCount": 8,
    "tags": [
-    "辱め",
-    "デモ・体験版あり",
     "巨乳",
-    "野外・露出",
-    "コスプレ",
     "中出し",
     "フェラ",
-    "放尿・お漏らし",
+    "パイズリ",
     "3P・4P",
+    "ハーレム",
     "おっぱい",
+    "焦らし",
+    "シリーズもの",
+    "専売",
     "男性向け",
-    "成人向け"
+    "成人向け",
+    "姉妹"
    ],
+   "series": null,
    "genres": [
     "doujin"
    ],
    "rank": {
     "doujin": 96
    }
+  },
+  {
+   "isbn": "d_854035",
+   "title": "THE・歌舞伎町",
+   "author": "X-CORE",
+   "publisher": "",
+   "price": 1650,
+   "salesDate": "2026年11月20日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_854035/d_854035pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_854035%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.55,
+   "reviewCount": 396,
+   "tags": [
+    "音声付き",
+    "デモ・体験版あり",
+    "巨乳",
+    "野外・露出",
+    "中出し",
+    "フェラ",
+    "ぶっかけ",
+    "オナニー",
+    "パイズリ",
+    "シミュレーション",
+    "おっぱい",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "新規サークル"
+   ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 97
+   }
+  },
+  {
+   "isbn": "d_761554",
+   "title": "元カノと同窓会で再会、終電逃して相部屋に。〜お互い結婚間近で浮気セックスしてしまいました〜",
+   "author": "バケツプリン",
+   "publisher": "",
+   "price": 550,
+   "salesDate": "2026年8月8日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_761554/d_761554pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_761554%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.98,
+   "reviewCount": 64,
+   "tags": [
+    "巨乳",
+    "寝取り・寝取られ・NTR",
+    "中出し",
+    "フェラ",
+    "浮気",
+    "おっぱい",
+    "乳首・乳輪",
+    "専売",
+    "男性向け",
+    "成人向け",
+    "キス",
+    "ぶっかけ",
+    "パイズリ",
+    "コミケ108（2026夏）"
+   ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 98
+   }
+  },
+  {
+   "isbn": "d_834558",
+   "title": "人格排泄シミュレーター 〜高飛車科学者の、敗北絶頂地獄ショー〜",
+   "author": "ブララック",
+   "publisher": "",
+   "price": 1320,
+   "salesDate": "2026年12月6日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/game/d_834558/d_834558pl.jpg",
+   "format": "game",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_834558%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 3,
+   "reviewCount": 1,
+   "tags": [
+    "3DCG",
+    "拘束",
+    "辱め",
+    "異物挿入",
+    "シミュレーション",
+    "機械姦",
+    "男性向け",
+    "成人向け",
+    "アヘ顔",
+    "連続絶頂",
+    "オホ声",
+    "快楽堕ち",
+    "人格排泄"
+   ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 99
+   }
+  },
+  {
+   "isbn": "d_780727",
+   "title": "妹と秘島へ行ったらヌーディストビーチだった",
+   "author": "らずべりー",
+   "publisher": "",
+   "price": 990,
+   "salesDate": "2026年7月10日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_780727/d_780727pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_780727%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 3.88,
+   "reviewCount": 8,
+   "tags": [
+    "痴女",
+    "巨乳",
+    "近親相姦",
+    "屋外",
+    "家族",
+    "実妹",
+    "男性向け",
+    "成人向け",
+    "兄",
+    "ラブラブ・あまあま",
+    "ナンパ",
+    "純愛"
+   ],
+   "series": null,
+   "genres": [
+    "doujin"
+   ],
+   "rank": {
+    "doujin": 100
+   }
+  },
+  {
+   "isbn": "d_732501",
+   "title": "隣の部屋の退廃◯リBBA2 〜loli BBA next door2〜",
+   "author": "きょこーの王国",
+   "publisher": "",
+   "price": 440,
+   "salesDate": "2026年3月13日",
+   "caption": "",
+   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_732501/d_732501pl.jpg",
+   "format": "comic",
+   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_732501%2F&af_id=bookafi-990&ch=api",
+   "store": "FANZA同人",
+   "reviewAverage": 4.57,
+   "reviewCount": 23,
+   "tags": [
+    "男性向け",
+    "成人向け",
+    "制服",
+    "パイパン",
+    "ラブラブ・あまあま",
+    "ほのぼの",
+    "ポニーテール",
+    "妊娠・孕ませ",
+    "授乳手コキ",
+    "中出し",
+    "フェラ",
+    "純愛"
+   ],
+   "genres": [
+    "doujin"
+   ],
+   "rank": {},
+   "archived": true
   },
   {
    "isbn": "d_862956",
@@ -3493,44 +3946,8 @@
    "genres": [
     "doujin"
    ],
-   "rank": {
-    "doujin": 97
-   }
-  },
-  {
-   "isbn": "d_780727",
-   "title": "妹と秘島へ行ったらヌーディストビーチだった",
-   "author": "らずべりー",
-   "publisher": "",
-   "price": 990,
-   "salesDate": "2026年7月10日",
-   "caption": "",
-   "image": "https://doujin-assets.dmm.co.jp/digital/comic/d_780727/d_780727pl.jpg",
-   "format": "comic",
-   "storeUrl": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_780727%2F&af_id=bookafi-990&ch=api",
-   "store": "FANZA同人",
-   "reviewAverage": 3.88,
-   "reviewCount": 8,
-   "tags": [
-    "痴女",
-    "巨乳",
-    "近親相姦",
-    "屋外",
-    "家族",
-    "実妹",
-    "男性向け",
-    "成人向け",
-    "兄",
-    "ラブラブ・あまあま",
-    "ナンパ",
-    "純愛"
-   ],
-   "genres": [
-    "doujin"
-   ],
-   "rank": {
-    "doujin": 98
-   }
+   "rank": {},
+   "archived": true
   },
   {
    "isbn": "d_594769",
@@ -3563,9 +3980,8 @@
    "genres": [
     "doujin"
    ],
-   "rank": {
-    "doujin": 99
-   }
+   "rank": {},
+   "archived": true
   },
   {
    "isbn": "d_725163",
@@ -3599,9 +4015,8 @@
    "genres": [
     "doujin"
    ],
-   "rank": {
-    "doujin": 100
-   }
+   "rank": {},
+   "archived": true
   },
   {
    "isbn": "d_825708",
