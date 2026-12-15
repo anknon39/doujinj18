@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Breadcrumb from '../../../components/Breadcrumb';
 import '../../../components/tagindex.css';
-import { allSeries, allBooks } from '../../../lib/books';
+import { allSeries, allBooks, SERIES_LIMIT } from '../../../lib/books';
 
 const FEATURED = 18;
 const TOP_N = 3;
@@ -25,6 +25,7 @@ export default function SeriesIndexPage() {
   const featured = list.slice(0, FEATURED);
   const rest = list.slice(FEATURED);
   const covered = list.reduce((n, s) => n + s.count, 0);
+  const capped = list.length >= SERIES_LIMIT;
 
   if (list.length === 0) {
     return (
@@ -45,8 +46,10 @@ export default function SeriesIndexPage() {
       <h1>シリーズ別ランキング</h1>
       <p className="muted">
         続きもののシリーズごとに、そのシリーズが取った<b>一番良い順位</b>の順に並べています。
-        同じ順位なら点数の多い方が上です。全{allBooks.length}点のうち{covered}点が
-        {list.length}シリーズにまとまりました（1点しかないシリーズは、作品そのものと同じ内容になるので載せていません）。
+        同じ順位なら点数の多い方が上です。売れ筋に入っている{allBooks.length}点と、
+        そこから見つかったランキング外の巻を合わせて、{list.length}シリーズ・{covered}点を載せています
+        （1点しかないシリーズは、作品そのものと同じ内容になるので載せていません）。
+        {capped && <><br />シリーズ数は上位{SERIES_LIMIT}シリーズまでにしています。</>}
       </p>
 
       <h2>売れ筋の強いシリーズ</h2>
