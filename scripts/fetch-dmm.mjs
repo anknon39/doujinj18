@@ -169,6 +169,7 @@ for (const g of dmm.genres) {
       floor: g.floor,
       sort: 'rank', // 売れ筋順
       hits: String(hits),
+      offset: String(offset),
       ...(g.keyword ? { keyword: g.keyword } : {}),
       // ジャンル(article_id)で絞り込む場合。音声作品だけを集めるときなどに使う
       ...(g.articleId ? { article: g.article || 'genre', article_id: String(g.articleId) } : {}),
