@@ -200,6 +200,7 @@ for (const g of dmm.genres) {
         reviewCount: Number(it.review?.count) || 0,
         // 作品についているジャンルタグを #ハッシュタグ として保存
         tags: Array.isArray(it.iteminfo?.genre) ? it.iteminfo.genre.map((x) => x.name).filter(Boolean) : [],
+        series: (it.iteminfo?.series || []).map((x) => ({ id: String(x.id), name: x.name })).find((x) => x.name) || null,
         genres: [g.id],
         rank: { [g.id]: i + 1 },
       });
@@ -245,6 +246,7 @@ try {
         reviewAverage: Number(it.review?.average) || 0,
         reviewCount: Number(it.review?.count) || 0,
         tags: Array.isArray(it.iteminfo?.genre) ? it.iteminfo.genre.map((x) => x.name).filter(Boolean) : [],
+        series: (it.iteminfo?.series || []).map((x) => ({ id: String(x.id), name: x.name })).find((x) => x.name) || null,
         genres: [],
         rank: {},
       });
