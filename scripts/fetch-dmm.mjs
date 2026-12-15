@@ -157,9 +157,13 @@ const pick = (list) => (Array.isArray(list) ? list.map((x) => x.name).filter(Boo
 const books = new Map();
 
 for (const g of dmm.genres) {
-  const hits = Math.min(dmm.hitsPerGenre || 60, 100);
+  // APIは1回に最大100件しか返さない。それ以上ほしいときは offset でページを送る。
+  const target = dmm.hitsPerGenre || 60;
   try {
-    const r = await call('ItemList', {
+    let got = 0;
+    for (let offset = 1; got < target; offset += 100) {
+      const hits = Math.min(100, target - got);
+      const r = await call('ItemList', {
       site: dmm.site,
       service: g.service,
       floor: g.floor,
@@ -169,15 +173,16 @@ for (const g of dmm.genres) {
       // ジャンル(article_id)で絞り込む場合。音声作品だけを集めるときなどに使う
       ...(g.articleId ? { article: g.article || 'genre', article_id: String(g.articleId) } : {}),
     });
-    // そのジャンルにそもそも何件あるか。取得数が少ないときの切り分けに使う
-    console.log(`[${g.id}] 取得 ${(r.items || []).length}件 / FANZA側の総数 ${r.total_count ?? '不明'}件`);
-    (r.items || []).forEach((it, i) => {
+      const items = r.items || [];
+      if (offset === 1) console.log(`[${g.id}] FANZA側の総数 ${r.total_count ?? '不明'}件`);
+      if (!items.length) break;
+      items.forEach((it, i) => {
       const id = it.content_id;
       if (!id) return;
       const existing = books.get(id);
       if (existing) {
         if (!existing.genres.includes(g.id)) existing.genres.push(g.id);
-        existing.rank[g.id] = i + 1;
+        existing.rank[g.id] = offset + i;
         return;
       }
       const price = Number(String(it.prices?.price ?? '').replace(/[^\d]/g, '')) || null;
@@ -202,10 +207,14 @@ for (const g of dmm.genres) {
         tags: Array.isArray(it.iteminfo?.genre) ? it.iteminfo.genre.map((x) => x.name).filter(Boolean) : [],
         series: (it.iteminfo?.series || []).map((x) => ({ id: String(x.id), name: x.name })).find((x) => x.name) || null,
         genres: [g.id],
-        rank: { [g.id]: i + 1 },
+        rank: { [g.id]: offset + i },
       });
-    });
-    console.log(`${g.label}: ${r.items?.length ?? 0}件`);
+      });
+      got += items.length;
+      if (items.length < hits) break;
+      await sleep(900);
+    }
+    console.log(`${g.label}: ${got}件`);
   } catch (e) {
     console.error(`${g.label} 失敗: ${e.message}`);
   }
@@ -263,15 +272,88 @@ if (books.size === 0) {
   process.exit(1);
 }
 
+// ---- シリーズの他の巻を取りに行く ----
+// 売れ筋の上位に入るのは1巻だけ、ということが多い。シリーズ別ランキングを
+// 作るには、ランキングに入っていない巻も必要になる。
+// article=series でシリーズIDを指定すると、その巻をまとめて取れる。
+//
+// 毎回すべてのシリーズを引くとAPIの呼び出しが多くなりすぎるので、
+// 1回の実行で引く数に上限を設け、一度調べたシリーズは期限が切れるまで
+// 再利用する。取ってきた巻は sibling を立て、一覧とランキングには出さず
+// ページとシリーズ別ランキングにだけ使う。
+const SERIES_LOOKUPS_PER_RUN = 120;
+const SERIES_CACHE_DAYS = 14;
+const seriesCachePath = new URL('../data/series.json', import.meta.url);
+
+let seriesCache = {};
+try {
+  seriesCache = JSON.parse(await readFile(seriesCachePath, 'utf8'));
+} catch {
+  seriesCache = {};
+}
+
+const seriesOf = new Map(); // seriesId -> そのシリーズに属する取得済み作品のジャンル
+for (const b of books.values()) {
+  if (b.series?.id) seriesOf.set(b.series.id, b.genres?.[0] || dmm.genres[0].id);
+}
+
+const staleBefore = Date.now() - SERIES_CACHE_DAYS * 86400000;
+const toLookUp = [...seriesOf.keys()].filter((id) => {
+  const c = seriesCache[id];
+  return !c || !c.fetchedAt || Date.parse(c.fetchedAt) < staleBefore;
+});
+
+const siblings = new Map();
+let looked = 0;
+for (const id of toLookUp.slice(0, SERIES_LOOKUPS_PER_RUN)) {
+  const g = dmm.genres.find((x) => x.id === seriesOf.get(id)) || dmm.genres[0];
+  try {
+    const r = await call('ItemList', {
+      site: dmm.site, service: g.service, floor: g.floor,
+      article: 'series', article_id: id, hits: '100',
+    });
+    seriesCache[id] = { fetchedAt: new Date().toISOString(), count: r.total_count ?? (r.items || []).length };
+    for (const it of r.items || []) {
+      const cid = it.content_id;
+      if (!cid || books.has(cid) || siblings.has(cid)) continue;
+      siblings.set(cid, {
+        isbn: cid,
+        title: it.title,
+        author: pick(it.iteminfo?.author),
+        publisher: pick(it.iteminfo?.manufacture) || pick(it.iteminfo?.label) || '',
+        price: Number(String(it.prices?.price ?? '').replace(/[^\d]/g, '')) || null,
+        salesDate: (it.date || '').slice(0, 10).replace(/^(\d{4})-(\d{2})-(\d{2})$/, (_, y, m, d) => `${y}年${+m}月${+d}日`),
+        caption: '',
+        image: it.imageURL?.large || it.imageURL?.list || '',
+        storeUrl: toLinkUrl(it.affiliateURL || it.URL),
+        store: dmm.storeName,
+        reviewAverage: Number(it.review?.average) || 0,
+        reviewCount: Number(it.review?.count) || 0,
+        tags: Array.isArray(it.iteminfo?.genre) ? it.iteminfo.genre.map((x) => x.name).filter(Boolean) : [],
+        series: (it.iteminfo?.series || []).map((x) => ({ id: String(x.id), name: x.name })).find((x) => x.name) || null,
+        genres: [g.id],
+        rank: {},
+        sibling: true,
+      });
+    }
+    looked++;
+  } catch (e) {
+    console.error(`シリーズ ${id} の取得に失敗: ${e.message}`);
+  }
+  await sleep(900);
+}
+console.log(`シリーズ照会: ${looked}件（未照会の残り ${Math.max(0, toLookUp.length - looked)}件）/ 他の巻 ${siblings.size}冊`);
+await writeFile(seriesCachePath, JSON.stringify(seriesCache, null, 1));
+
 const carried = previous
-  .filter((b) => !books.has(b.isbn))
-  .map((b) => ({ ...b, archived: true, rank: {} }));
+  .filter((b) => !books.has(b.isbn) && !siblings.has(b.isbn))
+  .map((b) => (b.sibling ? b : { ...b, archived: true, rank: {} }));
 
 const out = {
   updatedAt: new Date().toISOString(),
   sample: false,
   source: 'dmm',
-  books: [...books.values(), ...carried],
+  books: [...books.values(), ...siblings.values(), ...carried],
 };
 await writeFile(outPath, JSON.stringify(out, null, 1));
 console.log(`保存: ${books.size}点 → ${outPath}`);

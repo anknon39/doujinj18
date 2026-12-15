@@ -40,7 +40,7 @@ export const sisters = [
 export const dmm = {
   site: 'FANZA',
   storeName: 'FANZA同人',
-  hitsPerGenre: 100,
+  hitsPerGenre: 500,
   // 広告リンク用のアフィリエイトID（登録サイトごとに発行される。末尾 -001 など）。
   // API検索用の -990 系はリンクには使えないので、必ずこちらを入れる。
   // 空だとリンクが機能しないので、媒体申請が通ったら設定画面から入れること。
