@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { pageBooks, getBook, getGenre, relatedBooks, lite } from '../../../lib/books';
+import { pageBooks, getBook, getGenre, relatedBooks, seriesMates, lite } from '../../../lib/books';
 import RelatedWorks from '../../../components/RelatedWorks';
 import TagChips from '../../../components/TagChips';
 import Breadcrumb from '../../../components/Breadcrumb';
@@ -31,7 +31,8 @@ export default async function BookPage({ params }) {
   const { id } = await params;
   const b = getBook(id);
   if (!b) notFound();
-  const related = lite(relatedBooks(b));
+  const mates = lite(seriesMates(b));
+  const related = [...mates, ...lite(relatedBooks(b))];
 
   return (
     <>
@@ -63,9 +64,12 @@ export default async function BookPage({ params }) {
     </article>
     {related.length > 0 && (
       <section>
-        <h2>同じタグが付いた作品</h2>
-        <p className="muted">開くたびに並び順が変わります。画像を押すとその作品のページへ移動します。</p>
-        <RelatedWorks books={related} />
+        <h2>{mates.length > 0 ? '同じシリーズ・同じタグの作品' : '同じタグが付いた作品'}</h2>
+        <p className="muted">
+          {mates.length > 0 && <>同じシリーズの{mates.length}点を先に出しています。その後は</>}
+          開くたびに並び順が変わります。画像を押すとその作品のページへ移動します。
+        </p>
+        <RelatedWorks books={related} pinned={mates.length} />
       </section>
     )}
     </>
