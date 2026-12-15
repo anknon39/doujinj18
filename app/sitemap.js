@@ -1,4 +1,4 @@
-import { preReleaseBooks } from '../lib/books';
+import { preReleaseBooks, allSeries } from '../lib/books';
 import { site } from '../config/site.mjs';
 import { pageBooks, allTags, updatedAt, pagedCircles } from '../lib/books';
 import { allPosts } from '../lib/posts';
@@ -18,6 +18,10 @@ export default function sitemap() {
     { url: u('/works/new/'), lastModified, changeFrequency: 'daily', priority: 0.8 },
     ...(preReleaseBooks().length > 0
       ? [{ url: u('/works/pre-release/'), lastModified, changeFrequency: 'daily', priority: 0.7 }]
+      : []),
+    ...(allSeries().length > 0
+      ? [{ url: u('/works/series/'), lastModified, changeFrequency: 'daily', priority: 0.7 },
+         ...allSeries().map((x) => ({ url: u(`/works/series/${x.id}/`), lastModified, changeFrequency: 'weekly', priority: 0.6 }))]
       : []),
     { url: u('/works/tag/'), lastModified, changeFrequency: 'daily', priority: 0.8 },
     ...allTags().map((t) => ({ url: u(`/works/tag/${t.id}/`), lastModified, changeFrequency: 'daily', priority: 0.6 })),

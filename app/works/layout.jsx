@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { AgeOverlay } from '../../components/AgeGate';
 import { site, visibleGenres, sisters } from '../../config/site.mjs';
 import { updatedAt, isSample, builtAt } from '../../lib/books';
-import { preReleaseBooks } from '../../lib/books';
+import { preReleaseBooks, allSeries } from '../../lib/books';
 
 // /works/ 以下は未確認のうちは年齢確認パネルで覆う（中身はHTMLに残す）
 export default function BooksLayout({ children }) {
@@ -21,6 +21,9 @@ export default function BooksLayout({ children }) {
           <Link href="/works/new/">新着</Link>
           {preReleaseBooks().length > 0 && (
             <Link href="/works/pre-release/">先行配信</Link>
+          )}
+          {allSeries().length > 0 && (
+            <Link href="/works/series/">シリーズ別</Link>
           )}
           <Link href="/works/tag/">タグ別ランキング</Link>
           <Link href="/works/blog/">ブログ</Link>
