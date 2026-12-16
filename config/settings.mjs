@@ -7,7 +7,7 @@
 //    このファイルはサイトに公開されるので、書くと誰でも読めてしまいます。
 //    キーは GitHub の Secrets に入れてください。
 export const settings = {
-  "linkAffiliateId": "",
+  "linkAffiliateId": "bookafi-002",
   "googleVerification": "5ncOoMcmi68ouDYgZSvUKoCdE23Bl0R23NENQqSCABQ",
   "xHandle": "@hondanaselect18",
   "genres": [
