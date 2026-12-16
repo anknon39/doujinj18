@@ -346,9 +346,14 @@ for (const id of toLookUp.slice(0, SERIES_LOOKUPS_PER_RUN)) {
 console.log(`シリーズ照会: ${looked}件（未照会の残り ${Math.max(0, toLookUp.length - looked)}件）/ 他の巻 ${siblings.size}冊`);
 await writeFile(seriesCachePath, JSON.stringify(seriesCache, null, 1));
 
+// 残す作品もリンクのIDを貼り直す。広告用IDを後から設定したとき、
+// 引き継いだ作品だけ古いIDのままになり、リンクが無効になるため。
 const carried = previous
   .filter((b) => !books.has(b.isbn) && !siblings.has(b.isbn))
-  .map((b) => (b.sibling ? b : { ...b, archived: true, rank: {} }));
+  .map((b) => ({
+    ...(b.sibling ? b : { ...b, archived: true, rank: {} }),
+    storeUrl: toLinkUrl(b.storeUrl),
+  }));
 
 const out = {
   updatedAt: new Date().toISOString(),
