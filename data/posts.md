@@ -13,7 +13,18 @@
 センシティブに設定しておいてください。未設定のまま投稿すると凍結の対象になります。
 
 ---
-## 1. 新作　（151 / 280 文字）
+## 1. 新作　（145 / 280 文字）
+```
+【新作 4位】クラスの清楚な委員長とヤリ友になった話3
+おりょう
+2026年12月14日 配信　990円　★5（20件）
+#巨乳 #水着 #野外露出
+https://doujinj18.pages.dev/works/d_829951/
+```
+- 公式の表紙画像：https://doujin-assets.dmm.co.jp/digital/comic/d_829951/d_829951pl.jpg
+- ストアへの直リンク（サイトを経由させない場合）：https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_829951%2F&af_id=bookafi-002&ch=api
+
+## 2. 新作　（151 / 280 文字）
 ```
 【新作 10位】天上院朱莉は敗けられない
 ジャイモガ商店
@@ -23,17 +34,6 @@ https://doujinj18.pages.dev/works/d_866975/
 ```
 - 公式の表紙画像：https://doujin-assets.dmm.co.jp/digital/game/d_866975/d_866975pl.jpg
 - ストアへの直リンク（サイトを経由させない場合）：https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_866975%2F&af_id=bookafi-002&ch=api
-
-## 2. 新作　（223 / 280 文字）
-```
-【新作 1位】バ先の弱気な売れ残り熟女（35）は押しに弱くて…〜褒めまくったら即陥落。気付けばイチャラブ生セックスするまで沼った話〜
-ひげふらい
-2026年12月12日 配信　990円　★4.91（377件）
-#制服 #熟女 #巨乳
-https://doujinj18.pages.dev/works/d_783660/
-```
-- 公式の表紙画像：https://doujin-assets.dmm.co.jp/digital/comic/d_783660/d_783660pl.jpg
-- ストアへの直リンク（サイトを経由させない場合）：https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_783660%2F&af_id=bookafi-002&ch=api
 
 ## 3. 同人 ランキング　（182 / 280 文字）
 ```
