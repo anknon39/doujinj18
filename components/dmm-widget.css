@@ -1,0 +1,22 @@
+/* DMMアフィリエイトのウィジェット枠。
+   中身の大きさはDMM側の設定で決まるため、こちらでは高さを決め打ちできない。
+   読み込み中に本文が飛び跳ねないよう最低限の高さだけ確保しておく。 */
+
+.dmmw {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 24px 0 28px;
+}
+
+.dmmw-label {
+  font-size: 12px;
+  line-height: 1;
+  color: var(--muted, #9aa);
+  letter-spacing: 0.08em;
+}
+
+.dmmw .dmm-widget-placement {
+  display: block;
+  min-height: 250px; /* 300×250 を想定した仮押さえ。実寸が分かれば合わせる */
+}
