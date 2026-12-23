@@ -1,7 +1,8 @@
-/* 左右端の動画広告レール。
-   本文（.main）は最大1100px。その両脇に 150px のレールと余白を置くため、
-   必要な幅は 1100 + (150 + 12) * 2 = 1424px。余裕をみて 1440px 以上で表示する。
-   狭い画面では出さない（スマホ・一般的なノートPCでは見えない）。 */
+/* FANZA動画の広告。
+   広い画面では本文（.main・最大1100px）の左右端にレール、狭い画面では本文末尾に1枠。
+   レールに必要な幅は 1100 + (150 + 12) * 2 = 1424px。余裕をみて 1440px を境にする。 */
+
+/* ---- 左右端のレール（1440px以上のみ） ---- */
 
 .vad {
   display: none;
@@ -26,6 +27,26 @@
     right: calc((100vw - 1100px) / 2 - 162px);
   }
 }
+
+/* ---- 本文末尾の1枠（1440px未満のみ。スマホはこちらが出る） ---- */
+
+.vad-inline {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  max-width: 320px;
+  margin: 32px auto 0;
+}
+
+/* 広い画面ではレールが出るので、本文側は消す（二重に出さない） */
+@media (min-width: 1440px) {
+  .vad-inline {
+    display: none;
+  }
+}
+
+/* ---- 共通パーツ ---- */
 
 .vad-label {
   font-size: 11px;
@@ -62,4 +83,10 @@
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
+}
+
+/* 本文末尾の枠は横幅に余裕があるのでタイトルを3行まで出す */
+.vad-inline .vad-title {
+  font-size: 12px;
+  -webkit-line-clamp: 3;
 }

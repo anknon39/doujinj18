@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { AgeOverlay } from '../../components/AgeGate';
-import VideoAdRail from '../../components/VideoAdRail';
+import VideoAdRail, { VideoAdInline } from '../../components/VideoAdRail';
 import { site, visibleGenres, sisters } from '../../config/site.mjs';
 import { updatedAt, isSample, builtAt } from '../../lib/books';
 import { preReleaseBooks, allSeries } from '../../lib/books';
@@ -30,7 +30,10 @@ export default function BooksLayout({ children }) {
           <Link href="/works/blog/">ブログ</Link>
         </nav>
       </header>
-      <main className="main">{children}</main>
+      <main className="main">
+        {children}
+        <VideoAdInline />
+      </main>
       <footer className="footer">
         <p className="footer-links">
           <Link href="/works/about/">広告表記・運営者情報</Link>
