@@ -91,6 +91,9 @@ export function AgeOverlay({ exitUrl, siteName }) {
             onClick={() => {
               remember();
               setOk(true);
+              // 確認済みになったことを同じページの他の部品（広告など）に知らせる。
+              // これが無いと、確認した直後のページでは広告が出ない。
+              window.dispatchEvent(new Event('age-verified'));
             }}
           >
             はい（18歳以上）

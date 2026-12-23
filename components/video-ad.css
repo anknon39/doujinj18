@@ -1,6 +1,6 @@
 /* FANZA動画の広告。
-   広い画面では本文（.main・最大1100px）の左右端にレール、狭い画面では本文末尾に1枠。
-   レールの幅は本文の外側の余白いっぱい（画面端まで）。1440px を境にする。 */
+   広い画面では本文（.main・最大1100px）の外側の余白を、画面端から上下いっぱいまで使う。
+   狭い画面（スマホ）では本文末尾に1枠。境目は 1440px。 */
 
 /* ---- 左右端のレール（1440px以上のみ） ---- */
 
@@ -11,33 +11,37 @@
 @media (min-width: 1440px) {
   .vad {
     position: fixed;
-    top: 96px; /* ヘッダー（sticky）の下から */
-    /* 画面端に寄せて、本文との間の余白を使い切る。
-       片側の余白は (100vw - 1100px) / 2。そこから画面端14px＋本文との間14pxを引く。
-       1440px → 約142px / 1920px → 約382px。
-       元画像が 800px 程度なので、拡大してぼやけないよう 360px で頭打ちにする。 */
-    width: calc((100vw - 1100px) / 2 - 28px);
+    top: 0;
+    bottom: 0;
+    /* 画面端から本文までの余白をすべて使う。片側の余白は (100vw - 1100px) / 2。
+       本文との間に 12px だけ空ける。
+       1920px なら約 398px。元画像が 800px 程度なので 360px で頭打ちにする。 */
+    width: calc((100vw - 1100px) / 2 - 12px);
     max-width: 360px;
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    justify-content: center; /* 枠が画面の高さに満たないときは中央に寄せる */
+    gap: 10px;
+    padding: 8px 0;
+    overflow: hidden; /* 画面からはみ出した枠は見せない */
     z-index: 5; /* ヘッダー(10)・年齢確認オーバーレイより下 */
   }
 
   .vad-left {
-    left: 14px;
+    left: 0;
   }
   .vad-right {
-    right: 14px;
+    right: 0;
+  }
+
+  .vad .vad-label {
+    padding: 0 4px;
   }
 
   /* 幅が広がるぶん、文字も小さすぎないようにする */
-  .vad-label {
-    font-size: 12px;
-  }
-  .vad-title {
+  .vad .vad-title {
     font-size: 13px;
-    -webkit-line-clamp: 3;
+    -webkit-line-clamp: 2;
   }
 }
 
@@ -62,44 +66,39 @@
 /* ---- 共通パーツ ---- */
 
 .vad-label {
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1;
   color: var(--muted, #9aa);
   letter-spacing: 0.08em;
 }
 
-.vad-link {
-  position: relative;
-  display: block;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  overflow: hidden;
-  background: var(--panel);
-  /* 読み込み前に高さを確保して、表示時にガタつかせない（CLS対策）。
-     FANZA動画のパッケージ画像はおおむね横長 3:2 */
-  aspect-ratio: 3 / 2;
+.vad-unit {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-height: 0;
+  text-decoration: none;
 }
 
 .vad-media {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
   display: block;
+  /* 読み込み前に高さを確保して、表示時にガタつかせない（CLS対策）。
+     FANZA動画のパッケージ画像はおおむね横長 3:2 */
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
 }
 
 .vad-title {
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.35;
   color: var(--muted, #9aa);
-  /* 長いタイトルで縦に伸びないよう2行で打ち切る */
+  /* 長いタイトルで縦に伸びないよう打ち切る */
   display: -webkit-box;
-  -webkit-line-clamp: 2;
+  -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
-}
-
-/* 本文末尾の枠は横幅に余裕があるのでタイトルを3行まで出す */
-.vad-inline .vad-title {
-  font-size: 12px;
-  -webkit-line-clamp: 3;
 }

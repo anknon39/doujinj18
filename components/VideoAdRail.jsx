@@ -6,14 +6,16 @@ import { isVerified } from './AgeGate';
 import './video-ad.css';
 
 // FANZA動画の広告。素材はパッケージ画像。
-// - 広い画面（1440px以上）：画面の左右端にレールで2枠（VideoAdRail）
-// - それ以外（スマホ・一般的なノートPC）：本文の末尾に1枠（VideoAdInline）
-//   左右に余白が無いので、同じ見た目は置けない。追従バーは本文を隠してページの
-//   評価も下げるため使わない。
+// - 広い画面（1440px以上）：画面の左右端に、上から下まで使うレール。1本につき3枠を縦に並べる
+// - それ以外（スマホ・一般的なノートPC）：本文の末尾に1枠
+//   左右に余白が無いので同じ見た目は置けない。追従バーは本文を隠してページの評価も
+//   下げるため使わない。
 // 共通の挙動：
 // - 表示のたびにランダムで選ぶ（静的サイトなのでビルド時に決めると全員同じものになる）
 // - クリックするとアフィリエイトリンクで販売ページへ飛ぶ
 // - 年齢確認が済むまでは出さない
+
+const RAIL_UNITS = 3; // レール1本あたりの枠数
 
 function pickRandom(list, n) {
   const pool = [...list];
@@ -30,9 +32,17 @@ function useAdPicks(count) {
 
   useEffect(() => {
     if (!all.length) return;
+
     // 年齢確認が済むまでは出さない。確認パネルの裏で成人向けの画像を読み込ませない
-    if (!isVerified()) return;
-    setPicks(pickRandom(all, Math.min(count, all.length)));
+    const show = () => setPicks(pickRandom(all, Math.min(count, all.length)));
+    if (isVerified()) {
+      show();
+      return;
+    }
+    // まだのときは、確認ボタンが押された合図を待つ。
+    // これが無いと、確認した直後のページでは広告が出ないままになる。
+    window.addEventListener('age-verified', show);
+    return () => window.removeEventListener('age-verified', show);
     // データはビルド時に固定なので初回のみ
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -40,33 +50,43 @@ function useAdPicks(count) {
   return picks;
 }
 
-function AdUnit({ ad, className }) {
+function AdUnit({ ad }) {
   return (
-    <aside className={className} aria-label="広告">
-      <span className="vad-label">広告</span>
-      <a
-        className="vad-link"
-        href={ad.url}
-        target="_blank"
-        rel="nofollow sponsored noopener"
-        title={ad.title}
-      >
-        <img className="vad-media" src={ad.image} alt="" loading="lazy" decoding="async" />
-      </a>
+    <a
+      className="vad-unit"
+      href={ad.url}
+      target="_blank"
+      rel="nofollow sponsored noopener"
+      title={ad.title}
+    >
+      <img className="vad-media" src={ad.image} alt="" loading="lazy" decoding="async" />
       <span className="vad-title">{ad.title}</span>
-    </aside>
+    </a>
   );
 }
 
 // 左右端のレール（1440px以上の画面のみ。CSS側で出し分ける）
 export default function VideoAdRail() {
-  const picks = useAdPicks(2);
+  const picks = useAdPicks(RAIL_UNITS * 2);
   if (!picks.length) return null;
+
+  const left = picks.slice(0, RAIL_UNITS);
+  const right = picks.slice(RAIL_UNITS);
 
   return (
     <>
-      {picks[0] ? <AdUnit ad={picks[0]} className="vad vad-left" /> : null}
-      {picks[1] ? <AdUnit ad={picks[1]} className="vad vad-right" /> : null}
+      <aside className="vad vad-left" aria-label="広告">
+        <span className="vad-label">広告</span>
+        {left.map((ad) => (
+          <AdUnit key={ad.contentId} ad={ad} />
+        ))}
+      </aside>
+      <aside className="vad vad-right" aria-label="広告">
+        <span className="vad-label">広告</span>
+        {right.map((ad) => (
+          <AdUnit key={ad.contentId} ad={ad} />
+        ))}
+      </aside>
     </>
   );
 }
@@ -76,5 +96,10 @@ export function VideoAdInline() {
   const picks = useAdPicks(1);
   if (!picks.length) return null;
 
-  return <AdUnit ad={picks[0]} className="vad-inline" />;
+  return (
+    <aside className="vad-inline" aria-label="広告">
+      <span className="vad-label">広告</span>
+      <AdUnit ad={picks[0]} />
+    </aside>
+  );
 }
