@@ -41,8 +41,8 @@
   overflow: hidden;
   background: var(--panel);
   /* 読み込み前に高さを確保して、表示時にガタつかせない（CLS対策）。
-     サンプル動画は横長なので 16:10 で確保する */
-  aspect-ratio: 16 / 10;
+     FANZA動画のパッケージ画像はおおむね横長 3:2 */
+  aspect-ratio: 3 / 2;
 }
 
 .vad-media {
@@ -50,12 +50,6 @@
   height: 100%;
   object-fit: cover;
   display: block;
-}
-
-/* 動画の上に重ねる透明な面。再生面のどこを押しても <a> のクリックになる */
-.vad-hit {
-  position: absolute;
-  inset: 0;
 }
 
 .vad-title {

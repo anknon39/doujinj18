@@ -5,12 +5,9 @@
 //
 // 必要な環境変数は fetch-dmm.mjs と同じ（DMM_API_ID / DMM_AFFILIATE_ID / DMM_LINK_ID）。
 //
-// 【重要・公式外の処理について】
-// APIが返す sampleMovieURL は「プレイヤーページ」のURLで、別ドメインのiframeになる。
-// iframeの中身は外から操作できないため、ミュート自動再生もクリック先の差し替えもできない。
-// そこで content_id から配信元の mp4 を直接組み立てている。これはAPIの仕様書には無い方法で、
-// 命名規則が変われば動画は取得できなくなる。そのときは下の existing() が全件falseを返し、
-// 候補が0件になるだけで、サイト側はパッケージ画像にフォールバックする（壊れない）。
+// サンプル動画（mp4）は使わない。APIが返す sampleMovieURL はプレイヤーページのURLで、
+// mp4の実体は content_id から組み立てられなかった（200件走査して0件）。
+// 代わりにパッケージ画像を広告素材として使う。画像はAPIが直接返すので公式の範囲内。
 import { writeFile, readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -56,7 +53,6 @@ if (!LINK_ID || /-99\d$/.test(LINK_ID)) {
 }
 const toLinkUrl = (url) => (!url || !LINK_ID ? url : url.replace(/([?&]af_id=)[^&]*/, `$1${encodeURIComponent(LINK_ID)}`));
 
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function call(path, params) {
   const qs = new URLSearchParams({ api_id: DMM_API_ID, affiliate_id: DMM_AFFILIATE_ID, output: 'json', ...params });
@@ -67,95 +63,44 @@ async function call(path, params) {
   return json.result;
 }
 
-// content_id から配信元mp4の候補URLを組み立てる。
-// 例: rbd00185 → https://cc3001.dmm.co.jp/litevideo/freepv/r/rbd/rbd00185/rbd00185_sm_w.mp4
-// 末尾の種別は画質違い。レール広告は幅150pxなので、軽い順に試す。
-const VARIANTS = ['_sm_w', '_dmb_w', '_mhb_w', '_sm_s', '_dm_w'];
-function mp4Candidates(cid) {
-  const head1 = cid.slice(0, 1);
-  const head3 = cid.slice(0, 3);
-  const dir = `https://cc3001.dmm.co.jp/litevideo/freepv/${head1}/${head3}/${cid}`;
-  return VARIANTS.map((v) => `${dir}/${cid}${v}.mp4`);
-}
+const WANT = Number(arg('--limit')) || 30; // バナー候補として保存する件数
 
-// 実在チェック。HEADを拒む配信元もあるので、失敗したらRangeで先頭1バイトだけ取って確かめる。
-async function existing(url) {
-  const ok = (res) => res.ok && /video|octet-stream/.test(res.headers.get('content-type') || '');
-  try {
-    const head = await fetch(url, { method: 'HEAD', redirect: 'follow' });
-    if (ok(head)) return true;
-    if (head.status !== 405 && head.status !== 403) return false;
-  } catch {}
-  try {
-    const res = await fetch(url, { headers: { Range: 'bytes=0-0' }, redirect: 'follow' });
-    return res.status === 206 || ok(res);
-  } catch {
-    return false;
-  }
+// 売れ筋の上位から、パッケージ画像のある作品を集める。1ページ100件で足りる。
+let items = [];
+try {
+  const r = await call('ItemList', {
+    site: 'FANZA',
+    service: 'digital',
+    floor: 'videoa',
+    sort: 'rank',
+    hits: '100',
+    offset: '1',
+  });
+  items = r.items || [];
+} catch (e) {
+  console.error(`取得失敗: ${e.message}`);
+  process.exit(1);
 }
-
-const WANT = Number(arg('--limit')) || 24; // バナー候補として保存する件数
-const SCAN = Number(arg('--scan')) || 200; // 売れ筋の上位何件まで見るか
 
 const ads = [];
-let scanned = 0;
-let noSample = 0;
-let noMp4 = 0;
+let noImage = 0;
 
-outer: for (let offset = 1; scanned < SCAN; offset += 100) {
-  const hits = Math.min(100, SCAN - scanned);
-  let items = [];
-  try {
-    const r = await call('ItemList', {
-      site: 'FANZA',
-      service: 'digital',
-      floor: 'videoa',
-      sort: 'rank',
-      hits: String(hits),
-      offset: String(offset),
-    });
-    items = r.items || [];
-  } catch (e) {
-    console.error(`取得失敗 offset=${offset}: ${e.message}`);
-    break;
+for (const it of items) {
+  const image = it.imageURL?.large || it.imageURL?.small || it.imageURL?.list || '';
+  if (!it.content_id || !image) {
+    noImage += 1;
+    continue;
   }
-  if (!items.length) break;
-
-  for (const it of items) {
-    scanned += 1;
-    const cid = it.content_id;
-    // APIがサンプル動画を持たないと言っている作品は最初から外す
-    if (!cid || !it.sampleMovieURL) {
-      noSample += 1;
-      continue;
-    }
-    let mp4 = null;
-    for (const url of mp4Candidates(cid)) {
-      if (await existing(url)) {
-        mp4 = url;
-        break;
-      }
-    }
-    if (!mp4) {
-      noMp4 += 1;
-      continue;
-    }
-    ads.push({
-      contentId: cid,
-      title: it.title || '',
-      url: toLinkUrl(it.affiliateURL || it.URL),
-      // 動画が読めなかったときに出す静止画
-      image: it.imageURL?.large || it.imageURL?.small || it.imageURL?.list || '',
-      mp4,
-    });
-    console.log(`ok ${ads.length}/${WANT}  ${cid}`);
-    if (ads.length >= WANT) break outer;
-  }
-  if (items.length < hits) break;
-  await sleep(1000);
+  ads.push({
+    contentId: it.content_id,
+    title: it.title || '',
+    url: toLinkUrl(it.affiliateURL || it.URL),
+    image,
+  });
+  if (ads.length >= WANT) break;
 }
 
-console.log(`走査${scanned}件 → 採用${ads.length}件（サンプル動画なし${noSample} / mp4見つからず${noMp4}）`);
+console.log(`取得${items.length}件 → 採用${ads.length}件（画像なし${noImage}）`);
 
 if (!ads.length) {
   // 0件でも既存データは残す。上書きして広告を全部消してしまわないため。
