@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import { AgeOverlay } from '../../components/AgeGate';
-import VideoAdRail, { VideoAdTop } from '../../components/VideoAdRail';
 import { site, visibleGenres, sisters } from '../../config/site.mjs';
 import { updatedAt, isSample, builtAt } from '../../lib/books';
 import { preReleaseBooks, allSeries } from '../../lib/books';
@@ -32,7 +31,6 @@ export default function BooksLayout({ children }) {
       </header>
       <main className="main">
         {children}
-        <VideoAdTop />
       </main>
       <footer className="footer">
         <p className="footer-links">
@@ -53,7 +51,6 @@ export default function BooksLayout({ children }) {
           Powered by <a href="https://affiliate.dmm.com/api/" target="_blank" rel="noopener">FANZA Webサービス</a>
         </p>
       </footer>
-      <VideoAdRail />
       <AgeOverlay exitUrl={site.exitUrl} siteName={site.name} />
     </>
   );

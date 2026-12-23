@@ -27,14 +27,6 @@ jobs:
           else
             echo "DMMのキーが未設定のため更新しません"
           fi
-      # FANZA動画の広告レール用データ（パッケージ画像。成人向けサイトのみ）
-      - name: Fetch video ads
-        run: |
-          if [ -n "$DMM_API_ID" ]; then
-            node scripts/fetch-video-ads.mjs --config config/site.mjs --out data/video-ads.json
-          else
-            echo "DMMのキーが未設定のため更新しません"
-          fi
       # 取得したデータから X 用の投稿ドラフトを作る
       - name: Make posts
         run: node scripts/make-posts.mjs
@@ -43,6 +35,6 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add data/books.json data/posts.md data/video-ads.json
+          git add data/books.json data/posts.md
           git diff --cached --quiet || git commit -m "chore: update works $(date +%F)"
           git push
