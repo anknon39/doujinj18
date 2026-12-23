@@ -103,3 +103,21 @@ export function VideoAdInline() {
     </aside>
   );
 }
+
+// ページ上部に横並びで出す枠（タグ別ランキングなど）。
+// レールと違って画面幅で消さない。広い画面ではレールと併せて出る。
+export function VideoAdTop({ count = 2 }) {
+  const picks = useAdPicks(count);
+  if (!picks.length) return null;
+
+  return (
+    <aside className="vad-top" aria-label="広告">
+      <span className="vad-label">広告</span>
+      <div className="vad-top-grid">
+        {picks.map((ad) => (
+          <AdUnit key={ad.contentId} ad={ad} />
+        ))}
+      </div>
+    </aside>
+  );
+}

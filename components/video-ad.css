@@ -102,3 +102,18 @@
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+
+/* ---- ページ上部の横並び枠（画面幅で消さない） ---- */
+
+.vad-top {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 20px 0 28px;
+}
+
+.vad-top-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}

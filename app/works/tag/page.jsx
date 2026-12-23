@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import TagChips from '../../../components/TagChips';
 import Breadcrumb from '../../../components/Breadcrumb';
+import { VideoAdTop } from '../../../components/VideoAdRail';
 import '../../../components/tagindex.css';
 import { allTags, booksByTag, tagsByGenre } from '../../../lib/books';
 import { site } from '../../../config/site.mjs';
@@ -47,6 +48,8 @@ export default function TagIndexPage() {
         {groups.length > 1 && 'ジャンルごとに分けて並べています。'}
         タグは全{total}種類。
       </p>
+
+      <VideoAdTop />
 
       {groups.map(({ genre, tags }) => {
         const featured = pickFeatured(tags.slice(0, FEATURED), genre.id, used);
