@@ -22,6 +22,8 @@ export const site = {
   // 年齢確認で「いいえ」を選んだときの移動先。自社の全年齢サイト「ブックピック」。
   // ここへは一方向のみ。向こうからこちらへ戻る導線は作らない。
   exitUrl: 'https://mangadmmselect.pages.dev/books/',
+  // DMMアフィリエイトのウィジェット（管理画面で発行した広告枠のID）。成人向けサイトのみ。
+  widgetId: '6b24fe669053ecba9634d58ed980004d',
   // Cloudflare Web Analytics の計測トークン（公開されても問題ない値）
   analyticsToken: '0acce11abbef457bba20e9c071e3b986',
   // 成人向けサイト
