@@ -2,6 +2,7 @@ import Link from 'next/link';
 import Banner from '../../components/Banner';
 import FilterableGrid from '../../components/FilterableGrid';
 import TagChips from '../../components/TagChips';
+import DmmWidget from '../../components/DmmWidget';
 import { visibleGenres, site } from '../../config/site.mjs';
 import { WebSiteJsonLd, ItemListJsonLd } from '../../components/JsonLd';
 import { allBooks, booksByGenre, lite, allTags, bannerBooks } from '../../lib/books';
@@ -38,6 +39,8 @@ export default function Books() {
           </section>
         );
       })}
+
+      <DmmWidget id="6e22580d364c81f6e6df9694194d5fae" />
 
       {allTags().length > 0 && (
         <section>
