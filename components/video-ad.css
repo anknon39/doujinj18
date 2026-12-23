@@ -1,0 +1,70 @@
+/* 左右端の動画広告レール。
+   本文（.main）は最大1100px。その両脇に 150px のレールと余白を置くため、
+   おおよそ 1400px 以上の画面でのみ表示する。狭い画面では出さない。 */
+
+.vad {
+  display: none;
+}
+
+@media (min-width: 1400px) {
+  .vad {
+    position: fixed;
+    top: 96px; /* ヘッダー（sticky）の下から */
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    z-index: 5; /* ヘッダー(10)・年齢確認オーバーレイより下 */
+  }
+
+  /* 本文の外側に置く。(100vw - 1100px) / 2 が片側の余白 */
+  .vad-left {
+    left: calc((100vw - 1100px) / 2 - 162px);
+  }
+  .vad-right {
+    right: calc((100vw - 1100px) / 2 - 162px);
+  }
+}
+
+.vad-label {
+  font-size: 11px;
+  line-height: 1;
+  color: var(--muted, #9aa);
+  letter-spacing: 0.08em;
+}
+
+.vad-link {
+  position: relative;
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--panel);
+  /* 読み込み前に高さを確保して、表示時にガタつかせない（CLS対策）。
+     サンプル動画は横長なので 16:10 で確保する */
+  aspect-ratio: 16 / 10;
+}
+
+.vad-media {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 動画の上に重ねる透明な面。再生面のどこを押しても <a> のクリックになる */
+.vad-hit {
+  position: absolute;
+  inset: 0;
+}
+
+.vad-title {
+  font-size: 11px;
+  line-height: 1.35;
+  color: var(--muted, #9aa);
+  /* 長いタイトルで縦に伸びないよう2行で打ち切る */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

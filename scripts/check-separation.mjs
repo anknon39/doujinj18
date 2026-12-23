@@ -10,6 +10,11 @@ const ADULT = ['book-affiliate-18.pages.dev', 'doujinj18.pages.dev', 'asmrpick.p
 // 選んだ人の行き先として、成人向けサイトから一方向にリンクする決まりのため。
 // 本棚セレクト側は allages で検査し、成人向けへ戻る導線が無いことを保証する。
 const ALLAGES = ['book-affiliate.pages.dev'];
+// FANZAの成人向け動画広告の素材。全年齢サイトに1つでも混ざったら失敗させる。
+// 全年齢の本棚セレクトは年齢確認で「18歳未満」を選んだ人の行き先なので、ここに
+// 成人向けの広告が出ることは絶対に避ける。DMMブックス（全年齢）のリンクは
+// 正規の導線なので、動画広告だけを特定できる文字列に限って禁止する。
+const ADULT_ADS = ['cc3001.dmm.co.jp/litevideo', '/digital/videoa/', 'litevideo/freepv'];
 
 const side = process.argv[2]; // 'adult' または 'allages'
 if (!['adult', 'allages'].includes(side)) {
@@ -17,7 +22,7 @@ if (!['adult', 'allages'].includes(side)) {
   process.exit(2);
 }
 // 自分と反対側のドメインが出てきたらアウト
-const banned = side === 'adult' ? ALLAGES : ADULT;
+const banned = side === 'adult' ? ALLAGES : [...ADULT, ...ADULT_ADS];
 
 const root = 'out';
 const hits = [];
