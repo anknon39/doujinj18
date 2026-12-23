@@ -45,24 +45,6 @@
   }
 }
 
-/* ---- 本文末尾の1枠（1440px未満のみ。スマホはこちらが出る） ---- */
-
-.vad-inline {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  width: 100%;
-  max-width: 320px;
-  margin: 32px auto 0;
-}
-
-/* 広い画面ではレールが出るので、本文側は消す（二重に出さない） */
-@media (min-width: 1440px) {
-  .vad-inline {
-    display: none;
-  }
-}
-
 /* ---- 共通パーツ ---- */
 
 .vad-label {

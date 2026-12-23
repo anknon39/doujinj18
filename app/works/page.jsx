@@ -2,6 +2,7 @@ import Link from 'next/link';
 import Banner from '../../components/Banner';
 import FilterableGrid from '../../components/FilterableGrid';
 import TagChips from '../../components/TagChips';
+import { VideoAdTop } from '../../components/VideoAdRail';
 import { visibleGenres, site } from '../../config/site.mjs';
 import { WebSiteJsonLd, ItemListJsonLd } from '../../components/JsonLd';
 import { allBooks, booksByGenre, lite, allTags, bannerBooks } from '../../lib/books';
@@ -38,6 +39,8 @@ export default function Books() {
           </section>
         );
       })}
+      <VideoAdTop />
+
       {allTags().length > 0 && (
         <section>
           <h2>人気のハッシュタグ</h2>
@@ -47,6 +50,8 @@ export default function Books() {
           </p>
         </section>
       )}
+
+      <VideoAdTop />
     </>
   );
 }

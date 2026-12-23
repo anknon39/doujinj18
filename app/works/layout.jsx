@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { AgeOverlay } from '../../components/AgeGate';
-import VideoAdRail, { VideoAdInline } from '../../components/VideoAdRail';
+import VideoAdRail, { VideoAdTop } from '../../components/VideoAdRail';
 import { site, visibleGenres, sisters } from '../../config/site.mjs';
 import { updatedAt, isSample, builtAt } from '../../lib/books';
 import { preReleaseBooks, allSeries } from '../../lib/books';
@@ -32,7 +32,7 @@ export default function BooksLayout({ children }) {
       </header>
       <main className="main">
         {children}
-        <VideoAdInline />
+        <VideoAdTop />
       </main>
       <footer className="footer">
         <p className="footer-links">

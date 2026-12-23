@@ -7,9 +7,8 @@ import './video-ad.css';
 
 // FANZA動画の広告。素材はパッケージ画像。
 // - 広い画面（1440px以上）：画面の左右端に、上から下まで使うレール。1本につき3枠を縦に並べる
-// - それ以外（スマホ・一般的なノートPC）：本文の末尾に1枠
-//   左右に余白が無いので同じ見た目は置けない。追従バーは本文を隠してページの評価も
-//   下げるため使わない。
+// - 本文中・本文末尾：横並びの枠（VideoAdTop）。画面幅で消さないのでスマホでも出る。
+//   追従バーは本文を隠してページの評価も下げるため使わない。
 // 共通の挙動：
 // - 表示のたびにランダムで選ぶ（静的サイトなのでビルド時に決めると全員同じものになる）
 // - クリックするとアフィリエイトリンクで販売ページへ飛ぶ
@@ -88,19 +87,6 @@ export default function VideoAdRail() {
         ))}
       </aside>
     </>
-  );
-}
-
-// 本文末尾の1枠（1440px未満の画面のみ。CSS側で出し分ける）
-export function VideoAdInline() {
-  const picks = useAdPicks(1);
-  if (!picks.length) return null;
-
-  return (
-    <aside className="vad-inline" aria-label="広告">
-      <span className="vad-label">広告</span>
-      <AdUnit ad={picks[0]} />
-    </aside>
   );
 }
 
