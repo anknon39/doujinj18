@@ -30,3 +30,20 @@
   display: block;
   border: 0;
 }
+
+/* ---- 画面右端のレール（縦長バナー 120x600 用） ----
+   本文（.main・最大1100px）の外側に 120px + 余白が要るので
+   1100 + (120 + 24) * 2 = 1388px。余裕をみて 1400px 以上で固定表示にする。
+   それより狭い画面では、下の通常の枠（本文末尾）として出る。 */
+
+@media (min-width: 1400px) {
+  .dmmw-rail {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    right: calc((100vw - 1100px) / 2 - 144px);
+    width: 120px;
+    margin: 0;
+    z-index: 5; /* ヘッダー(10)・年齢確認オーバーレイより下 */
+  }
+}

@@ -52,7 +52,7 @@ function loadWidget(insEl, id) {
   return queue;
 }
 
-export default function DmmWidget({ id }) {
+export default function DmmWidget({ id, rail = false }) {
   const [show, setShow] = useState(false);
   const [box, setBox] = useState(null); // iframe の実寸 {w, h}
   const [scale, setScale] = useState(1);
@@ -118,7 +118,7 @@ export default function DmmWidget({ id }) {
   if (!show) return null;
 
   return (
-    <aside className="dmmw" aria-label="広告">
+    <aside className={rail ? 'dmmw dmmw-rail' : 'dmmw'} aria-label="広告">
       <span className="dmmw-label">広告</span>
       <div
         className="dmmw-frame"

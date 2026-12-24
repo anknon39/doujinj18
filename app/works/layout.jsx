@@ -32,7 +32,7 @@ export default function BooksLayout({ children }) {
       </header>
       <main className="main">
         {children}
-        <DmmWidget id={site.widgetId} />
+        <DmmWidget id={site.widgetId} rail />
       </main>
       <footer className="footer">
         <p className="footer-links">
