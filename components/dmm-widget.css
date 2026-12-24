@@ -19,7 +19,6 @@
 .dmmw-frame {
   width: 100%;
   overflow: hidden; /* 縮小前の一瞬にはみ出さないように */
-  min-height: 90px; /* 読み込み中の高さ確保。実寸が入ると JS が上書きする */
 }
 
 .dmmw .dmm-widget-placement {

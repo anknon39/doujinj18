@@ -124,7 +124,7 @@ export default function DmmWidget({ id }) {
         className="dmmw-frame"
         ref={wrap}
         // 縮小したぶん高さも縮める。読み込み前は 90px を仮押さえ
-        style={{ height: box ? `${box.h * scale}px` : undefined }}
+        style={{ height: box ? `${box.h * scale}px` : '90px' }}
       >
         <ins
           ref={ins}
