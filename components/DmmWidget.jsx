@@ -20,6 +20,38 @@ import './dmm-widget.css';
 
 const SCRIPT_SRC = 'https://widget-view.dmm.co.jp/js/placement.js';
 
+// 1ページに複数の枠を置くときの注意。
+// DMMのスクリプトは「DOM内で最後の .dmm-widget-scripts」を見て描画先を決めるらしく、
+// 2本同時に置くと片方しか描画されない（実機で確認）。
+// そこで順番待ちの列を作り、前のスクリプトタグを消してから次を読み込む。
+let queue = Promise.resolve();
+
+function loadWidget(insEl, id) {
+  queue = queue.then(
+    () =>
+      new Promise((done) => {
+        if (!insEl.isConnected) return done();
+        // 先に置かれたスクリプトタグを片付ける（描画済みの iframe はそのまま残る）
+        document.querySelectorAll('script.dmm-widget-scripts').forEach((s) => s.remove());
+        const s = document.createElement('script');
+        s.src = SCRIPT_SRC;
+        s.className = 'dmm-widget-scripts';
+        s.dataset.id = id;
+        s.async = true;
+        insEl.after(s);
+        // iframe が入ったら次へ。出ない場合も 8 秒で諦めて列を進める
+        const t0 = Date.now();
+        const tick = setInterval(() => {
+          if (insEl.querySelector('iframe') || Date.now() - t0 > 8000) {
+            clearInterval(tick);
+            done();
+          }
+        }, 150);
+      }),
+  );
+  return queue;
+}
+
 export default function DmmWidget({ id }) {
   const [show, setShow] = useState(false);
   const [box, setBox] = useState(null); // iframe の実寸 {w, h}
@@ -43,13 +75,7 @@ export default function DmmWidget({ id }) {
     if (!show || !ins.current) return;
     const idle = window.requestIdleCallback || ((fn) => setTimeout(fn, 1200));
     const handle = idle(() => {
-      if (!ins.current) return;
-      const s = document.createElement('script');
-      s.src = SCRIPT_SRC;
-      s.className = 'dmm-widget-scripts';
-      s.dataset.id = id;
-      s.async = true;
-      ins.current.after(s); // ← 直後に置く。ここが肝心
+      if (ins.current) loadWidget(ins.current, id);
     });
     return () => (window.cancelIdleCallback || clearTimeout)(handle);
   }, [show, id]);
