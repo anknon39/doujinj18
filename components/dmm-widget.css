@@ -1,6 +1,6 @@
 /* DMMアフィリエイトのウィジェット枠。
-   中身の大きさはDMM側の設定で決まるため、こちらでは高さを決め打ちできない。
-   読み込み中に本文が飛び跳ねないよう最低限の高さだけ確保しておく。 */
+   実物は 728×90 の横長バナー（iframe・固定幅）。スマホ幅には収まらないので、
+   入らないときは JS 側で scale をかけて縮める。 */
 
 .dmmw {
   display: flex;
@@ -16,7 +16,18 @@
   letter-spacing: 0.08em;
 }
 
+.dmmw-frame {
+  width: 100%;
+  overflow: hidden; /* 縮小前の一瞬にはみ出さないように */
+  min-height: 90px; /* 読み込み中の高さ確保。実寸が入ると JS が上書きする */
+}
+
 .dmmw .dmm-widget-placement {
   display: block;
-  min-height: 250px; /* 300×250 を想定した仮押さえ。実寸が分かれば合わせる */
+  transform-origin: 0 0; /* 左上基準で縮める */
+}
+
+.dmmw .dmm-widget-placement iframe {
+  display: block;
+  border: 0;
 }
