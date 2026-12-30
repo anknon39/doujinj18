@@ -21,7 +21,7 @@
 .tagrank-card .tagrank-top li a { display: flex; flex-direction: column; gap: 4px; color: var(--fg); }
 .tagrank-card .tagrank-top .cover {
   display: flex; align-items: center; justify-content: center;
-  height: 96px; overflow: hidden; background: #0e0b11; border-radius: 4px;
+  height: 96px; overflow: hidden; background: var(--soft); border-radius: 4px;
 }
 /* 表紙は縦長・横長が混在するので、潰さずに収める */
 .tagrank-card .tagrank-top .cover img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }

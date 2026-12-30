@@ -64,6 +64,7 @@ export default async function TagPage({ params }) {
           <FilterableGrid
             books={lite(x.books)}
             ranked
+            filters={sections.length === 1}
             placeholder={`${x.genre.label}の #${tag.name} から探す`}
           />
         </section>
