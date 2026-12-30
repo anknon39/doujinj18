@@ -6,7 +6,7 @@
 import { settings } from './settings.mjs';
 
 export const site = {
-  name: '同人ピック',
+  name: 'うすほん書架',
   description:
     '18歳以上の方向け。FANZA同人の売れ筋と新着を、タグ別のランキングでまとめたガイド。同人誌・同人ゲームを扱います。',
   // 公開URL（サイトマップ・検索結果の正規URLに使う）。独自ドメインにしたらここを変える
