@@ -16,7 +16,7 @@ export function generateMetadata() {
   return {
     title: '新着ランキング',
     description:
-      `同人ピックの直近${NEW_DAYS}日に発売された${list.length}点を、売れ筋順に並べた新着ランキング。` +
+      `うすほん書架の直近${NEW_DAYS}日に発売された${list.length}点を、売れ筋順に並べた新着ランキング。` +
       `タグ別・ジャンル別にも分けています。${names ? `${names} など。` : ''}`,
     alternates: { canonical: './' },
   };
